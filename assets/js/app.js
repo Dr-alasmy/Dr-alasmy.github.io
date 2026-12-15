@@ -10,7 +10,7 @@ const T = {
     sortNew:'الأحدث أولاً', sortOld:'الأقدم أولاً', sortTitle:'حسب العنوان',
     topics:{'mri':'الرنين المغناطيسي','brain-tumor':'أورام الدماغ','ai':'الذكاء الاصطناعي','spinal-cord':'الحبل الشوكي','safety-dose':'السلامة والجرعات','medical-ai':'ذكاء اصطناعي طبي آخر'},
     firstAuthor:'باحث أول', conf:'مؤتمرات', newPub:'جديد', count:(n,t)=>`يعرض ${n} من ${t} منشوراً`,
-    doi:'فتح البحث', copy:'نسخ الاقتباس APA', copied:'تم نسخ الاقتباس', none:'لا توجد نتائج مطابقة.', reset:'إعادة الضبط', verify:'عرض السجل في القائمة', showAll:n=>`عرض جميع المنشورات (${n})`,
+    doi:'فتح البحث', copy:'نسخ الاقتباس APA', copied:'تم نسخ الاقتباس', none:'لا توجد نتائج مطابقة.', reset:'إعادة الضبط', verify:'عرض السجل في المصدر', honTitle:'تميّز بحثي عالمي', showAll:n=>`عرض جميع المنشورات (${n})`,
     sLead:'القيادة الأكاديمية واللجان', leadLead:'رئاسة وعضوية لجان دائمة ومؤقتة ومجالس على مستوى الجامعة والكلية والقسم، وعلى المستوى الوطني.',
     roles:{chair:'رئيس',vice:'نائب',member:'عضو'}, levels:{national:'وطني',university:'الجامعة',college:'الكلية',department:'القسم'},
     sInit:'مبادرات وبرامج أسهم في إطلاقها',
@@ -33,7 +33,7 @@ const T = {
     sortNew:'Newest first', sortOld:'Oldest first', sortTitle:'By title',
     topics:{'mri':'MRI','brain-tumor':'Brain tumours','ai':'Artificial intelligence','spinal-cord':'Spinal cord','safety-dose':'Safety & dose','medical-ai':'Other medical AI'},
     firstAuthor:'First author', conf:'Conference', newPub:'New', count:(n,t)=>`Showing ${n} of ${t} publications`,
-    doi:'Open paper', copy:'Copy APA citation', copied:'Citation copied', none:'No matching publications.', reset:'Reset', verify:'View the record', showAll:n=>`Show all ${n} publications`,
+    doi:'Open paper', copy:'Copy APA citation', copied:'Citation copied', none:'No matching publications.', reset:'Reset', verify:'View the record', honTitle:'International research recognition', showAll:n=>`Show all ${n} publications`,
     sLead:'Academic leadership & committees', leadLead:'Chair and member of standing and ad-hoc committees and councils at national, university, college and department level.',
     roles:{chair:'Chair',vice:'Vice-chair',member:'Member'}, levels:{national:'National',university:'University',college:'College',department:'Department'},
     sInit:'Initiatives and programmes',
@@ -96,7 +96,7 @@ function apply() {
   const P = CV.profile;
   $('#h-name').textContent = tr(P.name);
   $('#h-sub').textContent = tr(P.subtitle);
-  const hb = $('#honour'); if (P.highlight) { hb.href = P.highlight.url; hb.innerHTML = `<span class="wrap hon-in">${ICON.star}<span><b>${esc(tr(P.highlight.title))}</b><small>${esc(tr(P.highlight.text))}</small></span><em>${esc(T[L].verify)} ↗</em></span>`; hb.hidden = false; }
+  const hb = $('#honour'); if (P.highlights) { hb.innerHTML = `<div class="wrap hon-in"><p class="hon-h">${esc(T[L].honTitle)}</p><div class="hon-g">${P.highlights.map(h => `<a class="hon" href="${esc(h.url)}" target="_blank" rel="noopener"><b class="n">${L === 'ar' ? 'أفضل' : 'Top'} <i>${esc(h.big)}</i></b><span><strong>${esc(tr(h.title))}</strong><small class="src">${esc(tr(h.source))}</small><small>${esc(tr(h.text))}</small><em>${esc(T[L].verify)} ↗</em></span></a>`).join('')}</div></div>`; hb.hidden = false; }
   $('#h-title').textContent = tr(P.title);
   $('#h-pubas').textContent = tr(P.publishedAs);
   $('#h-summary').textContent = tr(P.summary);
@@ -259,7 +259,7 @@ $('#pubs').onclick = async e => {
   try { await navigator.clipboard.writeText(p.apa); toast(T[L].copied); } catch (err) { toast(p.apa.slice(0, 90) + '…'); }
 };
 
-Promise.all([fetch('data/cv.json?v=4').then(r => r.json()), fetch('data/publications.json?v=4').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=5').then(r => r.json()), fetch('data/publications.json?v=5').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });

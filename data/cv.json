@@ -55,17 +55,40 @@
         "en": "Scholarships & graduate studies"
       }
     ],
-    "highlight": {
-      "title": {
-        "ar": "ضمن أفضل 2% من العلماء في العالم",
-        "en": "Among the World's Top 2% Scientists"
+    "highlights": [
+      {
+        "big": "2%",
+        "title": {
+          "ar": "ضمن أفضل 2% من العلماء في العالم",
+          "en": "World's Top 2% Scientists"
+        },
+        "source": {
+          "ar": "جامعة ستانفورد وإلسفير — إصدار 2026",
+          "en": "Stanford University & Elsevier — 2026 edition"
+        },
+        "text": {
+          "ar": "المرتبة 365 عالمياً من 23,982 باحثاً (أعلى 1.52%) في الرياضيات التطبيقية وفق تصنيف Scopus، ومجاله الثاني: الطب النووي والتصوير الطبي",
+          "en": "Ranked 365 of 23,982 worldwide (top 1.52%) in Applied Mathematics as classified by Scopus; secondary subfield: Nuclear Medicine & Medical Imaging"
+        },
+        "url": "https://explore-labs.com/en/tools/top-2-percent-scientists?q=Asiri%2C+Abdullah+A.&id=3089282"
       },
-      "text": {
-        "ar": "قائمة جامعة ستانفورد وإلسفير — إصدار 2026 · المرتبة 365 عالمياً من 23,982 باحثاً (أعلى 1.52%) في مجال الرياضيات التطبيقية وفق تصنيف Scopus، ومجاله الثاني: الطب النووي والتصوير الطبي",
-        "en": "Stanford University & Elsevier list — 2026 edition · Ranked 365 of 23,982 worldwide (top 1.52%) in Applied Mathematics as classified by Scopus; secondary subfield: Nuclear Medicine & Medical Imaging"
-      },
-      "url": "https://explore-labs.com/en/tools/top-2-percent-scientists?q=Asiri%2C+Abdullah+A.&id=3089282"
-    }
+      {
+        "big": "2%",
+        "title": {
+          "ar": "ضمن أعلى 2% من الباحثين عالمياً في طب الأعصاب",
+          "en": "Top 2% of researchers worldwide in Neurology"
+        },
+        "source": {
+          "ar": "منصة Rankless لمؤشرات التأثير البحثي",
+          "en": "Rankless research-impact metrics"
+        },
+        "text": {
+          "ar": "35 بحثاً · 805 استشهادات · مؤشر h يساوي 11 — مع تأثير بارز في كشف أورام الدماغ وتصنيفها",
+          "en": "35 papers · 805 citations · h-index 11 — with notable impact in brain tumour detection and classification"
+        },
+        "url": "https://www.rankless.org/authors/abdullah-ali-m-asiri"
+      }
+    ]
   },
   "contact": {
     "email": "dr.alasmy@gmail.com",
@@ -112,8 +135,8 @@
     {
       "display": "2%",
       "label": {
-        "ar": "ضمن أفضل علماء العالم — ستانفورد 2026",
-        "en": "World's top scientists — Stanford 2026"
+        "ar": "ضمن أفضل الباحثين عالمياً — ستانفورد وRankless",
+        "en": "Top researchers worldwide — Stanford & Rankless"
       }
     }
   ],
@@ -574,6 +597,19 @@
       "icon": "star",
       "url": "https://explore-labs.com/en/tools/top-2-percent-scientists?q=Asiri%2C+Abdullah+A.&id=3089282",
       "source": "Ioannidis JPA & Elsevier (2026), Mendeley Data v9, doi:10.17632/btchxktzyw.9"
+    },
+    {
+      "title": {
+        "ar": "ضمن أعلى 2% من الباحثين عالمياً في طب الأعصاب — منصة Rankless",
+        "en": "Top 2% of researchers worldwide in Neurology — Rankless"
+      },
+      "detail": {
+        "ar": "وفق مؤشرات منصة Rankless للتأثير البحثي: 35 بحثاً و805 استشهادات ومؤشر h يساوي 11",
+        "en": "Per Rankless research-impact metrics: 35 papers, 805 citations, h-index 11"
+      },
+      "year": "2026",
+      "icon": "star",
+      "url": "https://www.rankless.org/authors/abdullah-ali-m-asiri"
     },
     {
       "title": {
