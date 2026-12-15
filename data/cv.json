@@ -65,11 +65,9 @@
     },
     "snapchat": {
       "handle": "dr.alasmy",
-      "url": "https://www.snapchat.com/add/dr.alasmy",
-      "snapcode": "assets/img/snapcode.jpg"
+      "url": "https://www.snapchat.com/add/dr.alasmy"
     },
     "scholar": "https://scholar.google.com/citations?user=Zoqn2TwAAAAJ&hl=en",
-    "university": "https://portal.nu.edu.sa/ar/web/aaalasmy",
     "location": {
       "ar": "نجران، المملكة العربية السعودية",
       "en": "Najran, Saudi Arabia"

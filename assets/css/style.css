@@ -186,7 +186,7 @@ html[dir=rtl] .feature .txt{padding:28px 0 28px 28px}
 .mcard p{margin:0;color:var(--mute);font-size:14.5px}
 
 /* contact */
-.links{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
+.links{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
 .links a{display:flex;align-items:center;gap:16px;min-height:64px;padding:12px 18px;border-radius:var(--r);background:var(--gr2);border:1px solid #ffffff14;text-decoration:none;transition:border-color .2s}
 .links a:hover{border-color:var(--acc)}
 .links svg{flex:none;width:28px;height:28px}

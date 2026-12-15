@@ -219,8 +219,7 @@ function renderContact() {
     ['x', D.lX, '@' + C.x.handle, C.x.url],
     ['snap', D.lSnap, C.snapchat.handle, C.snapchat.url],
     ['scholar', D.lScholar, 'Abdullah A. Asiri', C.scholar],
-    ['mail', D.lWork, C.workEmail, 'mailto:' + C.workEmail],
-    ['uni', D.lUni, 'nu.edu.sa', C.university]
+    ['mail', D.lWork, C.workEmail, 'mailto:' + C.workEmail]
   ];
   $('#links').innerHTML = rows.map(([i, l, v, h]) => `<li><a href="${esc(h)}" ${h.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>${ICON[i]}<span><small>${esc(l)}</small><b>${esc(v)}</b></span></a></li>`).join('');
 }
