@@ -1,0 +1,561 @@
+[
+ {
+  "title": "Brain tumor classification from contrast-enhanced T1 MRI, a patient-wise deep learning study",
+  "venue": "Scientific Reports",
+  "year": 2026,
+  "date": "2026-11-16",
+  "authors": "Alamri, S., Awais, M., Ali, A., Siddiqui, R. A., Alghamdi, A. J., Asiri, A. A., Alshuhri, M., Alelyani, M., Alateeq, K. K., & Soomro, T. A.",
+  "doi": "10.1038/s41598-026-79748-9",
+  "type": "journal",
+  "new": true,
+  "url": "https://doi.org/10.1038/s41598-026-79748-9",
+  "apa": "Alamri, S., Awais, M., Ali, A., Siddiqui, R. A., Alghamdi, A. J., Asiri, A. A., Alshuhri, M., Alelyani, M., Alateeq, K. K., & Soomro, T. A. (2026). Brain tumor classification from contrast-enhanced T1 MRI, a patient-wise deep learning study. Scientific Reports. https://doi.org/10.1038/s41598-026-79748-9",
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": false,
+  "id": "p32"
+ },
+ {
+  "title": "A Systematic Review of Reducing Diffusion-Weighted Imaging Scan Time While Maintaining Image Quality in Human Prostate",
+  "venue": "Journal of Clinical Medicine",
+  "year": 2026,
+  "date": "2026-11-10",
+  "authors": "Alshaari, H., Al Thaniyah, Y., Al Sarhan, R., Alsagoor, M., Almasabi, A., Alyami, R., Alqahtani, S., Asiri, A., Asiri, M., Alzahrani, O., Alateeq, K., & Assiri, R.",
+  "doi": "10.3390/jcm15228774",
+  "type": "journal",
+  "volume": "15(22)",
+  "articleNo": "8774",
+  "new": true,
+  "url": "https://doi.org/10.3390/jcm15228774",
+  "apa": "Alshaari, H., Al Thaniyah, Y., Al Sarhan, R., Alsagoor, M., Almasabi, A., Alyami, R., Alqahtani, S., Asiri, A., Asiri, M., Alzahrani, O., Alateeq, K., & Assiri, R. (2026). A Systematic Review of Reducing Diffusion-Weighted Imaging Scan Time While Maintaining Image Quality in Human Prostate. Journal of Clinical Medicine, 15(22), 8774. https://doi.org/10.3390/jcm15228774",
+  "topics": [
+   "mri"
+  ],
+  "firstAuthor": false,
+  "id": "p31"
+ },
+ {
+  "title": "A denoising autoencoder–enhanced ResNet 50 framework for explainable brain tumor classification using MRI",
+  "venue": "Frontiers in Oncology",
+  "year": 2026,
+  "authors": "Alelyani, M., Alamri, S., Alghamdi, A. J., Alotaibi, S., Faizo, N. L., Alshehri, A., Alzaidi, A. A., Asiri, A. A., Baeshen, A., Aldusary, N., & Alonazi, B.",
+  "doi": "10.3389/fonc.2026.1806663",
+  "url": "https://doi.org/10.3389/fonc.2026.1806663",
+  "apa": "Alelyani, M., Alamri, S., Alghamdi, A. J., Alotaibi, S., Faizo, N. L., Alshehri, A., Alzaidi, A. A., Asiri, A. A., Baeshen, A., Aldusary, N., & Alonazi, B. (2026). A denoising autoencoder–enhanced ResNet 50 framework for explainable brain tumor classification using MRI. Frontiers in Oncology, 16, 1806663. https://doi.org/10.3389/fonc.2026.1806663",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": false,
+  "id": "p30"
+ },
+ {
+  "title": "Deep neural network-based robust framework for automated skin lesion segmentation and analysis",
+  "venue": "DIGITAL HEALTH",
+  "year": 2026,
+  "authors": "Mehdar, K. M., Soomro, T. A., Ali, A., Bin Ubaid, F., Irfan, M., Halawani, H. T., Mashraqi, A. M., Elshafie, S. E. M., Asiri, A. A., & Magzoub, M. A.",
+  "doi": "10.1177/20552076261427501",
+  "url": "https://doi.org/10.1177/20552076261427501",
+  "apa": "Mehdar, K. M., Soomro, T. A., Ali, A., Bin Ubaid, F., Irfan, M., Halawani, H. T., Mashraqi, A. M., Elshafie, S. E. M., Asiri, A. A., & Magzoub, M. A. (2026). Deep neural network-based robust framework for automated skin lesion segmentation and analysis. DIGITAL HEALTH, 12, 20552076261427501. https://doi.org/10.1177/20552076261427501",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": false,
+  "id": "p29"
+ },
+ {
+  "title": "Contrast-enhanced MRI segmentation and classification with optimized vector machine classifier",
+  "venue": "PeerJ Computer Science",
+  "year": 2026,
+  "authors": "Asiri, A. A., Soomro, T. A., Bin Ubaid, F., Jandan, F. A., Irfan, M., Mehdar, K. M., Alelyani, M., Alshuhri, M., Alghamdi, A., & Alamri, S.",
+  "doi": "10.7717/peerj-cs.3482",
+  "url": "https://doi.org/10.7717/peerj-cs.3482",
+  "apa": "Asiri, A. A., Soomro, T. A., Bin Ubaid, F., Jandan, F. A., Irfan, M., Mehdar, K. M., Alelyani, M., Alshuhri, M., Alghamdi, A., & Alamri, S. (2026). Contrast-enhanced MRI segmentation and classification with optimized vector machine classifier. PeerJ Computer Science, 12, e3482. https://doi.org/10.7717/peerj-cs.3482",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p28"
+ },
+ {
+  "title": "Brain tumor segmentation by optimizing deep learning U-Net model",
+  "venue": "Technology and Health Care",
+  "year": 2025,
+  "authors": "Asiri, A. A., Hussain, L., Irfan, M., Mehdar, K. M., Awais, M., Alelyani, M., Alshuhri, M., Alghamdi, A. J., Alamri, S., & Nadeem, M. A.",
+  "doi": "10.1177/09287329251363699",
+  "url": "https://doi.org/10.1177/09287329251363699",
+  "apa": "Asiri, A. A., Hussain, L., Irfan, M., Mehdar, K. M., Awais, M., Alelyani, M., Alshuhri, M., Alghamdi, A. J., Alamri, S., & Nadeem, M. A. (2025). Brain tumor segmentation by optimizing deep learning U-Net model. Technology and Health Care. https://doi.org/10.1177/09287329251363699",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p27"
+ },
+ {
+  "title": "A computational model for enhanced mammographic image pre-processing and segmentation",
+  "venue": "Computer Modeling in Engineering & Sciences",
+  "year": 2025,
+  "authors": "Mehdar, K. M., Soomro, T. A., Ali, A., Bin Ubaid, F., Irfan, M., Elshafie, S. E. M., Mashraqi, A. M., Asiri, A. A., Khalid, N. H. M., & Halawani, H. T.",
+  "doi": "10.32604/cmes.2025.065471",
+  "url": "https://doi.org/10.32604/cmes.2025.065471",
+  "apa": "Mehdar, K. M., Soomro, T. A., Ali, A., Bin Ubaid, F., Irfan, M., Elshafie, S. E. M., Mashraqi, A. M., Asiri, A. A., Khalid, N. H. M., & Halawani, H. T. (2025). A computational model for enhanced mammographic image pre-processing and segmentation. Computer Modeling in Engineering & Sciences, 143(3), 3091–3132. https://doi.org/10.32604/cmes.2025.065471",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": false,
+  "id": "p26"
+ },
+ {
+  "title": "Advanced computational modeling for brain tumor detection: Enhancing segmentation accuracy using ICA-I and ICA-II techniques",
+  "venue": "Computer Modeling in Engineering & Sciences",
+  "year": 2025,
+  "authors": "Asiri, A. A., Soomro, T. A., Ali, A., Bin Ubaid, F., Irfan, M., Mehdar, K. M., Alelyani, M., Alshuhri, M. S., Alghamdi, A. J., & Alamri, S.",
+  "doi": "10.32604/cmes.2025.061683",
+  "url": "https://doi.org/10.32604/cmes.2025.061683",
+  "apa": "Asiri, A. A., Soomro, T. A., Ali, A., Bin Ubaid, F., Irfan, M., Mehdar, K. M., Alelyani, M., Alshuhri, M. S., Alghamdi, A. J., & Alamri, S. (2025). Advanced computational modeling for brain tumor detection: Enhancing segmentation accuracy using ICA-I and ICA-II techniques. Computer Modeling in Engineering & Sciences, 143(1), 255–287. https://doi.org/10.32604/cmes.2025.061683",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p25"
+ },
+ {
+  "title": "Contrast normalization strategies in brain tumor imaging: From preprocessing to classification",
+  "venue": "Computer Modeling in Engineering & Sciences",
+  "year": 2024,
+  "authors": "Alqhtani, S. M., Soomro, T. A., Bin Ubaid, F., Ali, A., Irfan, M., & Asiri, A. A.",
+  "doi": "10.32604/cmes.2024.051475",
+  "url": "https://doi.org/10.32604/cmes.2024.051475",
+  "apa": "Alqhtani, S. M., Soomro, T. A., Bin Ubaid, F., Ali, A., Irfan, M., & Asiri, A. A. (2024). Contrast normalization strategies in brain tumor imaging: From preprocessing to classification. Computer Modeling in Engineering & Sciences, 140(2), 1539–1562. https://doi.org/10.32604/cmes.2024.051475",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": false,
+  "id": "p24"
+ },
+ {
+  "title": "Enhancing brain tumor diagnosis: An optimized CNN hyperparameter model for improved accuracy and reliability",
+  "venue": "PeerJ Computer Science",
+  "year": 2024,
+  "authors": "Asiri, A. A., Shaf, A., Ali, T., Aamir, M., Irfan, M., & Alqahtani, S.",
+  "doi": "10.7717/peerj-cs.1878",
+  "url": "https://doi.org/10.7717/peerj-cs.1878",
+  "apa": "Asiri, A. A., Shaf, A., Ali, T., Aamir, M., Irfan, M., & Alqahtani, S. (2024). Enhancing brain tumor diagnosis: An optimized CNN hyperparameter model for improved accuracy and reliability. PeerJ Computer Science, 10, e1878. https://doi.org/10.7717/peerj-cs.1878",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p23"
+ },
+ {
+  "title": "Advancing brain tumor detection: Harnessing the Swin Transformer’s power for accurate classification and performance analysis",
+  "venue": "PeerJ Computer Science",
+  "year": 2024,
+  "authors": "Asiri, A. A., Shaf, A., Ali, T., Pasha, M. A., Khan, A., Irfan, M., Alqahtani, S., Alghamdi, A., Alghamdi, A. H., Alshamrani, A. F. A., Alelyani, M., & Alamri, S.",
+  "doi": "10.7717/peerj-cs.1867",
+  "url": "https://doi.org/10.7717/peerj-cs.1867",
+  "apa": "Asiri, A. A., Shaf, A., Ali, T., Pasha, M. A., Khan, A., Irfan, M., Alqahtani, S., Alghamdi, A., Alghamdi, A. H., Alshamrani, A. F. A., Alelyani, M., & Alamri, S. (2024). Advancing brain tumor detection: Harnessing the Swin Transformer’s power for accurate classification and performance analysis. PeerJ Computer Science, 10, e1867. https://doi.org/10.7717/peerj-cs.1867",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p22"
+ },
+ {
+  "title": "Optimized brain tumor detection: A dual-module approach for MRI image enhancement and tumor classification",
+  "venue": "IEEE Access",
+  "year": 2024,
+  "authors": "Asiri, A. A., Soomro, T. A., Ali, A., Pogrebna, G., Irfan, M., & Alqahtani, S.",
+  "doi": "10.1109/ACCESS.2024.3379136",
+  "url": "https://doi.org/10.1109/ACCESS.2024.3379136",
+  "apa": "Asiri, A. A., Soomro, T. A., Ali, A., Pogrebna, G., Irfan, M., & Alqahtani, S. (2024). Optimized brain tumor detection: A dual-module approach for MRI image enhancement and tumor classification. IEEE Access, 12, 42868–42887. https://doi.org/10.1109/ACCESS.2024.3379136",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p21"
+ },
+ {
+  "title": "Enhanced regularized ensemble encoder-decoder network for accurate brain tumor segmentation",
+  "venue": "Current Medical Imaging",
+  "year": 2024,
+  "authors": "Asiri, A. A., Shaf, A., Ali, T., Shakeel, U., Irfan, M., Alqahtani, S., Mehdar, K. M., Halawani, H. T., Alghamdi, A. H., Alshamrani, A. F. A., & Mashraqi, A. M.",
+  "doi": "10.2174/0115734056275635231218114742",
+  "url": "https://doi.org/10.2174/0115734056275635231218114742",
+  "apa": "Asiri, A. A., Shaf, A., Ali, T., Shakeel, U., Irfan, M., Alqahtani, S., Mehdar, K. M., Halawani, H. T., Alghamdi, A. H., Alshamrani, A. F. A., & Mashraqi, A. M. (2024). Enhanced regularized ensemble encoder-decoder network for accurate brain tumor segmentation. Current Medical Imaging, 20, e15734056275635. https://doi.org/10.2174/0115734056275635231218114742",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p20"
+ },
+ {
+  "title": "Next-Gen brain tumor classification: Pioneering with deep learning and fine-tuned conditional generative adversarial networks",
+  "venue": "PeerJ Computer Science",
+  "year": 2023,
+  "authors": "Asiri, A. A., Aamir, M., Ali, T., Shaf, A., Irfan, M., Mehdar, K. M., Alqhtani, S. M., Alghamdi, A. H., Alshamrani, A. F. A., & Alshehri, O. M.",
+  "doi": "10.7717/peerj-cs.1667",
+  "url": "https://doi.org/10.7717/peerj-cs.1667",
+  "apa": "Asiri, A. A., Aamir, M., Ali, T., Shaf, A., Irfan, M., Mehdar, K. M., Alqhtani, S. M., Alghamdi, A. H., Alshamrani, A. F. A., & Alshehri, O. M. (2023). Next-Gen brain tumor classification: Pioneering with deep learning and fine-tuned conditional generative adversarial networks. PeerJ Computer Science, 9, e1667. https://doi.org/10.7717/peerj-cs.1667",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p19"
+ },
+ {
+  "title": "Advancing brain tumor classification through fine-tuned vision transformers: A comparative study of pre-trained models",
+  "venue": "Sensors",
+  "year": 2023,
+  "authors": "Asiri, A. A., Shaf, A., Ali, T., Pasha, M. A., Aamir, M., Irfan, M., Alqahtani, S., Alghamdi, A. J., Alghamdi, A. H., Alshamrani, A. F. A., Alelyani, M., & Alamri, S.",
+  "doi": "10.3390/s23187913",
+  "url": "https://doi.org/10.3390/s23187913",
+  "apa": "Asiri, A. A., Shaf, A., Ali, T., Pasha, M. A., Aamir, M., Irfan, M., Alqahtani, S., Alghamdi, A. J., Alghamdi, A. H., Alshamrani, A. F. A., Alelyani, M., & Alamri, S. (2023). Advancing brain tumor classification through fine-tuned vision transformers: A comparative study of pre-trained models. Sensors, 23(18), 7913. https://doi.org/10.3390/s23187913",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p18"
+ },
+ {
+  "title": "Brain tumor detection and classification using fine-tuned CNN with ResNet50 and U-Net model: A study on TCGA-LGG and TCIA dataset for MRI applications",
+  "venue": "Life",
+  "year": 2023,
+  "authors": "Asiri, A. A., Shaf, A., Ali, T., Aamir, M., Irfan, M., Alqahtani, S., Mehdar, K. M., Halawani, H. T., Alghamdi, A. H., Alshamrani, A. F. A., & Alqhtani, S. M.",
+  "doi": "10.3390/life13071449",
+  "url": "https://doi.org/10.3390/life13071449",
+  "apa": "Asiri, A. A., Shaf, A., Ali, T., Aamir, M., Irfan, M., Alqahtani, S., Mehdar, K. M., Halawani, H. T., Alghamdi, A. H., Alshamrani, A. F. A., & Alqhtani, S. M. (2023). Brain tumor detection and classification using fine-tuned CNN with ResNet50 and U-Net model: A study on TCGA-LGG and TCIA dataset for MRI applications. Life, 13(7), 1449. https://doi.org/10.3390/life13071449",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p17"
+ },
+ {
+  "title": "Exploring the power of deep learning: Fine-tuned vision transformer for accurate and efficient brain tumor detection in MRI scans",
+  "venue": "Diagnostics",
+  "year": 2023,
+  "authors": "Asiri, A. A., Shaf, A., Ali, T., Shakeel, U., Irfan, M., Mehdar, K. M., Halawani, H. T., Alghamdi, A. H., Alshamrani, A. F. A., & Alqhtani, S. M.",
+  "doi": "10.3390/diagnostics13122094",
+  "url": "https://doi.org/10.3390/diagnostics13122094",
+  "apa": "Asiri, A. A., Shaf, A., Ali, T., Shakeel, U., Irfan, M., Mehdar, K. M., Halawani, H. T., Alghamdi, A. H., Alshamrani, A. F. A., & Alqhtani, S. M. (2023). Exploring the power of deep learning: Fine-tuned vision transformer for accurate and efficient brain tumor detection in MRI scans. Diagnostics, 13(12), 2094. https://doi.org/10.3390/diagnostics13122094",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p16"
+ },
+ {
+  "title": "Multi-level deep generative adversarial networks for brain tumor classification on magnetic resonance images",
+  "venue": "Intelligent Automation & Soft Computing",
+  "year": 2023,
+  "authors": "Asiri, A. A., Shaf, A., Ali, T., Aamir, M., Ali, U., Irfan, M., Alshamrani, H. A., Mehdar, K. M., Alshehri, O. M., & Alqhtani, S. M.",
+  "doi": "10.32604/iasc.2023.032391",
+  "url": "https://doi.org/10.32604/iasc.2023.032391",
+  "apa": "Asiri, A. A., Shaf, A., Ali, T., Aamir, M., Ali, U., Irfan, M., Alshamrani, H. A., Mehdar, K. M., Alshehri, O. M., & Alqhtani, S. M. (2023). Multi-level deep generative adversarial networks for brain tumor classification on magnetic resonance images. Intelligent Automation & Soft Computing, 36(1), 127–143. https://doi.org/10.32604/iasc.2023.032391",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p15"
+ },
+ {
+  "title": "Machine learning-based models for magnetic resonance imaging (MRI)-based brain tumor classification",
+  "venue": "Intelligent Automation & Soft Computing",
+  "year": 2023,
+  "authors": "Asiri, A. A., Khan, B., Muhammad, F., ur Rahman, S., Alshamrani, H. A., Alshamrani, K. A., Irfan, M., & Alqhtani, F. F.",
+  "doi": "10.32604/iasc.2023.032426",
+  "url": "https://doi.org/10.32604/iasc.2023.032426",
+  "apa": "Asiri, A. A., Khan, B., Muhammad, F., ur Rahman, S., Alshamrani, H. A., Alshamrani, K. A., Irfan, M., & Alqhtani, F. F. (2023). Machine learning-based models for magnetic resonance imaging (MRI)-based brain tumor classification. Intelligent Automation & Soft Computing, 36(1), 299–312. https://doi.org/10.32604/iasc.2023.032426",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p14"
+ },
+ {
+  "title": "Liver ailment prediction using random forest model",
+  "venue": "Computers, Materials & Continua",
+  "year": 2023,
+  "authors": "Muhammad, F., Khan, B., Naseem, R., Asiri, A. A., Alshamrani, H. A., Alshamrani, K. A., Alqhtani, S. M., Irfan, M., Mehdar, K. M., & Halawani, H. T.",
+  "doi": "10.32604/cmc.2023.032698",
+  "url": "https://doi.org/10.32604/cmc.2023.032698",
+  "apa": "Muhammad, F., Khan, B., Naseem, R., Asiri, A. A., Alshamrani, H. A., Alshamrani, K. A., Alqhtani, S. M., Irfan, M., Mehdar, K. M., & Halawani, H. T. (2023). Liver ailment prediction using random forest model. Computers, Materials & Continua, 74(1), 1049–1067. https://doi.org/10.32604/cmc.2023.032698",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": false,
+  "id": "p13"
+ },
+ {
+  "title": "Enhancing Brain Tumor Diagnosis: Transitioning From Convolutional Neural Network to Involutional Neural Network",
+  "venue": "IEEE Access",
+  "year": 2023,
+  "authors": "Asiri, A. A., Shaf, A., Ali, T., Zafar, M., Pasha, M. A., Irfan, M., Alqahtani, S., Alghamdi, A. J., Alghamdi, A. H., Alshamrani, A. F. A., Aleylyani, M., & Alamri, S.",
+  "doi": "10.1109/ACCESS.2023.3326421",
+  "url": "https://doi.org/10.1109/ACCESS.2023.3326421",
+  "apa": "Asiri, A. A., Shaf, A., Ali, T., Zafar, M., Pasha, M. A., Irfan, M., Alqahtani, S., Alghamdi, A. J., Alghamdi, A. H., Alshamrani, A. F. A., Aleylyani, M., & Alamri, S. (2023). Enhancing brain tumor diagnosis: Transitioning from convolutional neural network to involutional neural network. IEEE Access, 11, 123080–123095. https://doi.org/10.1109/ACCESS.2023.3326421",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p12"
+ },
+ {
+  "title": "Block-wise neural network for brain tumor identification in magnetic resonance images",
+  "venue": "Computers, Materials & Continua",
+  "year": 2022,
+  "authors": "Asiri, A. A., Aamir, M., Shaf, A., Ali, T., Zeeshan, M., Irfan, M., Alshamrani, K. A., Alshamrani, H. A., Alqahtani, F. F., & Alshehri, A. H. D.",
+  "doi": "10.32604/cmc.2022.031747",
+  "url": "https://doi.org/10.32604/cmc.2022.031747",
+  "apa": "Asiri, A. A., Aamir, M., Shaf, A., Ali, T., Zeeshan, M., Irfan, M., Alshamrani, K. A., Alshamrani, H. A., Alqahtani, F. F., & Alshehri, A. H. D. (2022). Block-wise neural network for brain tumor identification in magnetic resonance images. Computers, Materials & Continua, 73(3), 5735–5753. https://doi.org/10.32604/cmc.2022.031747",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p11"
+ },
+ {
+  "title": "Human emotions classification using EEG via audiovisual stimuli and AI",
+  "venue": "Computers, Materials & Continua",
+  "year": 2022,
+  "authors": "Asiri, A. A., Badshah, A., Muhammad, F., Alshamrani, H. A., Ullah, K., Alshamrani, K. A., Alqhtani, S. M., Irfan, M., Halawani, H. T., & Mehdar, K. M.",
+  "doi": "10.32604/cmc.2022.031156",
+  "url": "https://doi.org/10.32604/cmc.2022.031156",
+  "apa": "Asiri, A. A., Badshah, A., Muhammad, F., Alshamrani, H. A., Ullah, K., Alshamrani, K. A., Alqhtani, S. M., Irfan, M., Halawani, H. T., & Mehdar, K. M. (2022). Human emotions classification using EEG via audiovisual stimuli and AI. Computers, Materials & Continua, 73(3), 5075–5089. https://doi.org/10.32604/cmc.2022.031156",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": true,
+  "id": "p10"
+ },
+ {
+  "title": "A novel inherited modeling structure of automatic brain tumor segmentation from MRI",
+  "venue": "Computers, Materials & Continua",
+  "year": 2022,
+  "authors": "Asiri, A. A., Ali, T., Shaf, A., Aamir, M., Shoaib, M., Irfan, M., Alshamrani, H. A., Alqahtani, F. F., & Alshehri, O. M.",
+  "doi": "10.32604/cmc.2022.030923",
+  "url": "https://doi.org/10.32604/cmc.2022.030923",
+  "apa": "Asiri, A. A., Ali, T., Shaf, A., Aamir, M., Shoaib, M., Irfan, M., Alshamrani, H. A., Alqahtani, F. F., & Alshehri, O. M. (2022). A novel inherited modeling structure of automatic brain tumor segmentation from MRI. Computers, Materials & Continua, 73(2), 3983–4002. https://doi.org/10.32604/cmc.2022.030923",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p09"
+ },
+ {
+  "title": "A novel hybrid machine learning approach for classification of brain tumor images",
+  "venue": "Computers, Materials & Continua",
+  "year": 2022,
+  "authors": "Asiri, A. A., Iqbal, A., Ferzund, J., Ali, T., Aamir, M., Alshamrani, K. A., Alshamrani, H. A., Alqahtani, F. F., Irfan, M., & Alshehri, A. H. D.",
+  "doi": "10.32604/cmc.2022.029000",
+  "url": "https://doi.org/10.32604/cmc.2022.029000",
+  "apa": "Asiri, A. A., Iqbal, A., Ferzund, J., Ali, T., Aamir, M., Alshamrani, K. A., Alshamrani, H. A., Alqahtani, F. F., Irfan, M., & Alshehri, A. H. D. (2022). A novel hybrid machine learning approach for classification of brain tumor images. Computers, Materials & Continua, 73(1), 641–655. https://doi.org/10.32604/cmc.2022.029000",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p08"
+ },
+ {
+  "title": "Investigating of Classification Algorithms for Heart Disease Risk Prediction",
+  "venue": "Journal of Intelligent Medicine and Healthcare",
+  "year": 2022,
+  "authors": "Mary, N., Khan, B., Asiri, A. A., Muhammad, F., Alqhtani, S., Mehdar, K. M., Halwani, H. T., Aleyani, T., & Alshamrani, K. A.",
+  "doi": "10.32604/jimh.2022.030161",
+  "url": "https://doi.org/10.32604/jimh.2022.030161",
+  "apa": "Mary, N., Khan, B., Asiri, A. A., Muhammad, F., Alqhtani, S., Mehdar, K. M., Halwani, H. T., Aleyani, T., & Alshamrani, K. A. (2022). Investigating of classification algorithms for heart disease risk prediction. Journal of Intelligent Medicine and Healthcare, 1(1), 11–31. https://doi.org/10.32604/jimh.2022.030161",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": false,
+  "id": "p07"
+ },
+ {
+  "title": "Saudi Arabian health workers’ perception and attitudes toward magnetic resonance imaging safety",
+  "venue": "Journal of Radiology Nursing",
+  "year": 2021,
+  "authors": "Alelyani, M., Alqahtani, M. S., Alamri, S. A., Alghamdi, A. H., Alghamdi, A. J., Asiri, A. A., Alshehri, N., Shafei, A., & Assiri, A.",
+  "doi": "10.1016/j.jradnu.2021.03.004",
+  "url": "https://doi.org/10.1016/j.jradnu.2021.03.004",
+  "apa": "Alelyani, M., Alqahtani, M. S., Alamri, S. A., Alghamdi, A. H., Alghamdi, A. J., Asiri, A. A., Alshehri, N., Shafei, A., & Assiri, A. (2021). Saudi Arabian health workers’ perception and attitudes toward magnetic resonance imaging safety. Journal of Radiology Nursing, 40(3), 279–285. https://doi.org/10.1016/j.jradnu.2021.03.004",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "mri",
+   "safety-dose"
+  ],
+  "firstAuthor": false,
+  "id": "p06"
+ },
+ {
+  "title": "Comparison between 2D and 3D MEDIC for human cervical spinal cord MRI at 3T",
+  "venue": "Journal of Medical Radiation Sciences",
+  "year": 2021,
+  "authors": "Asiri, A., Dimpudus, F., Atcheson, N., Al-Najjar, A., McMahon, K. L., & Kurniawan, N. D.",
+  "doi": "10.1002/jmrs.433",
+  "url": "https://doi.org/10.1002/jmrs.433",
+  "apa": "Asiri, A., Dimpudus, F., Atcheson, N., Al-Najjar, A., McMahon, K. L., & Kurniawan, N. D. (2021). Comparison between 2D and 3D MEDIC for human cervical spinal cord MRI at 3T. Journal of Medical Radiation Sciences, 68(1), 4–12. https://doi.org/10.1002/jmrs.433",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "mri",
+   "spinal-cord"
+  ],
+  "firstAuthor": true,
+  "id": "p05"
+ },
+ {
+  "title": "Assessment of Imaging Protocol and Patients Radiation Exposure in Computed Tomography Colonography",
+  "venue": "Applied Sciences",
+  "year": 2021,
+  "authors": "Alsufayan, M., Sulieman, A., Moslem, R., Asiri, A., Alomary, A., Alanazi, B. M., Aldossari, H., Alonazi, B., & Bradley, D. A.",
+  "doi": "10.3390/app11114761",
+  "url": "https://doi.org/10.3390/app11114761",
+  "apa": "Alsufayan, M., Sulieman, A., Moslem, R., Asiri, A., Alomary, A., Alanazi, B. M., Aldossari, H., Alonazi, B., & Bradley, D. A. (2021). Assessment of imaging protocol and patients radiation exposure in computed tomography colonography. Applied Sciences, 11(11), 4761. https://doi.org/10.3390/app11114761",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "safety-dose"
+  ],
+  "firstAuthor": false,
+  "id": "p04"
+ },
+ {
+  "title": "Radiologists’ Knowledge and Attitudes towards CT Radiation Dose and Exposure in Saudi Arabia—A Survey Study",
+  "venue": "Medical Sciences",
+  "year": 2020,
+  "authors": "Almohiy, H. M., Hussein, K., Alqahtani, M., Elshiekh, E., Loaz, O., Alasmari, A., Saad, M., Adam, M., Mukhtar, E., Alelyani, M., Alshahrani, M., Abuhadi, N., Alshumrani, G., Almazzah, A., Alsleem, H., Almohiy, N., Alrwaili, A., Alam, M. M., Asiri, A., … Saade, C.",
+  "doi": "10.3390/medsci8030027",
+  "url": "https://doi.org/10.3390/medsci8030027",
+  "apa": "Almohiy, H. M., Hussein, K., Alqahtani, M., Elshiekh, E., Loaz, O., Alasmari, A., Saad, M., Adam, M., Mukhtar, E., Alelyani, M., Alshahrani, M., Abuhadi, N., Alshumrani, G., Almazzah, A., Alsleem, H., Almohiy, N., Alrwaili, A., Alam, M. M., Asiri, A., … Saade, C. (2020). Radiologists’ knowledge and attitudes towards CT radiation dose and exposure in Saudi Arabia—A survey study. Medical Sciences, 8(3), 27. https://doi.org/10.3390/medsci8030027",
+  "type": "journal",
+  "new": false,
+  "topics": [
+   "safety-dose"
+  ],
+  "firstAuthor": false,
+  "id": "p03"
+ },
+ {
+  "title": "Ex vivo MRI template of the human cervical cord at 80μm isotropic resolution",
+  "venue": "Proceedings of the 28th Annual Meeting of ISMRM",
+  "year": 2020,
+  "authors": "Gros, C., Asiri, A., De Leener, B., Watson, C., Cowin, G., Ruitenberg, M., Kurniawan, N., & Cohen-Adad, J.",
+  "doi": null,
+  "url": "https://archive.ismrm.org/2020/1171.html",
+  "apa": "Gros, C., Asiri, A., De Leener, B., Watson, C., Cowin, G., Ruitenberg, M., Kurniawan, N., & Cohen-Adad, J. (2020). Ex vivo MRI template of the human cervical cord at 80μm isotropic resolution. In Proceedings of the 28th Annual Meeting of the International Society for Magnetic Resonance in Medicine (ISMRM) (Abstract No. 1171).",
+  "type": "conference",
+  "new": false,
+  "topics": [
+   "mri",
+   "spinal-cord"
+  ],
+  "firstAuthor": false,
+  "id": "p02"
+ },
+ {
+  "title": "Comparison between 2D and 3D MEDIC in human cervical spinal cord at 3T",
+  "venue": "Proceedings of the 26th Annual Meeting of ISMRM",
+  "year": 2018,
+  "authors": "Asiri, A., Dimpudus, F., Alnajjar, A., McMahon, K., & Kurniawan, N.",
+  "doi": null,
+  "url": "https://archive.ismrm.org/2018/3193.html",
+  "apa": "Asiri, A., Dimpudus, F., Alnajjar, A., McMahon, K., & Kurniawan, N. (2018). Comparison between 2D and 3D MEDIC in human cervical spinal cord at 3T. In Proceedings of the 26th Annual Meeting of the International Society for Magnetic Resonance in Medicine (ISMRM) (Abstract No. 3193).",
+  "type": "conference",
+  "new": false,
+  "topics": [
+   "mri",
+   "spinal-cord"
+  ],
+  "firstAuthor": true,
+  "id": "p01"
+ }
+]

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>د. عبدالله العاصمي — السيرة الذاتية</title>
+<meta name="claude:search" content="An interactive bilingual Arabic and English CV website for an MRI and neuroimaging academic. Visitors switch language, browse a career timeline, search and filter a publication list, view media appearances and find contact links. It looks like a polished personal portfolio with a portrait on a dark graphite hero and a stylised MRI slice graphic.">
+<meta name="description" content="Dr. Abdullah Ali Alasmy (Abdullah A. Asiri) — Associate Professor of Radiological Sciences, Najran University. MRI & neuroimaging consultant.">
+<meta property="og:title" content="Dr. Abdullah Alasmy — MRI & Neuroimaging">
+<meta property="og:image" content="assets/img/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top" data-t="brand">د. عبدالله العاصمي</a>
+    <nav class="scroll" id="nav"></nav>
+    <button id="lang" class="lang" type="button" aria-label="Switch language">EN</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="kicker" id="h-sub"></p>
+        <h1 id="h-name"></h1>
+        <p class="role" id="h-title"></p>
+        <p class="pubas" id="h-pubas"></p>
+        <p class="lead" id="h-summary"></p>
+        <div class="cta">
+          <a class="btn primary" href="#research" data-t="ctaPubs"></a>
+          <a class="btn ghost" href="#contact" data-t="ctaContact"></a>
+        </div>
+      </div>
+      <figure class="hero-pic">
+        <svg class="mri" viewBox="0 0 400 400" aria-hidden="true" id="mri"></svg>
+        <img src="assets/img/profile.jpg" alt="" id="h-photo" width="693" height="800">
+      </figure>
+    </div>
+    <div class="wrap stats" id="stats"></div>
+  </section>
+
+  <section id="about" class="band">
+    <div class="wrap two">
+      <div>
+        <h2 data-t="sAbout"></h2>
+        <p class="big" id="about-text"></p>
+      </div>
+      <div>
+        <h3 data-t="sInterests"></h3>
+        <ul class="chips" id="interests"></ul>
+        <h3 data-t="sSkills"></h3>
+        <ul class="chips soft" id="skills"></ul>
+        <h3 data-t="sTeaching"></h3>
+        <ul class="chips soft" id="teaching"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="band alt">
+    <div class="wrap">
+      <h2 data-t="sExp"></h2>
+      <div class="seg" id="exp-filter" role="group"></div>
+      <ol class="timeline" id="timeline"></ol>
+      <h3 data-t="sOther"></h3>
+      <ul class="other" id="other"></ul>
+    </div>
+  </section>
+
+  <section id="education" class="band">
+    <div class="wrap">
+      <h2 data-t="sEdu"></h2>
+      <div class="edu" id="edu"></div>
+      <h2 class="mt" data-t="sAwards"></h2>
+      <div class="awards" id="awards"></div>
+    </div>
+  </section>
+
+  <section id="research" class="band dark">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <h2 data-t="sResearch"></h2>
+          <p class="muted" data-t="researchLead"></p>
+        </div>
+        <a class="btn primary" id="scholar" target="_blank" rel="noopener" data-t="scholar"></a>
+      </div>
+      <div class="years" id="years" aria-label="Publications per year"></div>
+      <div class="tools">
+        <input id="q" type="search" autocomplete="off">
+        <select id="sort" aria-label="Sort"></select>
+      </div>
+      <div class="filters" id="topics"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <ol class="pubs" id="pubs"></ol>
+      <div class="more" id="more"></div>
+    </div>
+  </section>
+
+  <section id="leadership" class="band">
+    <div class="wrap">
+      <h2 data-t="sLead"></h2>
+      <p class="muted" data-t="leadLead"></p>
+      <div class="seg" id="com-filter" role="group"></div>
+      <ul class="coms" id="coms"></ul>
+      <h2 class="mt" data-t="sInit"></h2>
+      <div class="inits" id="inits"></div>
+    </div>
+  </section>
+
+  <section id="media" class="band alt">
+    <div class="wrap">
+      <h2 data-t="sMedia"></h2>
+      <p class="muted" data-t="mediaLead"></p>
+      <div class="feature" id="feature"></div>
+      <div class="seg" id="media-filter" role="group"></div>
+      <div class="media" id="media-grid"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="band dark">
+    <div class="wrap two">
+      <div>
+        <h2 data-t="sContact"></h2>
+        <p class="muted" data-t="contactLead"></p>
+        <ul class="links" id="links"></ul>
+      </div>
+      <div class="snap">
+        <img src="assets/img/snapcode.jpg" alt="Snapchat code dr.alasmy" width="334" height="500" loading="lazy">
+        <p data-t="snapScan"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p id="foot-name"></p>
+    <p><a href="print.html" data-t="printCv"></a> · <span data-t="updated"></span> <span id="updated"></span></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

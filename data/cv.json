@@ -1,0 +1,906 @@
+{
+  "meta": {
+    "lastUpdated": "2026-12-15",
+    "note": "Single source of truth for the CV. Every text field is bilingual {ar, en}. Edit here; the website and the printable CV both read this file."
+  },
+  "profile": {
+    "name": {
+      "ar": "د. عبدالله بن علي العاصمي",
+      "en": "Dr. Abdullah Ali Alasmy"
+    },
+    "publishedAs": {
+      "ar": "يَنشر علمياً باسم: Abdullah A. Asiri",
+      "en": "Publishes as: Abdullah A. Asiri"
+    },
+    "title": {
+      "ar": "أستاذ مشارك بقسم العلوم الإشعاعية — جامعة نجران",
+      "en": "Associate Professor, Department of Radiological Sciences — Najran University"
+    },
+    "subtitle": {
+      "ar": "استشاري التصوير العصبي والرنين المغناطيسي",
+      "en": "Consultant in Neuroimaging & Magnetic Resonance Imaging (MRI)"
+    },
+    "photo": "assets/img/profile.jpg",
+    "summary": {
+      "ar": "أكاديمي وباحث سعودي متخصص في التصوير العصبي والرنين المغناطيسي، حاصل على الدكتوراه في تصوير إصابات الحبل الشوكي من جامعة كوينزلاند بأستراليا. يجمع بين البحث العلمي في تطبيقات الذكاء الاصطناعي على صور الرنين المغناطيسي، والقيادة الأكاديمية في الابتعاث والتعاون الدولي، والعمل المجتمعي في نشر الوعي الصحي وتطوير الذات.",
+      "en": "Saudi academic and researcher specialising in neuroimaging and MRI, with a PhD in spinal cord injury imaging from The University of Queensland, Australia. His work combines research on artificial intelligence for MRI, academic leadership in scholarships and international cooperation, and community outreach in health awareness and personal development."
+    },
+    "interests": [
+      {
+        "ar": "الرنين المغناطيسي (MRI)",
+        "en": "Magnetic Resonance Imaging"
+      },
+      {
+        "ar": "التصوير العصبي",
+        "en": "Neuroimaging"
+      },
+      {
+        "ar": "تصوير الحبل الشوكي",
+        "en": "Spinal cord MRI"
+      },
+      {
+        "ar": "الذكاء الاصطناعي في التصوير الطبي",
+        "en": "AI in medical imaging"
+      },
+      {
+        "ar": "تشخيص أورام الدماغ بالتعلم العميق",
+        "en": "Deep learning for brain tumours"
+      },
+      {
+        "ar": "سلامة الرنين المغناطيسي",
+        "en": "MRI safety"
+      },
+      {
+        "ar": "الابتعاث والدراسات العليا",
+        "en": "Scholarships & graduate studies"
+      }
+    ]
+  },
+  "contact": {
+    "email": "dr.alasmy@gmail.com",
+    "workEmail": "aaalasmy@nu.edu.sa",
+    "x": {
+      "handle": "dr_alasmy",
+      "url": "https://x.com/dr_alasmy"
+    },
+    "snapchat": {
+      "handle": "dr.alasmy",
+      "url": "https://www.snapchat.com/add/dr.alasmy",
+      "snapcode": "assets/img/snapcode.jpg"
+    },
+    "scholar": "https://scholar.google.com/citations?user=Zoqn2TwAAAAJ&hl=en",
+    "university": "https://portal.nu.edu.sa/ar/web/aaalasmy",
+    "location": {
+      "ar": "نجران، المملكة العربية السعودية",
+      "en": "Najran, Saudi Arabia"
+    }
+  },
+  "stats": [
+    {
+      "value": 32,
+      "label": {
+        "ar": "منشوراً علمياً",
+        "en": "Publications"
+      },
+      "key": "pubs"
+    },
+    {
+      "value": 15,
+      "suffix": "+",
+      "label": {
+        "ar": "عاماً في الأشعة والتعليم",
+        "en": "Years in radiology & academia"
+      }
+    },
+    {
+      "value": 20,
+      "suffix": "+",
+      "label": {
+        "ar": "لجنة ومجلساً",
+        "en": "Committees & councils"
+      }
+    },
+    {
+      "value": 2,
+      "label": {
+        "ar": "جائزة دولية",
+        "en": "International awards"
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": {
+        "ar": "دكتوراه الفلسفة — تصوير إصابات الحبل الشوكي بالرنين المغناطيسي",
+        "en": "Doctor of Philosophy (PhD) — MRI of Spinal Cord Injury"
+      },
+      "institution": {
+        "ar": "جامعة كوينزلاند، أستراليا — ضمن أفضل 50 جامعة في العالم",
+        "en": "The University of Queensland, Australia — a world top-50 university"
+      },
+      "year": "2018",
+      "detail": {
+        "ar": "مُنحت الدرجة في 20 ديسمبر 2018 — مركز التصوير المتقدم (CAI)",
+        "en": "Conferred 20 December 2018 — Centre for Advanced Imaging (CAI)"
+      }
+    },
+    {
+      "degree": {
+        "ar": "ماجستير تقنية الرنين المغناطيسي",
+        "en": "Master of Magnetic Resonance Technology"
+      },
+      "institution": {
+        "ar": "جامعة كوينزلاند، أستراليا",
+        "en": "The University of Queensland, Australia"
+      },
+      "year": "2014"
+    },
+    {
+      "degree": {
+        "ar": "بكالوريوس الأشعة التشخيصية — بتقدير جيد جداً",
+        "en": "Bachelor of Diagnostic Radiology — Very Good"
+      },
+      "institution": {
+        "ar": "جامعة الملك خالد، أبها — كلية العلوم الطبية التطبيقية",
+        "en": "King Khalid University, Abha — College of Applied Medical Sciences"
+      },
+      "year": "2009"
+    }
+  ],
+  "experience": [
+    {
+      "role": {
+        "ar": "أستاذ مشارك واستشاري التصوير العصبي والرنين المغناطيسي",
+        "en": "Associate Professor & Consultant, Neuroimaging and MRI"
+      },
+      "org": {
+        "ar": "قسم العلوم الإشعاعية، كلية العلوم الطبية التطبيقية، جامعة نجران",
+        "en": "Dept. of Radiological Sciences, College of Applied Medical Sciences, Najran University"
+      },
+      "period": {
+        "ar": "حالياً",
+        "en": "Present"
+      },
+      "type": "academic",
+      "current": true
+    },
+    {
+      "role": {
+        "ar": "مشرف إدارة الابتعاث والتعاون الدولي",
+        "en": "Supervisor, Scholarships & International Cooperation"
+      },
+      "org": {
+        "ar": "وكالة الجامعة للدراسات العليا والبحث العلمي، جامعة نجران",
+        "en": "Vice-Presidency for Graduate Studies & Scientific Research, Najran University"
+      },
+      "period": {
+        "ar": "2021 – 2025",
+        "en": "2021 – 2025"
+      },
+      "type": "leadership"
+    },
+    {
+      "role": {
+        "ar": "مستشار وكيل الجامعة للدراسات العليا والبحث العلمي",
+        "en": "Advisor to the Vice-President for Graduate Studies & Scientific Research"
+      },
+      "org": {
+        "ar": "جامعة نجران",
+        "en": "Najran University"
+      },
+      "period": {
+        "ar": "تكليف وتجديد",
+        "en": "Appointed & renewed"
+      },
+      "type": "leadership"
+    },
+    {
+      "role": {
+        "ar": "وكيل كلية العلوم الطبية التطبيقية للشؤون التعليمية",
+        "en": "Vice Dean for Academic Affairs, College of Applied Medical Sciences"
+      },
+      "org": {
+        "ar": "جامعة نجران",
+        "en": "Najran University"
+      },
+      "period": {
+        "ar": "2021 – 2022",
+        "en": "2021 – 2022"
+      },
+      "type": "leadership"
+    },
+    {
+      "role": {
+        "ar": "رئيس قسم العلوم الإشعاعية (فترتان)",
+        "en": "Head of the Department of Radiological Sciences (two terms)"
+      },
+      "org": {
+        "ar": "كلية العلوم الطبية التطبيقية، جامعة نجران",
+        "en": "College of Applied Medical Sciences, Najran University"
+      },
+      "period": {
+        "ar": "2019 – 2023",
+        "en": "2019 – 2023"
+      },
+      "type": "leadership"
+    },
+    {
+      "role": {
+        "ar": "مشرف إدارة الابتعاث والتدريب",
+        "en": "Supervisor, Scholarships & Training Administration"
+      },
+      "org": {
+        "ar": "وكالة الجامعة للدراسات العليا والبحث العلمي، جامعة نجران",
+        "en": "Vice-Presidency for Graduate Studies & Scientific Research, Najran University"
+      },
+      "period": {
+        "ar": "2019 – 2021",
+        "en": "2019 – 2021"
+      },
+      "type": "leadership"
+    },
+    {
+      "role": {
+        "ar": "أستاذ مساعد",
+        "en": "Assistant Professor"
+      },
+      "org": {
+        "ar": "قسم العلوم الإشعاعية، جامعة نجران",
+        "en": "Dept. of Radiological Sciences, Najran University"
+      },
+      "period": {
+        "ar": "2018 – 2022",
+        "en": "2018 – 2022"
+      },
+      "type": "academic"
+    },
+    {
+      "role": {
+        "ar": "محاضر مشارك ومشرف على رسائل ماجستير",
+        "en": "Associate Lecturer & Master's Thesis Supervisor"
+      },
+      "org": {
+        "ar": "جامعة كوينزلاند، أستراليا",
+        "en": "The University of Queensland, Australia"
+      },
+      "period": {
+        "ar": "2015 – 2018",
+        "en": "2015 – 2018"
+      },
+      "type": "academic"
+    },
+    {
+      "role": {
+        "ar": "محاضر",
+        "en": "Lecturer"
+      },
+      "org": {
+        "ar": "قسم العلوم الإشعاعية، جامعة نجران",
+        "en": "Dept. of Radiological Sciences, Najran University"
+      },
+      "period": {
+        "ar": "2015 – 2018",
+        "en": "2015 – 2018"
+      },
+      "type": "academic"
+    },
+    {
+      "role": {
+        "ar": "معيد",
+        "en": "Teaching Assistant"
+      },
+      "org": {
+        "ar": "قسم العلوم الإشعاعية، جامعة نجران",
+        "en": "Dept. of Radiological Sciences, Najran University"
+      },
+      "period": {
+        "ar": "2010 – 2015",
+        "en": "2010 – 2015"
+      },
+      "type": "academic"
+    },
+    {
+      "role": {
+        "ar": "أخصائي أشعة (سنة الامتياز)",
+        "en": "Radiology Specialist (Internship)"
+      },
+      "org": {
+        "ar": "مدينة الملك عبدالعزيز الطبية — مستشفى الحرس الوطني بجدة",
+        "en": "King Abdulaziz Medical City — National Guard Hospital, Jeddah"
+      },
+      "period": {
+        "ar": "2009 – 2010",
+        "en": "2009 – 2010"
+      },
+      "type": "clinical"
+    }
+  ],
+  "otherRoles": [
+    {
+      "role": {
+        "ar": "مؤسس تجمّع الرنين المغناطيسي السعودي",
+        "en": "Founder, Saudi MRI Community"
+      },
+      "period": {
+        "ar": "منذ 2016",
+        "en": "Since 2016"
+      }
+    },
+    {
+      "role": {
+        "ar": "مستشار رئيس نادي الطلبة السعوديين — الملحقية الثقافية بأستراليا",
+        "en": "Advisor to the President, Saudi Students Club — Saudi Cultural Mission, Australia"
+      },
+      "period": {
+        "ar": "2016 – 2018",
+        "en": "2016 – 2018"
+      }
+    },
+    {
+      "role": {
+        "ar": "رئيس نادي الطلبة السعوديين في بريزبن — الملحقية الثقافية بأستراليا",
+        "en": "President, Saudi Students Club, Brisbane — Saudi Cultural Mission, Australia"
+      },
+      "period": {
+        "ar": "2015",
+        "en": "2015"
+      }
+    },
+    {
+      "role": {
+        "ar": "مدرب معتمد (TOT)",
+        "en": "Certified Trainer (TOT)"
+      },
+      "period": {
+        "ar": "",
+        "en": ""
+      }
+    }
+  ],
+  "committees": [
+    {
+      "name": {
+        "ar": "اللجنة الدائمة للتعاون الدولي بالجامعة",
+        "en": "University Standing Committee for International Cooperation"
+      },
+      "role": "chair",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "اللجنة الدائمة لقياس الارتباط الوظيفي بالجامعة",
+        "en": "University Standing Committee for Employee Engagement"
+      },
+      "role": "chair",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "فريق تأهيل إدارة الابتعاث والتعاون الدولي لشهادة الأيزو ISO 9001",
+        "en": "ISO 9001 Certification Team, Scholarships & International Cooperation"
+      },
+      "role": "chair",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "اللجنة الفرعية لإعداد دليل الضوابط (اللجنة الدائمة للخطط والنظام الدراسي)",
+        "en": "Sub-committee for the Regulations Guide (Standing Committee for Study Plans)"
+      },
+      "role": "chair",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "اللجنة الدائمة للابتعاث والتدريب بالجامعة (عدة دورات)",
+        "en": "University Standing Committee for Scholarships & Training (several terms)"
+      },
+      "role": "member",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "اللجنة الدائمة للخطط والنظام الدراسي بالجامعة",
+        "en": "University Standing Committee for Study Plans & Academic System"
+      },
+      "role": "member",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "اللجنة الدائمة للإشراف على استكمال مشروع المستشفى الجامعي",
+        "en": "Standing Committee Supervising Completion of the University Hospital"
+      },
+      "role": "member",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "مجلس الصندوق الخيري لدعم برامج المنح بالجامعة",
+        "en": "Council of the Charitable Fund Supporting Grant Programmes"
+      },
+      "role": "member",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "اللجنة الدائمة للشراكات والاتفاقيات والفعاليات البحثية",
+        "en": "Standing Committee for Partnerships, Agreements & Research Events"
+      },
+      "role": "member",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "لجنة دراسة التخصصات النادرة في الجامعة",
+        "en": "Committee for Studying Rare Specialties"
+      },
+      "role": "member",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "لجان هيئة التخصصات الصحية لنواتج تعلم برامج الأشعة",
+        "en": "Saudi Commission for Health Specialties — Radiology Learning Outcomes Committees"
+      },
+      "role": "member",
+      "level": "national"
+    },
+    {
+      "name": {
+        "ar": "اللجنة التنفيذية لتحول الخطط الدراسية بكلية العلوم الطبية التطبيقية",
+        "en": "Executive Committee for Study-Plan Transformation, College of AMS"
+      },
+      "role": "vice",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "لجنة كنترول الامتحانات بالكلية (1443–1444هـ)",
+        "en": "College Examinations Control Committee (2022–2023)"
+      },
+      "role": "chair",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "لجنة العلاقات العامة والإعلام بالكلية",
+        "en": "College Public Relations & Media Committee"
+      },
+      "role": "chair",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "لجنة الموقع الإلكتروني لكلية العلوم الطبية التطبيقية",
+        "en": "College Website Committee"
+      },
+      "role": "chair",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "لجنة الاعتماد البرامجي بقسم العلوم الإشعاعية",
+        "en": "Programme Accreditation Committee, Radiological Sciences"
+      },
+      "role": "chair",
+      "level": "department"
+    },
+    {
+      "name": {
+        "ar": "لجنة الاعتماد الأكاديمي بالكلية",
+        "en": "College Academic Accreditation Committee"
+      },
+      "role": "member",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "لجنة التخطيط والمتابعة بالكلية",
+        "en": "College Planning & Follow-up Committee"
+      },
+      "role": "member",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "مجلس وحدة التطوير والجودة بالكلية",
+        "en": "College Development & Quality Unit Council"
+      },
+      "role": "member",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "لجنة البحث العلمي والمؤتمرات بالكلية",
+        "en": "College Scientific Research & Conferences Committee"
+      },
+      "role": "member",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "لجنة متابعة انتقال مجمع الكليات الصحية (شطر الطالبات)",
+        "en": "Committee for Relocating the Health Colleges Complex (Female Campus)"
+      },
+      "role": "member",
+      "level": "university"
+    },
+    {
+      "name": {
+        "ar": "نائب رئيس قسم العلوم الإشعاعية",
+        "en": "Deputy Head, Department of Radiological Sciences"
+      },
+      "role": "vice",
+      "level": "department"
+    },
+    {
+      "name": {
+        "ar": "مجلس كلية العلوم الطبية التطبيقية",
+        "en": "Council of the College of Applied Medical Sciences"
+      },
+      "role": "member",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "مجلس قسم العلوم الإشعاعية",
+        "en": "Council of the Department of Radiological Sciences"
+      },
+      "role": "member",
+      "level": "department"
+    }
+  ],
+  "awards": [
+    {
+      "title": {
+        "ar": "جائزة الاستحقاق مع مرتبة الشرف العليا (Summa Cum Laude) — الجمعية الدولية للرنين المغناطيسي في الطب ISMRM",
+        "en": "ISMRM Summa Cum Laude Merit Award — International Society for Magnetic Resonance in Medicine"
+      },
+      "detail": {
+        "ar": "عن بحث تصوير الحبل الشوكي — سنغافورة",
+        "en": "For spinal cord imaging research — Singapore"
+      },
+      "year": "2016",
+      "icon": "medal"
+    },
+    {
+      "title": {
+        "ar": "الفائز بمسابقة «بحث الدكتوراه في ثلاث دقائق» (3MT)",
+        "en": "Winner, Three Minute Thesis (3MT) Competition"
+      },
+      "detail": {
+        "ar": "مركز التصوير المتقدم، جامعة كوينزلاند، أستراليا",
+        "en": "Centre for Advanced Imaging, The University of Queensland, Australia"
+      },
+      "year": "2018",
+      "icon": "trophy"
+    }
+  ],
+  "skills": [
+    {
+      "ar": "مهارات بحثية",
+      "en": "Research"
+    },
+    {
+      "ar": "تخطيط استراتيجي",
+      "en": "Strategic planning"
+    },
+    {
+      "ar": "إدارة تنفيذية وإدارة التغيير",
+      "en": "Executive & change management"
+    },
+    {
+      "ar": "تنظيم الفعاليات",
+      "en": "Event organisation"
+    },
+    {
+      "ar": "تواصل فعّال",
+      "en": "Effective communication"
+    },
+    {
+      "ar": "التحدث أمام الجمهور",
+      "en": "Public speaking"
+    },
+    {
+      "ar": "التدريب (مدرب معتمد TOT)",
+      "en": "Training (certified TOT)"
+    },
+    {
+      "ar": "الجودة والاعتماد الأكاديمي",
+      "en": "Quality & academic accreditation"
+    }
+  ],
+  "teaching": [
+    {
+      "ar": "تقنية الرنين المغناطيسي",
+      "en": "MRI Technology"
+    },
+    {
+      "ar": "مناهج البحث العلمي",
+      "en": "Research Methods"
+    },
+    {
+      "ar": "التدريب السريري",
+      "en": "Clinical Training"
+    },
+    {
+      "ar": "مشروع التخرج البحثي",
+      "en": "Graduation Research Project"
+    }
+  ],
+  "media": [
+    {
+      "kind": "tv",
+      "title": {
+        "ar": "تخيّل أن هذا ما يحدث داخل جسمك أثناء خضوعك لأشعة الرنين المغناطيسي!",
+        "en": "Imagine what happens inside your body during an MRI scan!"
+      },
+      "outlet": {
+        "ar": "شبكة المجد",
+        "en": "Al-Majd Network"
+      },
+      "desc": {
+        "ar": "لقاء تلفزيوني يشرح فيه آلية عمل الرنين المغناطيسي ويجيب عن أسئلة المتصلين حول سلامة الفحص والصبغة والطب النووي.",
+        "en": "TV interview explaining how MRI works and answering callers' questions on scan safety, contrast agents and nuclear medicine."
+      },
+      "youtube": "bQRib7SI1fc",
+      "image": "assets/img/media-almajd.jpg",
+      "url": "https://www.youtube.com/watch?v=bQRib7SI1fc",
+      "more": {
+        "url": "https://www.youtube.com/results?search_query=%D8%B4%D8%A8%D9%83%D8%A9+%D8%A7%D9%84%D9%85%D8%AC%D8%AF+%D8%A7%D9%84%D8%B1%D9%86%D9%8A%D9%86+%D8%A7%D9%84%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A+%D8%AF.+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87",
+        "label": {
+          "ar": "مقاطع أخرى من اللقاء على قناة المجد",
+          "en": "More clips from the interview on Al-Majd"
+        }
+      },
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "kind": "podcast",
+      "title": {
+        "ar": "بودكاست «دستور» — في دستور.. تتضح الرؤية",
+        "en": "\"Dastoor\" Podcast — Where the vision becomes clear"
+      },
+      "outlet": {
+        "ar": "استوديوهات الإنتاج الإعلامي — جامعة نجران",
+        "en": "Najran University Media Production Studios"
+      },
+      "desc": {
+        "ar": "ضيف الحلقة مع د. حسن الزهراني، حوار حول الرؤية والتطوير والتجربة الأكاديمية.",
+        "en": "Episode guest alongside Dr. Hassan Alzahrani — a conversation on vision, development and the academic journey."
+      },
+      "image": "assets/img/media-podcast-dastoor.jpg",
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "kind": "webinar",
+      "title": {
+        "ar": "الرنين المغناطيسي الانتشاري: المبادئ الأساسية والتطبيقات",
+        "en": "Diffusion MRI: Basic Principles and Applications"
+      },
+      "outlet": {
+        "ar": "محاضرة علمية معتمدة — 5 ساعات تعليم طبي مستمر (CME)",
+        "en": "Accredited scientific webinar — 5 CME hours"
+      },
+      "date": "2020-06-13",
+      "image": "assets/img/media-diffusion-webinar.jpg",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "kind": "workshop",
+      "title": {
+        "ar": "ورشة الرنين المغناطيسي: الأساسيات والتطبيقات",
+        "en": "MRI Workshop: Basics and Applications"
+      },
+      "outlet": {
+        "ar": "الملتقى العلمي الأول للكليات الصحية — بالتعاون مع مستشفى الملك خالد بنجران (16 ساعة CME)",
+        "en": "1st Scientific Forum of the Health Colleges — with King Khalid Hospital, Najran (16 CME hours)"
+      },
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "kind": "course",
+      "title": {
+        "ar": "الإيجابية والتحفيز",
+        "en": "Positivity and Motivation"
+      },
+      "outlet": {
+        "ar": "عمادة الموارد البشرية — برنامج «إثراء» لتطوير الكادر الأكاديمي والإداري",
+        "en": "Deanship of Human Resources — \"Ithraa\" staff development programme"
+      },
+      "image": "assets/img/media-positivity-course.jpg",
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "kind": "course",
+      "title": {
+        "ar": "برنامج الثقة بالنفس (سلسلة لقاءات)",
+        "en": "Self-Confidence Programme (series)"
+      },
+      "outlet": {
+        "ar": "جمعية التنمية الأسرية «سعداء» بنجران — وجمعية التنمية الاجتماعية بشرق نجران",
+        "en": "Family Development Association \"Sua'daa\", Najran — and East Najran Social Development Association"
+      },
+      "image": "assets/img/media-family-program.jpg",
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "kind": "talk",
+      "title": {
+        "ar": "الابتعاث: فرص وتحديات",
+        "en": "Scholarships: Opportunities and Challenges"
+      },
+      "outlet": {
+        "ar": "لقاء إلكتروني مفتوح",
+        "en": "Online open session"
+      },
+      "date": "2023-05-09",
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "kind": "talk",
+      "title": {
+        "ar": "ساعة مع د. عبدالله العاصمي — إضاءات للباحثين",
+        "en": "An Hour with Dr. Abdullah Alasmy — Insights for Researchers"
+      },
+      "outlet": {
+        "ar": "مجموعة الدراسات العليا",
+        "en": "Graduate Studies Group"
+      },
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "kind": "talk",
+      "title": {
+        "ar": "التميّز في الأشعة",
+        "en": "Excellence in Radiology"
+      },
+      "outlet": {
+        "ar": "نادي الأشعة — كلية العلوم الطبية التطبيقية",
+        "en": "Radiology Club — College of Applied Medical Sciences"
+      },
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "kind": "talk",
+      "title": {
+        "ar": "ندوة «عطاء وطن» — يوم التطوع السعودي والعالمي",
+        "en": "\"A Nation's Giving\" panel — Saudi & International Volunteer Day"
+      },
+      "outlet": {
+        "ar": "كلية العلوم الطبية التطبيقية وعمادة شؤون الطلاب",
+        "en": "College of AMS & Deanship of Student Affairs"
+      },
+      "tags": [
+        "community"
+      ]
+    },
+    {
+      "kind": "course",
+      "title": {
+        "ar": "الذكاء الاجتماعي — مكسب سلوكي، استراتيجية نجاح، قيمة أخلاقية",
+        "en": "Social Intelligence — behaviour, success strategy, moral value"
+      },
+      "outlet": {
+        "ar": "عمادة شؤون الطلاب ووحدة التوعية الفكرية",
+        "en": "Deanship of Student Affairs & Intellectual Awareness Unit"
+      },
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "kind": "course",
+      "title": {
+        "ar": "السيرة الذاتية والمقابلة الشخصية",
+        "en": "The CV and the Job Interview"
+      },
+      "outlet": {
+        "ar": "منصة «تدريب» — جامعة نجران",
+        "en": "\"Tadreeb\" platform — Najran University"
+      },
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "kind": "talk",
+      "title": {
+        "ar": "كيف تسوّق لنفسك",
+        "en": "How to Market Yourself"
+      },
+      "outlet": {
+        "ar": "محاضرة تطويرية",
+        "en": "Personal development talk"
+      },
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "kind": "workshop",
+      "title": {
+        "ar": "ورشة الشباب: تطلعات، تحديات، اتجاهات، أثر",
+        "en": "Youth Workshop: Aspirations, Challenges, Directions, Impact"
+      },
+      "outlet": {
+        "ar": "جمعية التواصل للخدمات الاجتماعية ورعاية الشباب بقرى آل عاصمي",
+        "en": "Al-Tawasul Association for Social Services & Youth Care, Al-Asimi villages"
+      },
+      "tags": [
+        "community"
+      ]
+    }
+  ],
+  "initiatives": [
+    {
+      "title": {
+        "ar": "الملتقى الثاني لمعيدي ومحاضري ومبتعثي جامعة نجران «المبتعث.. ثروة وطن»",
+        "en": "2nd Forum for Najran University Teaching Assistants, Lecturers & Scholars — \"The Scholar: a Nation's Wealth\""
+      },
+      "detail": {
+        "ar": "برعاية رئيس الجامعة، مع معرض للدراسة في الخارج وجلسات حوارية — 15–16 ديسمبر 2021",
+        "en": "Under the patronage of the University President, with a study-abroad exhibition and panel sessions — 15–16 Dec 2021"
+      }
+    },
+    {
+      "title": {
+        "ar": "برنامج التهيئة «ليتني كنت أعرف» للمعيدين والمحاضرين والمبتعثين",
+        "en": "\"I Wish I Had Known\" orientation programme for TAs, lecturers and scholarship students"
+      },
+      "detail": {
+        "ar": "لقاءات أسبوعية: أنظمة الابتعاث، القبولات، التهيئة النفسية والأسرية، المهارات الشخصية والبحثية",
+        "en": "Weekly sessions on scholarship regulations, admissions, psychological and family preparation, personal and research skills"
+      }
+    },
+    {
+      "title": {
+        "ar": "برنامج تهيئة اللغة الإنجليزية للمبتعثين",
+        "en": "English preparation programme for scholarship candidates"
+      },
+      "detail": {
+        "ar": "General English، Academic Writing، والتحضير لاختبارات IELTS / TOEFL",
+        "en": "General English, Academic Writing and IELTS/TOEFL preparation"
+      }
+    },
+    {
+      "title": {
+        "ar": "معرض إطلاق قياس الارتباط الوظيفي 2023",
+        "en": "Employee Engagement Survey 2023 launch exhibition"
+      },
+      "detail": {
+        "ar": "ملتقى لمنسوبي الجامعة بمشاركة 13 جهة لاستعراض خدمات بيئة العمل",
+        "en": "A university-wide event with 13 units showcasing workplace services"
+      }
+    },
+    {
+      "title": {
+        "ar": "حوارات وطنية للمبتعثين: تعزيز الانتماء والهوية الوطنية وطموحات رؤية 2030",
+        "en": "National dialogues for scholars: belonging, national identity and Vision 2030 aspirations"
+      },
+      "detail": {
+        "ar": "إدارة الابتعاث والتدريب بالتعاون مع الإدارة العامة للاتصال المؤسسي",
+        "en": "Scholarships & Training with the General Administration of Corporate Communication"
+      }
+    }
+  ]
+}
