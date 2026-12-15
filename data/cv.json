@@ -54,7 +54,14 @@
         "ar": "الابتعاث والدراسات العليا",
         "en": "Scholarships & graduate studies"
       }
-    ]
+    ],
+    "highlight": {
+      "text": {
+        "ar": "ضمن قائمة ستانفورد لأفضل 2% من العلماء في العالم — إصدار 2026",
+        "en": "Named in Stanford's World's Top 2% Scientists — 2026 edition"
+      },
+      "url": "https://explore-labs.com/en/tools/top-2-percent-scientists?q=Asiri%2C+Abdullah+A.&id=3089282"
+    }
   },
   "contact": {
     "email": "dr.alasmy@gmail.com",
@@ -99,10 +106,10 @@
       }
     },
     {
-      "value": 2,
+      "value": 3,
       "label": {
-        "ar": "جائزة دولية",
-        "en": "International awards"
+        "ar": "تميّز وجوائز دولية",
+        "en": "International honours"
       }
     }
   ],
@@ -550,6 +557,20 @@
     }
   ],
   "awards": [
+    {
+      "title": {
+        "ar": "ضمن قائمة أفضل 2% من العلماء الأكثر تأثيراً في العالم — جامعة ستانفورد وإلسفير",
+        "en": "World's Top 2% Scientists — Stanford University & Elsevier"
+      },
+      "detail": {
+        "ar": "إصدار 2026 (القائمة السنوية لاستشهادات 2025): المرتبة 365 عالمياً من 23,982 باحثاً في مجاله الفرعي (أعلى 1.52%) وفق تصنيف Scopus، وأحد 49 باحثاً من جامعة نجران في القائمة",
+        "en": "2026 edition (single-year list, 2025 citations): ranked 365 of 23,982 researchers worldwide in his Scopus subfield (top 1.52%); one of 49 Najran University researchers on the list"
+      },
+      "year": "2026",
+      "icon": "star",
+      "url": "https://explore-labs.com/en/tools/top-2-percent-scientists?q=Asiri%2C+Abdullah+A.&id=3089282",
+      "source": "Ioannidis JPA & Elsevier (2026), Mendeley Data v9, doi:10.17632/btchxktzyw.9"
+    },
     {
       "title": {
         "ar": "جائزة الاستحقاق مع مرتبة الشرف العليا (Summa Cum Laude) — الجمعية الدولية للرنين المغناطيسي في الطب ISMRM",

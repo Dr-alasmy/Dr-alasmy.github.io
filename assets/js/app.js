@@ -10,7 +10,7 @@ const T = {
     sortNew:'الأحدث أولاً', sortOld:'الأقدم أولاً', sortTitle:'حسب العنوان',
     topics:{'mri':'الرنين المغناطيسي','brain-tumor':'أورام الدماغ','ai':'الذكاء الاصطناعي','spinal-cord':'الحبل الشوكي','safety-dose':'السلامة والجرعات','medical-ai':'ذكاء اصطناعي طبي آخر'},
     firstAuthor:'باحث أول', conf:'مؤتمرات', newPub:'جديد', count:(n,t)=>`يعرض ${n} من ${t} منشوراً`,
-    doi:'فتح البحث', copy:'نسخ الاقتباس APA', copied:'تم نسخ الاقتباس', none:'لا توجد نتائج مطابقة.', reset:'إعادة الضبط', showAll:n=>`عرض جميع المنشورات (${n})`,
+    doi:'فتح البحث', copy:'نسخ الاقتباس APA', copied:'تم نسخ الاقتباس', none:'لا توجد نتائج مطابقة.', reset:'إعادة الضبط', verify:'عرض السجل في القائمة', showAll:n=>`عرض جميع المنشورات (${n})`,
     sLead:'القيادة الأكاديمية واللجان', leadLead:'رئاسة وعضوية لجان دائمة ومؤقتة ومجالس على مستوى الجامعة والكلية والقسم، وعلى المستوى الوطني.',
     roles:{chair:'رئيس',vice:'نائب',member:'عضو'}, levels:{national:'وطني',university:'الجامعة',college:'الكلية',department:'القسم'},
     sInit:'مبادرات وبرامج أسهم في إطلاقها',
@@ -33,7 +33,7 @@ const T = {
     sortNew:'Newest first', sortOld:'Oldest first', sortTitle:'By title',
     topics:{'mri':'MRI','brain-tumor':'Brain tumours','ai':'Artificial intelligence','spinal-cord':'Spinal cord','safety-dose':'Safety & dose','medical-ai':'Other medical AI'},
     firstAuthor:'First author', conf:'Conference', newPub:'New', count:(n,t)=>`Showing ${n} of ${t} publications`,
-    doi:'Open paper', copy:'Copy APA citation', copied:'Citation copied', none:'No matching publications.', reset:'Reset', showAll:n=>`Show all ${n} publications`,
+    doi:'Open paper', copy:'Copy APA citation', copied:'Citation copied', none:'No matching publications.', reset:'Reset', verify:'View the record', showAll:n=>`Show all ${n} publications`,
     sLead:'Academic leadership & committees', leadLead:'Chair and member of standing and ad-hoc committees and councils at national, university, college and department level.',
     roles:{chair:'Chair',vice:'Vice-chair',member:'Member'}, levels:{national:'National',university:'University',college:'College',department:'Department'},
     sInit:'Initiatives and programmes',
@@ -65,6 +65,7 @@ const ICON = {
   uni:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10 12 4l9 6M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18"/></svg>',
   mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
   medal:'<svg viewBox="0 0 64 64" fill="none"><path d="M20 4h10l6 16H26z" fill="#d23b33"/><path d="M44 4H34l-6 16h10z" fill="#9b2a24"/><circle cx="32" cy="40" r="19" fill="#e8c26a"/><circle cx="32" cy="40" r="13" fill="none" stroke="#a37d2c" stroke-width="2.5"/><path d="m32 31 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L32 45.4l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z" fill="#a37d2c"/></svg>',
+  star:'<svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" fill="#d23b33"/><path d="m32 14 5.3 11 12 1.7-8.7 8.4 2 11.9L32 41.4 21.4 47l2-11.9-8.7-8.4 12-1.7z" fill="#fff"/></svg>',
   trophy:'<svg viewBox="0 0 64 64" fill="none"><path d="M18 6h28v14c0 9-6 16-14 16s-14-7-14-16z" fill="#e8c26a"/><path d="M18 12H8c0 8 4 13 11 14M46 12h10c0 8-4 13-11 14" stroke="#e8c26a" stroke-width="4"/><path d="M28 36h8v10h-8z" fill="#a37d2c"/><rect x="18" y="46" width="28" height="10" rx="2" fill="#d23b33"/><text x="32" y="25" text-anchor="middle" font-size="11" font-weight="700" fill="#7a5c1c" font-family="sans-serif">3MT</text></svg>'
 };
 
@@ -95,6 +96,7 @@ function apply() {
   const P = CV.profile;
   $('#h-name').textContent = tr(P.name);
   $('#h-sub').textContent = tr(P.subtitle);
+  const hb = $('#h-badge'); if (P.highlight) { hb.href = P.highlight.url; hb.innerHTML = ICON.star + '<span>' + esc(tr(P.highlight.text)) + '</span>'; hb.hidden = false; }
   $('#h-title').textContent = tr(P.title);
   $('#h-pubas').textContent = tr(P.publishedAs);
   $('#h-summary').textContent = tr(P.summary);
@@ -132,7 +134,7 @@ function renderExp() {
 
 function renderEdu() {
   $('#edu').innerHTML = CV.education.map(x => `<article class="rv"><div class="yr">${esc(x.year)}</div><h4>${esc(tr(x.degree))}</h4><p>${esc(tr(x.institution))}</p>${x.detail ? `<p>${esc(tr(x.detail))}</p>` : ''}</article>`).join('');
-  $('#awards').innerHTML = CV.awards.map(x => `<article class="rv">${ICON[x.icon]}<div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.detail))} · ${esc(x.year)}</p></div></article>`).join('');
+  $('#awards').innerHTML = CV.awards.map(x => `<article class="rv">${ICON[x.icon]}<div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.detail))} · ${esc(x.year)}</p>${x.url ? `<p><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(T[L].verify)} ↗</a></p>` : ''}</div></article>`).join('');
 }
 
 function renderYears() {

@@ -48,6 +48,13 @@ nav a:hover,nav a.on{color:var(--on);background:#ffffff14}
   repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 48px);pointer-events:none}
 .hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end;padding-top:56px}
 .hero-text{padding-bottom:56px}
+.badge{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;padding:6px 16px 6px 6px;border-radius:999px;background:#ffffff12;border:1px solid #ffffff26;color:var(--on);text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.35}
+html[dir=rtl] .badge{padding:6px 6px 6px 16px}
+.badge svg{flex:none;width:30px;height:30px}
+.badge:hover{border-color:var(--acc);background:#d23b3326}
+.awards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.awards article:first-child{grid-column:1/-1;background:linear-gradient(120deg,#16191c 55%,#3a1614)}
+.awards a{color:var(--on)}
 .kicker{color:var(--acc);font-weight:600;margin:0 0 10px}
 .hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.05;margin:0 0 14px}
 .role{font-size:clamp(17px,2vw,21px);margin:0 0 6px}
