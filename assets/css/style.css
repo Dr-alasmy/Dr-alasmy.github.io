@@ -72,7 +72,10 @@ html[dir=rtl] .badge{padding:6px 6px 6px 16px}
 .stat.hi b{color:var(--acc)}.stat.hi b span{color:#fff;font-size:.55em}
 
 .kicker{color:var(--acc);font-weight:600;margin:0 0 10px}
-.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.05;margin:0 0 14px}
+.hero h1{font-size:clamp(26px,4.2vw,56px);line-height:1.15;margin:0 0 14px;white-space:nowrap;font-weight:500;letter-spacing:-.01em}
+.hero h1 b{font-weight:700;position:relative;display:inline-block}
+.hero h1 b::after{content:"";position:absolute;inset-inline:0;bottom:-.12em;height:.09em;border-radius:9px;background:var(--acc)}
+@media(max-width:900px){.hero h1{font-size:clamp(24px,7.4vw,46px)}}
 .role{font-size:clamp(17px,2vw,21px);margin:0 0 6px}
 .pubas{color:var(--onm);margin:0 0 22px;font-size:15px}
 .lead{color:#d6dadd;max-width:60ch;margin:0 0 28px}
