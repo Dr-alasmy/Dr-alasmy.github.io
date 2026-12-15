@@ -55,6 +55,17 @@ html[dir=rtl] .badge{padding:6px 6px 6px 16px}
 .awards{grid-template-columns:repeat(2,minmax(0,1fr))}
 .awards article:first-child{grid-column:1/-1;background:linear-gradient(120deg,#16191c 55%,#3a1614)}
 .awards a{color:var(--on)}
+.honour{display:block;background:linear-gradient(100deg,#d23b33,#9e221c);color:#fff;text-decoration:none}
+.hon-in{display:flex;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px}
+.hon-in svg{flex:none;width:44px;height:44px}
+.hon-in svg circle{fill:#fff}.hon-in svg path{fill:#d23b33}
+.hon-in>span{display:flex;flex-direction:column;flex:1;line-height:1.45}
+.hon-in b{font-size:clamp(18px,2.2vw,24px);line-height:1.2}
+.hon-in small{font-size:14.5px;opacity:.95}
+.hon-in em{flex:none;font-style:normal;font-weight:600;font-size:14px;border:1px solid #ffffff80;border-radius:999px;padding:8px 14px}
+.honour:hover .hon-in em{background:#fff;color:#b02c25}
+.stat.hi b{color:var(--acc)}.stat.hi b span{color:#fff;font-size:.55em}
+@media(max-width:600px){.hon-in{align-items:flex-start}.hon-in em{display:none}.hon-in svg{width:36px;height:36px}}
 .kicker{color:var(--acc);font-weight:600;margin:0 0 10px}
 .hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.05;margin:0 0 14px}
 .role{font-size:clamp(17px,2vw,21px);margin:0 0 6px}

@@ -96,13 +96,13 @@ function apply() {
   const P = CV.profile;
   $('#h-name').textContent = tr(P.name);
   $('#h-sub').textContent = tr(P.subtitle);
-  const hb = $('#h-badge'); if (P.highlight) { hb.href = P.highlight.url; hb.innerHTML = ICON.star + '<span>' + esc(tr(P.highlight.text)) + '</span>'; hb.hidden = false; }
+  const hb = $('#honour'); if (P.highlight) { hb.href = P.highlight.url; hb.innerHTML = `<span class="wrap hon-in">${ICON.star}<span><b>${esc(tr(P.highlight.title))}</b><small>${esc(tr(P.highlight.text))}</small></span><em>${esc(T[L].verify)} ↗</em></span>`; hb.hidden = false; }
   $('#h-title').textContent = tr(P.title);
   $('#h-pubas').textContent = tr(P.publishedAs);
   $('#h-summary').textContent = tr(P.summary);
   $('#h-photo').alt = tr(P.name);
   $('#about-text').textContent = tr(P.summary);
-  $('#stats').innerHTML = CV.stats.map(s => `<div class="stat"><b data-n="${s.key === 'pubs' ? PUBS.length : s.value}">0<span>${esc(s.suffix || '')}</span></b><small>${esc(tr(s.label))}</small></div>`).join('');
+  $('#stats').innerHTML = CV.stats.map(s => `<div class="stat${s.display ? ' hi' : ''}"><b ${s.display ? '' : `data-n="${s.key === 'pubs' ? PUBS.length : s.value}"`}>${s.display ? `<span>${L === 'ar' ? 'أفضل' : 'Top'}</span> ${esc(s.display)}` : `0<span>${esc(s.suffix || '')}</span>`}</b><small>${esc(tr(s.label))}</small></div>`).join('');
   countUp();
   const chips = a => a.map(x => `<li>${esc(tr(x))}</li>`).join('');
   $('#interests').innerHTML = chips(P.interests);
@@ -227,7 +227,7 @@ function renderContact() {
 }
 
 function countUp() {
-  document.querySelectorAll('.stat b').forEach(b => {
+  document.querySelectorAll('.stat b[data-n]').forEach(b => {
     const n = +b.dataset.n, suf = b.querySelector('span').outerHTML;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) { b.innerHTML = n + suf; return; }
     let t0; const step = t => { t0 ??= t; const k = Math.min(1, (t - t0) / 1100); b.innerHTML = Math.round(n * (1 - (1 - k) ** 3)) + suf; if (k < 1) requestAnimationFrame(step); };
@@ -259,7 +259,7 @@ $('#pubs').onclick = async e => {
   try { await navigator.clipboard.writeText(p.apa); toast(T[L].copied); } catch (err) { toast(p.apa.slice(0, 90) + '…'); }
 };
 
-Promise.all([fetch('data/cv.json').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=4').then(r => r.json()), fetch('data/publications.json?v=4').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });

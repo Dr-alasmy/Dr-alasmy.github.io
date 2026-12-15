@@ -56,9 +56,13 @@
       }
     ],
     "highlight": {
+      "title": {
+        "ar": "ضمن أفضل 2% من العلماء في العالم",
+        "en": "Among the World's Top 2% Scientists"
+      },
       "text": {
-        "ar": "ضمن قائمة ستانفورد لأفضل 2% من العلماء في العالم — إصدار 2026",
-        "en": "Named in Stanford's World's Top 2% Scientists — 2026 edition"
+        "ar": "قائمة جامعة ستانفورد وإلسفير — إصدار 2026 · المرتبة 365 عالمياً من 23,982 باحثاً (أعلى 1.52%) في مجال الرياضيات التطبيقية وفق تصنيف Scopus، ومجاله الثاني: الطب النووي والتصوير الطبي",
+        "en": "Stanford University & Elsevier list — 2026 edition · Ranked 365 of 23,982 worldwide (top 1.52%) in Applied Mathematics as classified by Scopus; secondary subfield: Nuclear Medicine & Medical Imaging"
       },
       "url": "https://explore-labs.com/en/tools/top-2-percent-scientists?q=Asiri%2C+Abdullah+A.&id=3089282"
     }
@@ -106,10 +110,10 @@
       }
     },
     {
-      "value": 3,
+      "display": "2%",
       "label": {
-        "ar": "تميّز وجوائز دولية",
-        "en": "International honours"
+        "ar": "ضمن أفضل علماء العالم — ستانفورد 2026",
+        "en": "World's top scientists — Stanford 2026"
       }
     }
   ],
@@ -563,8 +567,8 @@
         "en": "World's Top 2% Scientists — Stanford University & Elsevier"
       },
       "detail": {
-        "ar": "إصدار 2026 (القائمة السنوية لاستشهادات 2025): المرتبة 365 عالمياً من 23,982 باحثاً في مجاله الفرعي (أعلى 1.52%) وفق تصنيف Scopus، وأحد 49 باحثاً من جامعة نجران في القائمة",
-        "en": "2026 edition (single-year list, 2025 citations): ranked 365 of 23,982 researchers worldwide in his Scopus subfield (top 1.52%); one of 49 Najran University researchers on the list"
+        "ar": "إصدار 2026 (القائمة السنوية لاستشهادات 2025): المرتبة 365 عالمياً من 23,982 باحثاً في مجال الرياضيات التطبيقية (Applied Mathematics) وفق تصنيف Scopus — أي ضمن أعلى 1.52% — ومجاله الفرعي الثاني: الطب النووي والتصوير الطبي (Nuclear Medicine & Medical Imaging). وهو أحد 49 باحثاً من جامعة نجران في القائمة.",
+        "en": "2026 edition (single-year list, 2025 citations): ranked 365 of 23,982 researchers worldwide in Applied Mathematics as classified by Scopus (top 1.52%); secondary subfield: Nuclear Medicine & Medical Imaging. One of 49 Najran University researchers on the list."
       },
       "year": "2026",
       "icon": "star",
