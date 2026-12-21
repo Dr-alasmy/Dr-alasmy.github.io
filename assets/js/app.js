@@ -1,7 +1,7 @@
 {
 const T = {
   ar: {
-    brand:'د. عبدالله العاصمي', ctaPubs:'استعرض الأبحاث', ctaContact:'تواصل معي',
+    brand:'د. عبدالله العاصمي عسيري', ctaPubs:'استعرض الأبحاث', ctaContact:'تواصل معي',
     nav:{about:'نبذة',experience:'الخبرات',education:'المؤهلات',research:'الأبحاث',leadership:'القيادة واللجان',media:'الإعلام والمشاركات',contact:'التواصل'},
     sAbout:'نبذة تعريفية', sInterests:'الاهتمامات البحثية', sSkills:'المهارات', sTeaching:'المقررات التي يدرّسها',
     sExp:'المسيرة المهنية', sOther:'أدوار وخبرات أخرى', sEdu:'المؤهلات العلمية', sAwards:'الجوائز والتكريم',
@@ -24,7 +24,7 @@ const T = {
     snapScan:'امسح الكود لإضافتي على سناب شات', printCv:'نسخة السيرة الذاتية للطباعة (PDF)', updated:'آخر تحديث:'
   },
   en: {
-    brand:'Dr. Abdullah Alasmy', ctaPubs:'Explore research', ctaContact:'Get in touch',
+    brand:'Dr. Abdullah Alasmy Asiri', ctaPubs:'Explore research', ctaContact:'Get in touch',
     nav:{about:'About',experience:'Experience',education:'Education',research:'Research',leadership:'Leadership',media:'Media',contact:'Contact'},
     sAbout:'About', sInterests:'Research interests', sSkills:'Skills', sTeaching:'Courses taught',
     sExp:'Career', sOther:'Other roles', sEdu:'Education', sAwards:'Awards & honours',
@@ -89,7 +89,7 @@ function apply() {
   const D = T[L];
   document.documentElement.lang = L;
   document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
-  document.title = L === 'ar' ? 'د. عبدالله العاصمي — السيرة الذاتية' : 'Dr. Abdullah Alasmy — Curriculum Vitae';
+  document.title = L === 'ar' ? 'د. عبدالله العاصمي عسيري — السيرة الذاتية' : 'Dr. Abdullah Alasmy Asiri — Curriculum Vitae';
   $('#lang').textContent = L === 'ar' ? 'EN' : 'ع';
   document.querySelectorAll('[data-t]').forEach(el => { const v = D[el.dataset.t]; if (typeof v === 'string') el.textContent = v; });
   $('#nav').innerHTML = Object.entries(D.nav).map(([k, v]) => `<a href="#${k}">${esc(v)}</a>`).join('');
@@ -259,7 +259,7 @@ $('#pubs').onclick = async e => {
   try { await navigator.clipboard.writeText(p.apa); toast(T[L].copied); } catch (err) { toast(p.apa.slice(0, 90) + '…'); }
 };
 
-Promise.all([fetch('data/cv.json?v=7').then(r => r.json()), fetch('data/publications.json?v=7').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=8').then(r => r.json()), fetch('data/publications.json?v=8').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });

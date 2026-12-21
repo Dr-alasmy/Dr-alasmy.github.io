@@ -1,4 +1,4 @@
-# Interactive CV — Dr. Abdullah Ali Alasmy (Abdullah A. Asiri)
+# Interactive CV — Dr. Abdullah Ali Alasmy Asiri (publishes as Abdullah A. Asiri)
 
 Bilingual (Arabic RTL / English) interactive CV website. Static files only, ready for GitHub Pages.
 
