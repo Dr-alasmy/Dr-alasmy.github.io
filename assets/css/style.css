@@ -141,6 +141,12 @@ html[lang=en] .hero h1{font-size:clamp(22px,3.4vw,46px)}
 .awards svg{width:64px;height:64px}
 .awards h4{margin:0 0 6px;font-size:18px;line-height:1.35}
 .awards p{margin:0;color:var(--onm);font-size:15px}
+.courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.courses article{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;border:1px solid var(--line);border-inline-start:4px solid var(--acc);border-radius:var(--r);padding:20px 22px;background:var(--card)}
+.courses .cyr{font-size:30px;font-weight:700;line-height:1;color:var(--acc2)}
+.courses h4{margin:0 0 6px;font-size:18px;line-height:1.35}
+.courses p{margin:0;color:var(--mute);font-size:15px}
+.courses .cmeta{margin-top:6px;font-size:14px}
 
 /* research */
 .head-row{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end}
@@ -243,7 +249,7 @@ html[dir=rtl] .feature .txt{padding:28px 0 28px 28px}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .two,.feature{grid-template-columns:minmax(0,1fr)}
   .feature .txt,html[dir=rtl] .feature .txt,html[dir=ltr] .feature .txt{padding:0 22px 24px}
-  .edu,.awards{grid-template-columns:minmax(0,1fr)}
+  .edu,.awards,.courses{grid-template-columns:minmax(0,1fr)}
   .brand{display:none}
 }
 @media (max-width:600px){

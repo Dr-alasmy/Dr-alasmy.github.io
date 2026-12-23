@@ -636,6 +636,28 @@
       "icon": "trophy"
     }
   ],
+  "courses": [
+    {
+      "title": {
+        "ar": "ممارس جودة أكاديمي",
+        "en": "Academic Quality Practitioner"
+      },
+      "issuer": {
+        "ar": "هيئة تقويم التعليم والتدريب — الأكاديمية الوطنية للتقويم والقياس والاعتماد",
+        "en": "Education and Training Evaluation Commission (ETEC) — National Academy for Evaluation, Assessment and Accreditation"
+      },
+      "date": {
+        "ar": "17–20 نوفمبر 2024",
+        "en": "17–20 Nov 2024"
+      },
+      "year": "2024",
+      "hours": 20,
+      "mode": {
+        "ar": "عن بُعد",
+        "en": "Online"
+      }
+    }
+  ],
   "skills": [
     {
       "ar": "مهارات بحثية",

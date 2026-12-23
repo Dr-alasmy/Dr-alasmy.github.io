@@ -4,7 +4,7 @@ const T = {
     brand:'د. عبدالله العاصمي عسيري', ctaPubs:'استعرض الأبحاث', ctaContact:'تواصل معي',
     nav:{about:'نبذة',experience:'الخبرات',education:'المؤهلات',research:'الأبحاث',leadership:'القيادة واللجان',media:'الإعلام والمشاركات',contact:'التواصل'},
     sAbout:'نبذة تعريفية', sInterests:'الاهتمامات البحثية', sSkills:'المهارات', sTeaching:'المقررات التي يدرّسها',
-    sExp:'المسيرة المهنية', sOther:'أدوار وخبرات أخرى', sEdu:'المؤهلات العلمية', sAwards:'الجوائز والتكريم',
+    sExp:'المسيرة المهنية', sOther:'أدوار وخبرات أخرى', sEdu:'المؤهلات العلمية', sAwards:'الجوائز والتكريم', sCourses:'الدورات والشهادات المهنية', hrs:'ساعة تدريبية',
     sResearch:'الأبحاث والمنشورات العلمية', researchLead:'أبحاث في الرنين المغناطيسي والتصوير العصبي وتطبيقات الذكاء الاصطناعي لتشخيص أورام الدماغ. ابحث بالعنوان أو المجلة أو المؤلف، أو اضغط على سنة لتصفيتها.',
     scholar:'الملف في Google Scholar', search:'ابحث في المنشورات…', all:'الكل',
     sortNew:'الأحدث أولاً', sortOld:'الأقدم أولاً', sortTitle:'حسب العنوان',
@@ -27,7 +27,7 @@ const T = {
     brand:'Dr. Abdullah Alasmy Asiri', ctaPubs:'Explore research', ctaContact:'Get in touch',
     nav:{about:'About',experience:'Experience',education:'Education',research:'Research',leadership:'Leadership',media:'Media',contact:'Contact'},
     sAbout:'About', sInterests:'Research interests', sSkills:'Skills', sTeaching:'Courses taught',
-    sExp:'Career', sOther:'Other roles', sEdu:'Education', sAwards:'Awards & honours',
+    sExp:'Career', sOther:'Other roles', sEdu:'Education', sAwards:'Awards & honours', sCourses:'Professional courses & certificates', hrs:'training hours',
     sResearch:'Research & publications', researchLead:'Research on MRI, neuroimaging and artificial intelligence for brain tumour diagnosis. Search by title, journal or author, or tap a year to filter.',
     scholar:'Google Scholar profile', search:'Search publications…', all:'All',
     sortNew:'Newest first', sortOld:'Oldest first', sortTitle:'By title',
@@ -133,6 +133,7 @@ function renderExp() {
 }
 
 function renderEdu() {
+  $('#courses').innerHTML = (CV.courses || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.issuer))}</p><p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(T[L].hrs)}` : ''}${x.mode ? ` · ${esc(tr(x.mode))}` : ''}</p></div></article>`).join('');
   $('#edu').innerHTML = CV.education.map(x => `<article class="rv"><div class="yr">${esc(x.year)}</div><h4>${esc(tr(x.degree))}</h4><p>${esc(tr(x.institution))}</p>${x.detail ? `<p>${esc(tr(x.detail))}</p>` : ''}</article>`).join('');
   $('#awards').innerHTML = CV.awards.map(x => `<article class="rv">${ICON[x.icon]}<div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.detail))} · ${esc(x.year)}</p>${x.url ? `<p><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(T[L].verify)} ↗</a></p>` : ''}</div></article>`).join('');
 }
@@ -259,7 +260,7 @@ $('#pubs').onclick = async e => {
   try { await navigator.clipboard.writeText(p.apa); toast(T[L].copied); } catch (err) { toast(p.apa.slice(0, 90) + '…'); }
 };
 
-Promise.all([fetch('data/cv.json?v=8').then(r => r.json()), fetch('data/publications.json?v=8').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=9').then(r => r.json()), fetch('data/publications.json?v=9').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });
