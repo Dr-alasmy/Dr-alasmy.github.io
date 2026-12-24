@@ -67,7 +67,7 @@ function draw() {
   <h2>${h.other}</h2>${CV.otherRoles.map(e => `<div class="row"><span class="w">${esc(t(e.period))}</span><p>${esc(t(e.role))}</p></div>`).join('')}
   <h2>${h.aw}</h2>${CV.awards.map(a => `<div class="row"><span class="w">${esc(a.year)}</span><p><b>${esc(t(a.title))}</b><br><small>${esc(t(a.detail))}</small></p></div>`).join('')}
   ${(CV.courses||[]).length ? `<h2>${h.crs}</h2>${CV.courses.map(c => `<div class="row"><span class="w">${esc(c.year)}</span><p><b>${esc(t(c.title))}</b><br><small>${esc(t(c.issuer))} — ${esc(t(c.date))}${c.hours ? ', ' + esc(c.hours) + ' ' + h.hrs : ''}${c.mode ? ', ' + esc(t(c.mode)) : ''}</small></p></div>`).join('')}` : ''}
-  ${(CV.conferences||[]).length ? `<h2>${h.conf}</h2>${CV.conferences.map(c => `<div class="row"><span class="w">${esc(c.year)}</span><p><b>${esc(t(c.title))}</b><br><small>${esc(t(c.place))} — ${esc(t(c.date))}${c.hours ? ', ' + esc(c.hours) + ' ' + h.hrs : ''}${c.contribution ? '<br>' + esc(t(c.contribution)) : ''}</small></p></div>`).join('')}` : ''}
+  ${(CV.conferences||[]).length ? `<h2>${h.conf}</h2>${CV.conferences.map(c => `<div class="row"><span class="w">${esc(c.year)}</span><p><b>${esc(t(c.title))}</b><br><small>${esc(t(c.place))} — ${esc(t(c.date))}${c.hours ? ', ' + esc(c.hours) + ' ' + h.hrs : ''}${c.also ? '; ' + esc(t(c.also)) : ''}${c.contribution ? '<br>' + esc(t(c.contribution)) : ''}</small></p></div>`).join('')}` : ''}
   <h2>${h.com}</h2><ul>${CV.committees.map(x => `<li>${esc(t(x.name))} — ${esc(h.roles[x.role])}</li>`).join('')}</ul>
   <h2>${h.int}</h2><p>${CV.profile.interests.map(x => esc(t(x))).join(' · ')}</p>
   <h2>${h.sk}</h2><p>${CV.skills.map(x => esc(t(x))).join(' · ')}</p>
@@ -78,7 +78,7 @@ function draw() {
 }
 document.querySelector('#lg').onclick = () => { L = L === 'ar' ? 'en' : 'ar'; draw(); };
 document.querySelector('#pr').onclick = () => { try { window.print(); } catch (e) {} };
-Promise.all([fetch('data/cv.json?v=10').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => { CV = c; P = p; draw(); });
+Promise.all([fetch('data/cv.json?v=11').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => { CV = c; P = p; draw(); });
 }
 </script>
 </body>

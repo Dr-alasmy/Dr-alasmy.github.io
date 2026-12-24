@@ -134,7 +134,7 @@ function renderExp() {
 
 function renderEdu() {
   $('#courses').innerHTML = (CV.courses || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.issuer))}</p><p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(x.cme ? T[L].cme : T[L].hrs)}` : ''}${x.mode ? ` · ${esc(tr(x.mode))}` : ''}</p></div></article>`).join('');
-  $('#confs').innerHTML = (CV.conferences || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.place))}</p>${x.contribution ? `<p class="ccon">${esc(tr(x.contribution))}</p>` : ''}<p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(T[L].confHrs)}` : ''}</p></div></article>`).join('');
+  $('#confs').innerHTML = (CV.conferences || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(tr(x.title))}</a>` : esc(tr(x.title))}</h4><p>${esc(tr(x.place))}</p>${x.also ? `<p>${esc(tr(x.also))}</p>` : ''}${x.contribution ? `<p class="ccon">${esc(tr(x.contribution))}</p>` : ''}<p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(T[L].confHrs)}` : ''}</p></div></article>`).join('');
   $('#edu').innerHTML = CV.education.map(x => `<article class="rv"><div class="yr">${esc(x.year)}</div><h4>${esc(tr(x.degree))}</h4><p>${esc(tr(x.institution))}</p>${x.detail ? `<p>${esc(tr(x.detail))}</p>` : ''}</article>`).join('');
   $('#awards').innerHTML = CV.awards.map(x => `<article class="rv">${ICON[x.icon]}<div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.detail))} · ${esc(x.year)}</p>${x.url ? `<p><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(T[L].verify)} ↗</a></p>` : ''}</div></article>`).join('');
 }
@@ -261,7 +261,7 @@ $('#pubs').onclick = async e => {
   try { await navigator.clipboard.writeText(p.apa); toast(T[L].copied); } catch (err) { toast(p.apa.slice(0, 90) + '…'); }
 };
 
-Promise.all([fetch('data/cv.json?v=10').then(r => r.json()), fetch('data/publications.json?v=10').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=11').then(r => r.json()), fetch('data/publications.json?v=11').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });

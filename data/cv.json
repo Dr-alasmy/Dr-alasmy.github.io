@@ -831,6 +831,23 @@
     },
     {
       "title": {
+        "ar": "الاجتماع والمعرض السنوي لـ ISMRM وISMRT 2026",
+        "en": "ISMRM & ISMRT Annual Meeting & Exhibition 2026"
+      },
+      "place": {
+        "ar": "كيب تاون، جنوب أفريقيا",
+        "en": "Cape Town, South Africa"
+      },
+      "date": {
+        "ar": "9–14 مايو 2026",
+        "en": "9–14 May 2026"
+      },
+      "year": "2026",
+      "start": "2026-05-09",
+      "url": "https://www.ismrm.org/26m/"
+    },
+    {
+      "title": {
         "ar": "ملتقى تعليم المهن الصحية 2026",
         "en": "Health Professions Education Forum 2026"
       },
@@ -863,8 +880,8 @@
     },
     {
       "title": {
-        "ar": "الاجتماع السنوي للجمعية الدولية للرنين المغناطيسي في الطب (ISMRM 2024)",
-        "en": "ISMRM 2024 Annual Meeting — International Society for Magnetic Resonance in Medicine"
+        "ar": "الاجتماع والمعرض السنوي لـ ISMRM وISMRT 2024",
+        "en": "ISMRM & ISMRT Annual Meeting & Exhibition 2024"
       },
       "place": {
         "ar": "سنغافورة",
@@ -879,7 +896,8 @@
       "contribution": {
         "ar": "مشاركة بعنوان: تقييم ثبات قياسات التباين الجزئي (FA) لمناطق الحبل الشوكي المختلفة لدى الشخص نفسه",
         "en": "Contribution: “The assessment of the within-participant reliability of fractional anisotropy measurements of different spinal cord regions”"
-      }
+      },
+      "url": "https://www.ismrm.org/24m/"
     },
     {
       "title": {
@@ -916,6 +934,69 @@
       "contribution": {
         "ar": "مشاركة بعنوان: تصنيف أورام الدماغ باستخدام تعلم الآلة لصور الرنين المغناطيسي",
         "en": "Contribution: “Brain Tumor Classification using Machine Learning for Magnetic Resonance Imaging (MRI)”"
+      }
+    },
+    {
+      "title": {
+        "ar": "الاجتماع السنوي المشترك ISMRM-ESMRMB 2018",
+        "en": "Joint Annual Meeting ISMRM-ESMRMB 2018"
+      },
+      "place": {
+        "ar": "باريس، فرنسا",
+        "en": "Paris, France"
+      },
+      "date": {
+        "ar": "16–21 يونيو 2018",
+        "en": "16–21 Jun 2018"
+      },
+      "year": "2018",
+      "start": "2018-06-16",
+      "url": "https://www.ismrm.org/18m/",
+      "also": {
+        "ar": "مع الاجتماع السنوي السابع والعشرين لـ SMRT",
+        "en": "with the SMRT 27th Annual Meeting"
+      }
+    },
+    {
+      "title": {
+        "ar": "الاجتماع والمعرض السنوي الخامس والعشرون للجمعية الدولية للرنين المغناطيسي في الطب (ISMRM)",
+        "en": "ISMRM 25th Annual Meeting & Exhibition"
+      },
+      "place": {
+        "ar": "هونولولو، هاواي، الولايات المتحدة",
+        "en": "Honolulu, HI, USA"
+      },
+      "date": {
+        "ar": "22–27 أبريل 2017",
+        "en": "22–27 Apr 2017"
+      },
+      "year": "2017",
+      "start": "2017-04-22",
+      "url": "https://www.ismrm.org/2017-annual-meeting-exhibition/",
+      "also": {
+        "ar": "مع الاجتماع السنوي السادس والعشرين لـ SMRT",
+        "en": "with the SMRT 26th Annual Meeting"
+      }
+    },
+    {
+      "title": {
+        "ar": "الاجتماع والمعرض السنوي الرابع والعشرون للجمعية الدولية للرنين المغناطيسي في الطب (ISMRM)",
+        "en": "ISMRM 24th Annual Meeting & Exhibition"
+      },
+      "place": {
+        "ar": "سنغافورة",
+        "en": "Singapore"
+      },
+      "date": {
+        "ar": "7–13 مايو 2016",
+        "en": "7–13 May 2016"
+      },
+      "year": "2016",
+      "start": "2016-05-07",
+      "url": "https://www.ismrm.org/2016-annual-meeting-exhibition/",
+      "also": {
+        "ar": "مع الاجتماع السنوي الخامس والعشرين لـ SMRT — وفيه نال جائزة Summa Cum Laude",
+        "en": "with the SMRT 25th Annual Meeting — where he received the Summa Cum Laude Merit Award"
       }
     }
   ],
