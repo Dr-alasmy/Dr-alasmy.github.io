@@ -45,8 +45,8 @@ ol.pubs b{font-weight:700}
 let L = /lang=en/.test(location.search) ? 'en' : 'ar';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const H = {
-  ar:{edu:'المؤهلات العلمية',exp:'الخبرات المهنية',other:'أدوار أخرى',com:'اللجان والمجالس',aw:'الجوائز',crs:'الدورات والشهادات المهنية',hrs:'ساعة',pub:'المنشورات العلمية',media:'الظهور الإعلامي والمحاضرات',sk:'المهارات',int:'الاهتمامات البحثية',roles:{chair:'رئيس',vice:'نائب',member:'عضو'},pr:'طباعة / حفظ PDF',lg:'English',back:'← الموقع',note:'قائمة كاملة ومحدّثة في Google Scholar:'},
-  en:{edu:'Education',exp:'Professional experience',other:'Other roles',com:'Committees & councils',aw:'Awards',crs:'Professional courses & certificates',hrs:'h',pub:'Publications',media:'Media & invited talks',sk:'Skills',int:'Research interests',roles:{chair:'Chair',vice:'Vice-chair',member:'Member'},pr:'Print / Save as PDF',lg:'العربية',back:'← Website',note:'Full, up-to-date list on Google Scholar:'}
+  ar:{edu:'المؤهلات العلمية',exp:'الخبرات المهنية',other:'أدوار أخرى',com:'اللجان والمجالس',aw:'الجوائز',crs:'الدورات والشهادات المهنية',conf:'المؤتمرات والملتقيات العلمية',hrs:'ساعة',pub:'المنشورات العلمية',media:'الظهور الإعلامي والمحاضرات',sk:'المهارات',int:'الاهتمامات البحثية',roles:{chair:'رئيس',vice:'نائب',member:'عضو'},pr:'طباعة / حفظ PDF',lg:'English',back:'← الموقع',note:'قائمة كاملة ومحدّثة في Google Scholar:'},
+  en:{edu:'Education',exp:'Professional experience',other:'Other roles',com:'Committees & councils',aw:'Awards',crs:'Professional courses & certificates',conf:'Conferences & scientific meetings',hrs:'h',pub:'Publications',media:'Media & invited talks',sk:'Skills',int:'Research interests',roles:{chair:'Chair',vice:'Vice-chair',member:'Member'},pr:'Print / Save as PDF',lg:'العربية',back:'← Website',note:'Full, up-to-date list on Google Scholar:'}
 };
 let CV, P;
 const t = o => (o && typeof o === 'object') ? (o[L] ?? o.en) : (o ?? '');
@@ -67,6 +67,7 @@ function draw() {
   <h2>${h.other}</h2>${CV.otherRoles.map(e => `<div class="row"><span class="w">${esc(t(e.period))}</span><p>${esc(t(e.role))}</p></div>`).join('')}
   <h2>${h.aw}</h2>${CV.awards.map(a => `<div class="row"><span class="w">${esc(a.year)}</span><p><b>${esc(t(a.title))}</b><br><small>${esc(t(a.detail))}</small></p></div>`).join('')}
   ${(CV.courses||[]).length ? `<h2>${h.crs}</h2>${CV.courses.map(c => `<div class="row"><span class="w">${esc(c.year)}</span><p><b>${esc(t(c.title))}</b><br><small>${esc(t(c.issuer))} — ${esc(t(c.date))}${c.hours ? ', ' + esc(c.hours) + ' ' + h.hrs : ''}${c.mode ? ', ' + esc(t(c.mode)) : ''}</small></p></div>`).join('')}` : ''}
+  ${(CV.conferences||[]).length ? `<h2>${h.conf}</h2>${CV.conferences.map(c => `<div class="row"><span class="w">${esc(c.year)}</span><p><b>${esc(t(c.title))}</b><br><small>${esc(t(c.place))} — ${esc(t(c.date))}${c.hours ? ', ' + esc(c.hours) + ' ' + h.hrs : ''}${c.contribution ? '<br>' + esc(t(c.contribution)) : ''}</small></p></div>`).join('')}` : ''}
   <h2>${h.com}</h2><ul>${CV.committees.map(x => `<li>${esc(t(x.name))} — ${esc(h.roles[x.role])}</li>`).join('')}</ul>
   <h2>${h.int}</h2><p>${CV.profile.interests.map(x => esc(t(x))).join(' · ')}</p>
   <h2>${h.sk}</h2><p>${CV.skills.map(x => esc(t(x))).join(' · ')}</p>
@@ -77,7 +78,7 @@ function draw() {
 }
 document.querySelector('#lg').onclick = () => { L = L === 'ar' ? 'en' : 'ar'; draw(); };
 document.querySelector('#pr').onclick = () => { try { window.print(); } catch (e) {} };
-Promise.all([fetch('data/cv.json?v=9').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => { CV = c; P = p; draw(); });
+Promise.all([fetch('data/cv.json?v=10').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => { CV = c; P = p; draw(); });
 }
 </script>
 </body>

@@ -4,7 +4,7 @@ const T = {
     brand:'د. عبدالله العاصمي عسيري', ctaPubs:'استعرض الأبحاث', ctaContact:'تواصل معي',
     nav:{about:'نبذة',experience:'الخبرات',education:'المؤهلات',research:'الأبحاث',leadership:'القيادة واللجان',media:'الإعلام والمشاركات',contact:'التواصل'},
     sAbout:'نبذة تعريفية', sInterests:'الاهتمامات البحثية', sSkills:'المهارات', sTeaching:'المقررات التي يدرّسها',
-    sExp:'المسيرة المهنية', sOther:'أدوار وخبرات أخرى', sEdu:'المؤهلات العلمية', sAwards:'الجوائز والتكريم', sCourses:'الدورات والشهادات المهنية', hrs:'ساعة تدريبية',
+    sExp:'المسيرة المهنية', sOther:'أدوار وخبرات أخرى', sEdu:'المؤهلات العلمية', sAwards:'الجوائز والتكريم', sCourses:'الدورات والشهادات المهنية', hrs:'ساعة تدريبية', cme:'ساعة تعليم طبي مستمر (CME)', sConf:'المؤتمرات والملتقيات العلمية', confHrs:'ساعة تعليمية',
     sResearch:'الأبحاث والمنشورات العلمية', researchLead:'أبحاث في الرنين المغناطيسي والتصوير العصبي وتطبيقات الذكاء الاصطناعي لتشخيص أورام الدماغ. ابحث بالعنوان أو المجلة أو المؤلف، أو اضغط على سنة لتصفيتها.',
     scholar:'الملف في Google Scholar', search:'ابحث في المنشورات…', all:'الكل',
     sortNew:'الأحدث أولاً', sortOld:'الأقدم أولاً', sortTitle:'حسب العنوان',
@@ -13,7 +13,7 @@ const T = {
     doi:'فتح البحث', copy:'نسخ الاقتباس APA', copied:'تم نسخ الاقتباس', none:'لا توجد نتائج مطابقة.', reset:'إعادة الضبط', verify:'عرض السجل في المصدر', honTitle:'تميّز بحثي عالمي', showAll:n=>`عرض جميع المنشورات (${n})`,
     sLead:'القيادة الأكاديمية واللجان', leadLead:'رئاسة وعضوية لجان دائمة ومؤقتة ومجالس على مستوى الجامعة والكلية والقسم، وعلى المستوى الوطني.',
     roles:{chair:'رئيس',vice:'نائب',member:'عضو'}, levels:{national:'وطني',university:'الجامعة',college:'الكلية',department:'القسم'},
-    sInit:'مبادرات وبرامج أسهم في إطلاقها',
+    sInit:'مبادرات وبرامج ومشاركات تطوعية',
     expTypes:{all:'الكل',leadership:'قيادية',academic:'أكاديمية',clinical:'سريرية'}, current:'حالياً',
     sMedia:'الظهور الإعلامي والمشاركات', mediaLead:'مشاركات علمية وتوعوية وتطويرية عبر التلفزيون والبودكاست والمحاضرات والدورات المجتمعية.',
     kinds:{tv:'تلفزيون',podcast:'بودكاست',webinar:'محاضرة علمية',workshop:'ورشة عمل',course:'دورة تدريبية',talk:'محاضرة ولقاء'},
@@ -27,7 +27,7 @@ const T = {
     brand:'Dr. Abdullah Alasmy Asiri', ctaPubs:'Explore research', ctaContact:'Get in touch',
     nav:{about:'About',experience:'Experience',education:'Education',research:'Research',leadership:'Leadership',media:'Media',contact:'Contact'},
     sAbout:'About', sInterests:'Research interests', sSkills:'Skills', sTeaching:'Courses taught',
-    sExp:'Career', sOther:'Other roles', sEdu:'Education', sAwards:'Awards & honours', sCourses:'Professional courses & certificates', hrs:'training hours',
+    sExp:'Career', sOther:'Other roles', sEdu:'Education', sAwards:'Awards & honours', sCourses:'Professional courses & certificates', hrs:'training hours', cme:'CME hours', sConf:'Conferences & scientific meetings', confHrs:'education hours',
     sResearch:'Research & publications', researchLead:'Research on MRI, neuroimaging and artificial intelligence for brain tumour diagnosis. Search by title, journal or author, or tap a year to filter.',
     scholar:'Google Scholar profile', search:'Search publications…', all:'All',
     sortNew:'Newest first', sortOld:'Oldest first', sortTitle:'By title',
@@ -36,7 +36,7 @@ const T = {
     doi:'Open paper', copy:'Copy APA citation', copied:'Citation copied', none:'No matching publications.', reset:'Reset', verify:'View the record', honTitle:'International research recognition', showAll:n=>`Show all ${n} publications`,
     sLead:'Academic leadership & committees', leadLead:'Chair and member of standing and ad-hoc committees and councils at national, university, college and department level.',
     roles:{chair:'Chair',vice:'Vice-chair',member:'Member'}, levels:{national:'National',university:'University',college:'College',department:'Department'},
-    sInit:'Initiatives and programmes',
+    sInit:'Initiatives, programmes & volunteering',
     expTypes:{all:'All',leadership:'Leadership',academic:'Academic',clinical:'Clinical'}, current:'Present',
     sMedia:'Media & public engagement', mediaLead:'Scientific, awareness and personal-development contributions on television, podcasts, lectures and community courses.',
     kinds:{tv:'Television',podcast:'Podcast',webinar:'Scientific webinar',workshop:'Workshop',course:'Training course',talk:'Talk'},
@@ -133,7 +133,8 @@ function renderExp() {
 }
 
 function renderEdu() {
-  $('#courses').innerHTML = (CV.courses || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.issuer))}</p><p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(T[L].hrs)}` : ''}${x.mode ? ` · ${esc(tr(x.mode))}` : ''}</p></div></article>`).join('');
+  $('#courses').innerHTML = (CV.courses || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.issuer))}</p><p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(x.cme ? T[L].cme : T[L].hrs)}` : ''}${x.mode ? ` · ${esc(tr(x.mode))}` : ''}</p></div></article>`).join('');
+  $('#confs').innerHTML = (CV.conferences || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.place))}</p>${x.contribution ? `<p class="ccon">${esc(tr(x.contribution))}</p>` : ''}<p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(T[L].confHrs)}` : ''}</p></div></article>`).join('');
   $('#edu').innerHTML = CV.education.map(x => `<article class="rv"><div class="yr">${esc(x.year)}</div><h4>${esc(tr(x.degree))}</h4><p>${esc(tr(x.institution))}</p>${x.detail ? `<p>${esc(tr(x.detail))}</p>` : ''}</article>`).join('');
   $('#awards').innerHTML = CV.awards.map(x => `<article class="rv">${ICON[x.icon]}<div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.detail))} · ${esc(x.year)}</p>${x.url ? `<p><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(T[L].verify)} ↗</a></p>` : ''}</div></article>`).join('');
 }
@@ -260,7 +261,7 @@ $('#pubs').onclick = async e => {
   try { await navigator.clipboard.writeText(p.apa); toast(T[L].copied); } catch (err) { toast(p.apa.slice(0, 90) + '…'); }
 };
 
-Promise.all([fetch('data/cv.json?v=9').then(r => r.json()), fetch('data/publications.json?v=9').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=10').then(r => r.json()), fetch('data/publications.json?v=10').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });

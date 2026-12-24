@@ -639,6 +639,57 @@
   "courses": [
     {
       "title": {
+        "ar": "حين تلتقي خبرة الرنين المغناطيسي بالابتكار (Where MRI Expertise Meets Innovation)",
+        "en": "Where MRI Expertise Meets Innovation"
+      },
+      "issuer": {
+        "ar": "مدينة الملك سعود الطبية — معتمدة من الهيئة السعودية للتخصصات الصحية",
+        "en": "King Saud Medical City — accredited by the Saudi Commission for Health Specialties (SCFHS)"
+      },
+      "date": {
+        "ar": "20 ديسمبر 2026",
+        "en": "20 Dec 2026"
+      },
+      "year": "2026",
+      "start": "2026-12-20",
+      "hours": 12,
+      "cme": true
+    },
+    {
+      "title": {
+        "ar": "تقرير المقرر والتحسين المستمر وإغلاق دائرة الجودة",
+        "en": "Course Report, Continuous Improvement & Closing the Quality Loop"
+      },
+      "issuer": {
+        "ar": "جامعة نجران — عمادة التطوير والجودة بالتعاون مع عمادة الدراسات العليا والبحث العلمي (برنامج الممارس الأكاديمي المتميز)",
+        "en": "Najran University — Deanship of Development & Quality with the Deanship of Graduate Studies & Scientific Research (Distinguished Academic Practitioner programme)"
+      },
+      "date": {
+        "ar": "11 نوفمبر 2026",
+        "en": "11 Nov 2026"
+      },
+      "year": "2026",
+      "start": "2026-11-11",
+      "hours": 2
+    },
+    {
+      "title": {
+        "ar": "المراجعة الداخلية (حلقة تطبيقية)",
+        "en": "Internal Audit (applied workshop)"
+      },
+      "issuer": {
+        "ar": "معهد الإدارة العامة — المنطقة الشرقية",
+        "en": "Institute of Public Administration (IPA) — Eastern Province"
+      },
+      "date": {
+        "ar": "16–18 يونيو 2025 (3 أيام)",
+        "en": "16–18 Jun 2025 (3 days)"
+      },
+      "year": "2025",
+      "start": "2025-06-16"
+    },
+    {
+      "title": {
         "ar": "ممارس جودة أكاديمي",
         "en": "Academic Quality Practitioner"
       },
@@ -655,6 +706,216 @@
       "mode": {
         "ar": "عن بُعد",
         "en": "Online"
+      },
+      "start": "2024-11-17"
+    },
+    {
+      "title": {
+        "ar": "الإدارة الفعّالة للّجان الصحية",
+        "en": "Effective Healthcare Committees Management"
+      },
+      "issuer": {
+        "ar": "مركز أباه للتدريب — معتمدة من الهيئة السعودية للتخصصات الصحية",
+        "en": "ABAH Training Center — SCFHS accredited"
+      },
+      "date": {
+        "ar": "17–18 فبراير 2024",
+        "en": "17–18 Feb 2024"
+      },
+      "year": "2024",
+      "start": "2024-02-17",
+      "hours": 10,
+      "mode": {
+        "ar": "عن بُعد",
+        "en": "Online"
+      },
+      "cme": true
+    },
+    {
+      "title": {
+        "ar": "لقاء تطوير القيادات الشابة",
+        "en": "Young Leaders Development Meeting"
+      },
+      "issuer": {
+        "ar": "أكاديمية تطوير القيادات الإدارية بمعهد الإدارة العامة — برعاية أمير منطقة نجران",
+        "en": "IPA Academy for Administrative Leadership Development — under the patronage of the Emir of Najran Region"
+      },
+      "date": {
+        "ar": "25 ديسمبر 2023، نجران",
+        "en": "25 Dec 2023, Najran"
+      },
+      "year": "2023",
+      "start": "2023-12-25"
+    },
+    {
+      "title": {
+        "ar": "مقدمة في تصوير الرنين المغناطيسي الانتشاري والتحليل الطيفي (ESMRMB Lectures on MR)",
+        "en": "ESMRMB Lectures on MR: Introduction to Diffusion-Weighted MR Imaging & Spectroscopy"
+      },
+      "issuer": {
+        "ar": "الجمعية الأوروبية للرنين المغناطيسي في الطب والبيولوجيا (ESMRMB)",
+        "en": "European Society for Magnetic Resonance in Medicine and Biology (ESMRMB)"
+      },
+      "date": {
+        "ar": "5–7 سبتمبر 2023، كارديف، المملكة المتحدة",
+        "en": "5–7 Sep 2023, Cardiff, UK"
+      },
+      "year": "2023",
+      "start": "2023-09-05"
+    },
+    {
+      "title": {
+        "ar": "ذكاء الأعمال وصناعة القرار (حلقة تطبيقية)",
+        "en": "Business Intelligence & Decision Making (applied workshop)"
+      },
+      "issuer": {
+        "ar": "معهد الإدارة العامة — الرياض",
+        "en": "Institute of Public Administration (IPA) — Riyadh"
+      },
+      "date": {
+        "ar": "15–17 مايو 2023 (3 أيام)",
+        "en": "15–17 May 2023 (3 days)"
+      },
+      "year": "2023",
+      "start": "2023-05-15"
+    },
+    {
+      "title": {
+        "ar": "أخلاقيات وقيم القائد (حلقة تطبيقية)",
+        "en": "Leadership Ethics & Values (applied workshop)"
+      },
+      "issuer": {
+        "ar": "معهد الإدارة العامة — الرياض",
+        "en": "Institute of Public Administration (IPA) — Riyadh"
+      },
+      "date": {
+        "ar": "8–10 مايو 2023 (3 أيام)",
+        "en": "8–10 May 2023 (3 days)"
+      },
+      "year": "2023",
+      "start": "2023-05-08"
+    },
+    {
+      "title": {
+        "ar": "إدارة الاجتماعات (حلقة تطبيقية)",
+        "en": "Meetings Management (applied workshop)"
+      },
+      "issuer": {
+        "ar": "معهد الإدارة العامة — نجران",
+        "en": "Institute of Public Administration (IPA) — Najran"
+      },
+      "date": {
+        "ar": "27–29 ديسمبر 2021 (3 أيام)",
+        "en": "27–29 Dec 2021 (3 days)"
+      },
+      "year": "2021",
+      "start": "2021-12-27"
+    }
+  ],
+  "conferences": [
+    {
+      "title": {
+        "ar": "قمة الرياض العالمية للتقنية الحيوية الطبية 2026 (RGMBS)",
+        "en": "Riyadh Global Medical Biotechnology Summit 2026 (RGMBS)"
+      },
+      "place": {
+        "ar": "مركز الملك عبدالله العالمي للأبحاث الطبية — الرياض",
+        "en": "King Abdullah International Medical Research Center — Riyadh, KSA"
+      },
+      "date": {
+        "ar": "14–16 سبتمبر 2026",
+        "en": "14–16 Sep 2026"
+      },
+      "year": "2026",
+      "start": "2026-09-14"
+    },
+    {
+      "title": {
+        "ar": "ملتقى تعليم المهن الصحية 2026",
+        "en": "Health Professions Education Forum 2026"
+      },
+      "place": {
+        "ar": "جامعة نجران (كلية الطب) — معتمد من الهيئة السعودية للتخصصات الصحية",
+        "en": "Najran University, College of Medicine — SCFHS accredited"
+      },
+      "date": {
+        "ar": "8–9 فبراير 2026",
+        "en": "8–9 Feb 2026"
+      },
+      "year": "2026",
+      "start": "2026-02-08"
+    },
+    {
+      "title": {
+        "ar": "الملتقى السعودي الأول للدراسات العليا",
+        "en": "1st Saudi Forum for Postgraduate Studies"
+      },
+      "place": {
+        "ar": "جامعة الأميرة نورة بنت عبدالرحمن — الرياض",
+        "en": "Princess Nourah bint Abdulrahman University — Riyadh"
+      },
+      "date": {
+        "ar": "2024",
+        "en": "2024"
+      },
+      "year": "2024",
+      "start": "2024-10-01"
+    },
+    {
+      "title": {
+        "ar": "الاجتماع السنوي للجمعية الدولية للرنين المغناطيسي في الطب (ISMRM 2024)",
+        "en": "ISMRM 2024 Annual Meeting — International Society for Magnetic Resonance in Medicine"
+      },
+      "place": {
+        "ar": "سنغافورة",
+        "en": "Singapore"
+      },
+      "date": {
+        "ar": "4–9 مايو 2024",
+        "en": "4–9 May 2024"
+      },
+      "year": "2024",
+      "start": "2024-05-04",
+      "contribution": {
+        "ar": "مشاركة بعنوان: تقييم ثبات قياسات التباين الجزئي (FA) لمناطق الحبل الشوكي المختلفة لدى الشخص نفسه",
+        "en": "Contribution: “The assessment of the within-participant reliability of fractional anisotropy measurements of different spinal cord regions”"
+      }
+    },
+    {
+      "title": {
+        "ar": "الاجتماع العلمي السنوي للجمعية الأسترالية والنيوزيلندية لأشعة الأطفال (ANZSPR)",
+        "en": "ANZSPR Annual Scientific Meeting — Australian & New Zealand Society for Paediatric Radiology"
+      },
+      "place": {
+        "ar": "جزيرة هاميلتون، كوينزلاند، أستراليا",
+        "en": "Hamilton Island, Queensland, Australia"
+      },
+      "date": {
+        "ar": "27–30 يوليو 2023",
+        "en": "27–30 Jul 2023"
+      },
+      "year": "2023",
+      "start": "2023-07-27",
+      "hours": 12.5
+    },
+    {
+      "title": {
+        "ar": "الندوة السنوية السادسة والعشرون للجمعية الأمريكية لأشعة العمود الفقري (ASSR 2023)",
+        "en": "26th Annual Symposium of the American Society of Spine Radiology (ASSR 2023)"
+      },
+      "place": {
+        "ar": "تشارلستون، ساوث كارولينا، الولايات المتحدة",
+        "en": "Charleston, South Carolina, USA"
+      },
+      "date": {
+        "ar": "8–12 فبراير 2023 (مع ورشة عمل تطبيقية)",
+        "en": "8–12 Feb 2023 (incl. hands-on workshop)"
+      },
+      "year": "2023",
+      "start": "2023-02-08",
+      "contribution": {
+        "ar": "مشاركة بعنوان: تصنيف أورام الدماغ باستخدام تعلم الآلة لصور الرنين المغناطيسي",
+        "en": "Contribution: “Brain Tumor Classification using Machine Learning for Magnetic Resonance Imaging (MRI)”"
       }
     }
   ],
@@ -981,6 +1242,16 @@
       "detail": {
         "ar": "إدارة الابتعاث والتدريب بالتعاون مع الإدارة العامة للاتصال المؤسسي",
         "en": "Scholarships & Training with the General Administration of Corporate Communication"
+      }
+    },
+    {
+      "title": {
+        "ar": "مشاركة تطوعية في «اللقاء الأول للطلاب المستجدين: نحو حياة جامعية متميزة (الفرص والتحديات)»",
+        "en": "Volunteer contributor, “First Meeting for New Students: Towards an Outstanding University Life (Opportunities & Challenges)”"
+      },
+      "detail": {
+        "ar": "شهادة شكر من عمادة شؤون الطلاب بجامعة نجران — 9 سبتمبر 2024",
+        "en": "Certificate of thanks from the Deanship of Student Affairs, Najran University — 9 Sep 2024"
       }
     }
   ]
