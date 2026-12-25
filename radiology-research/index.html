@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أبحاث قسم العلوم الإشعاعية، جامعة نجران</title>
+<meta name="description" content="حصر تفاعلي للأبحاث المنشورة لقسم العلوم الإشعاعية بكلية العلوم الطبية التطبيقية، جامعة نجران. Interactive record of publications by the Department of Radiological Sciences, Najran University.">
+<meta name="theme-color" content="#0a1721">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#explore" data-t="skip"></a>
+<header class="bar" id="bar">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><circle cx="16" cy="16" r="8.5"/><circle class="b" cx="16" cy="16" r="2.6"/><circle class="d" cx="26" cy="6.2" r="2.8"/></svg><span id="brand"></span></a>
+  <nav id="nav"></nav>
+  <button id="lang" type="button"></button>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="org" id="org"></p>
+      <h1 id="h1"></h1>
+      <p class="lead" id="lead"></p>
+      <div class="cta"><a class="btn" href="#explore" data-t="ctaExplore"></a><a class="btn ghost" href="#people" data-t="ctaPeople"></a></div>
+    </div>
+    <figure class="scan">
+      <div id="scan"></div>
+      <figcaption data-t="scanCap"></figcaption>
+    </figure>
+    <div class="topicbar" id="topicbar" role="group"></div>
+  </section>
+
+  <div class="filters" id="filters"><div class="in">
+    <div class="range"><span data-t="years"></span><output id="yr"></output>
+      <div class="dual"><i id="fill"></i><input type="range" id="y1"><input type="range" id="y2"></div></div>
+    <label><span data-t="person"></span><select id="fperson"></select></label>
+    <label><span data-t="quart"></span><select id="fq"></select></label>
+    <label><span data-t="type"></span><select id="fty"></select></label>
+    <button type="button" id="reset" data-t="reset" hidden></button>
+  </div></div>
+
+  <section class="kpis" id="kpis" aria-live="polite"></section>
+
+  <section class="sec" id="trend">
+    <header><h2 data-t="hTrend"></h2><div class="seg" id="metric"></div></header>
+    <div class="two"><div><div class="cols" id="cols"></div></div>
+      <div><h3 data-t="hQ"></h3><div id="quart"></div><p class="note" data-t="qNote"></p></div></div>
+  </section>
+
+  <section class="sec" id="topics">
+    <header><h2 data-t="hTopics"></h2><p data-t="topicsSub"></p></header>
+    <div class="heatwrap" tabindex="0"><div class="heat" id="heat"></div></div>
+  </section>
+
+  <section class="sec" id="top-cited"><header><h2 data-t="hTop"></h2></header><ol class="top" id="toplist"></ol></section>
+
+  <section class="sec" id="people">
+    <header><h2 data-t="hPeople"></h2><div class="seg" id="psort"></div></header>
+    <div class="people" id="plist"></div>
+    <button type="button" class="more" id="pmore"></button>
+    <details class="others"><summary id="oth"></summary><p id="othlist"></p></details>
+  </section>
+
+  <section class="sec dark" id="network"><div class="in">
+    <header><h2 data-t="hNet"></h2><p data-t="netSub"></p></header>
+    <div id="net"></div></div>
+  </section>
+
+  <section class="sec" id="collab">
+    <header><h2 data-t="hCollab"></h2></header>
+    <div class="two even"><div><h3 data-t="hCountry"></h3><div class="bars" id="countries"></div></div>
+      <div><h3 data-t="hInst"></h3><div class="bars" id="insts"></div></div></div>
+  </section>
+
+  <section class="sec" id="explore">
+    <header><h2 data-t="hExplore"></h2><div class="tools"><button type="button" id="csv" data-t="csv"></button><button type="button" id="bib" data-t="bib"></button></div></header>
+    <div class="searchrow"><input type="search" id="q"><select id="sort"></select></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="pubs" id="pubs"></ul>
+    <button type="button" class="more" id="more"></button>
+  </section>
+
+  <section class="sec method" id="method"><header><h2 data-t="hMethod"></h2></header><div id="methodtext"></div></section>
+</main>
+<footer><span id="foot"></span><span id="upd"></span></footer>
+<dialog id="drawer"><button type="button" class="x" id="close"></button><div id="profile"></div></dialog>
+<div id="tip" role="status" hidden></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

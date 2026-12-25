@@ -1,0 +1,32 @@
+{
+  "_note": "One entry per researcher whose name appears in several spellings. 'openalex' joins split author profiles, 'aliases' joins spellings. Fill in 'ar' (Arabic name), 'rank' and 'current' from the department's official list; empty fields are simply not shown.",
+  "members": [
+    {"id": "asiri", "en": "Abdullah A. Asiri", "ar": "", "rank": "", "openalex": ["A5079691698"], "aliases": ["Ali M. Asiri Abdullah", "Abdullah Asiri", "Abdullah Ali M Asiri", "Abdullah A Asiri"]},
+    {"id": "mm-alqahtani", "en": "Mansour M. Alqahtani", "ar": "", "rank": "", "openalex": ["A5082073645", "A5159468700"], "aliases": ["Mansour Alqahtani", "M M Alqahtani"]},
+    {"id": "mk-saeed", "en": "Mohammed K. Saeed", "ar": "", "rank": "", "openalex": ["A5056125899", "A5103942925"], "aliases": ["Mohammed Khalil Saeed", "M K Saeed", "K. Saeed Mohammed", "MohammedK Saeed", "Mohamed Khalil Saeed", "Mohammed Khalil"]},
+    {"id": "jowhari", "en": "Mohammed A. Jowhari", "ar": "", "rank": "", "openalex": ["A5036376430", "A5140066792"], "aliases": ["M A Jowhari", "Mohammed Jowhari"]},
+    {"id": "h-alshamrani", "en": "Hassan A. Alshamrani", "ar": "", "rank": "", "openalex": ["A5081982029", "A5108293551"], "aliases": ["Hassan Alshamrani", "Hassan Ali Alshamrani"]},
+    {"id": "k-alshamrani", "en": "Khalaf A. Alshamrani", "ar": "", "rank": "", "openalex": ["A5081944558", "A5034260635"], "aliases": ["Khalaf Alshamrani", "K Alshamrani"]},
+    {"id": "ff-alqahtani", "en": "Fawaz F. Alqahtani", "ar": "", "rank": "", "openalex": ["A5071394679", "A5081472883", "A5079579884"], "aliases": ["Fawaz Alqahtani", "F F Alqahtani", "Fawaz F. Alqhtani", "F Alqahtani"]},
+    {"id": "sj-alqahtani", "en": "Saeed J. Alqahtani", "ar": "", "rank": "", "openalex": ["A5101514085", "A5101514084", "A5092341563"], "aliases": ["Saeed Alqahtani", "Saeed J M Alqahtani", "S J Alqahtani", "S. Alqahtani", "Saeed Alqahatani"]},
+    {"id": "ahd-alshehri", "en": "Ali H. D. Alshehri", "ar": "", "rank": "", "openalex": ["A5111342244"], "aliases": ["Ali H.D. Alshehri", "Ali H Alshehri"]},
+    {"id": "sayed", "en": "Mohammad Sayed", "ar": "", "rank": "", "openalex": ["A5014443507"], "aliases": ["M. Sayed"]},
+    {"id": "alshaari", "en": "Hussein Al-shaari", "ar": "", "rank": "", "openalex": ["A5072477744", "A5119760858"], "aliases": ["Hussein Alshaari", "H. Al-shaari"]},
+    {"id": "samia", "en": "Samia A. Fathelrahman", "ar": "", "rank": "", "openalex": ["A5087585427", "A5061800569", "A5030328217", "A5114117697"], "aliases": ["Samia Abdelgauom Fathelrahman", "Samia Abdelgauom", "Samia Abdelgauom Fathelrahman Ahmed", "Samia abdelgaum Fathelrahman", "Samia Abdulguom Fathrahman Ahmed"]},
+    {"id": "nagla", "en": "Nagla H. M. Khalid", "ar": "", "rank": "", "openalex": ["A5033606238", "A5040797270", "A5111191263", "A5104207273", "A5077408431", "A5137644646"], "aliases": ["Nagla Hussien Mohamed Khalid", "Nagla Hussein Mohamed Khalid", "Nagla H. Khalid", "Naglahussien Mohamed Khalid", "Nagla Hussein"]},
+    {"id": "soheir", "en": "Soheir E. Mohamed", "ar": "", "rank": "", "openalex": ["A5038547230"], "aliases": []},
+    {"id": "maha", "en": "Maha Esmeal Ahmed", "ar": "", "rank": "", "openalex": ["A5051691116"], "aliases": ["Maha Esmeal Ahmed Esmeal"]},
+    {"id": "almopti", "en": "Abdulrahman Al Mopti", "ar": "", "rank": "", "openalex": ["A5096067790"], "aliases": []},
+    {"id": "aldosh", "en": "Mwahib S. A. Aldosh", "ar": "", "rank": "", "openalex": ["A5108275552"], "aliases": ["Mwahib Aldosh", "Mwahib Sid Ahmed Aldosh", "Mwahib Sid Ahmed Mohamed Osman Aldosh"]},
+    {"id": "alhammami", "en": "Qaed S. Alhammami", "ar": "", "rank": "", "openalex": ["A5026151252"], "aliases": ["Qaed Salem Alhammami", "Q.S. Alhamami"]},
+    {"id": "albosairi", "en": "Albosairi T. Ahmed", "ar": "", "rank": "", "openalex": ["A5019822745", "A5143526032"], "aliases": ["Albosairi Tafor Ahmed", "Taifor Ahmed Albosairi"]},
+    {"id": "faqihi", "en": "Wael A. Faqihi", "ar": "", "rank": "", "openalex": ["A5119237394"], "aliases": ["Wael Faqihi", "Wael Ali Faqihi"]},
+    {"id": "alzoubi", "en": "Ahmad S. Alzoubi", "ar": "", "rank": "", "openalex": ["A5042736380"], "aliases": ["A.S. Alzoubi"]},
+    {"id": "abdulsalam", "en": "Abdulsalam Alqahtani", "ar": "", "rank": "", "openalex": ["A5040923897", "A5113403443"], "aliases": ["Abdulsalam Mohammed Alqahtani"]},
+    {"id": "ali-m-alshehri", "en": "Ali M. Alshehri", "ar": "", "rank": "", "openalex": ["A5133632753"], "aliases": ["Ali Mohsin Alshehri"]},
+    {"id": "babiker", "en": "Jihan I. Babiker", "ar": "", "rank": "", "openalex": ["A5093638679"], "aliases": ["Jihan Ibrahim Babiker"]},
+    {"id": "sawsan", "en": "Sawsan A. Awadallah", "ar": "", "rank": "", "openalex": ["A5093216199"], "aliases": ["Sawsan Ahmed Awadallah"]},
+    {"id": "alhamami-s", "en": "Salihah A. Alhamami", "ar": "", "rank": "", "openalex": ["A5093955921"], "aliases": ["Salihah Ahmed Alhamami", "Salihah Alhamami"]},
+    {"id": "althaiban", "en": "Saleh H. Althaiban", "ar": "", "rank": "", "openalex": ["A5045580003", "A5093487415"], "aliases": ["Saleh Hudayban Althaiban", "Saleh Althaiban"]}
+  ]
+}

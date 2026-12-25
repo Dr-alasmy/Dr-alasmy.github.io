@@ -1,0 +1,34 @@
+{
+  "_note": "Everything that is specific to this department lives here. To reuse the dashboard for another department (e.g. Chemistry), change the names, the affiliation patterns and the topics, empty members.json, then run scripts/update_data.py.",
+  "slug": "najran-radiology-research",
+  "openalex_institution": "I47164929",
+  "site": {
+    "department": {"ar": "قسم العلوم الإشعاعية", "en": "Department of Radiological Sciences"},
+    "college": {"ar": "كلية العلوم الطبية التطبيقية", "en": "College of Applied Medical Sciences"},
+    "university": {"ar": "جامعة نجران", "en": "Najran University"}
+  },
+  "affiliation": {
+    "university": "najran|na-jran",
+    "department": "radiol|radiograph|medical imaging|diagnostic imaging|radiation sci",
+    "exclude": "division of radiology|(?<!applied )medical\\s+college|college of medicine|faculty of medicine|dentist|hospital|health\\s?care cent|radiation protection",
+    "member_plain": "applied medical|^[\\s.,]*najran university[\\s,.\\w]*$",
+    "other_department": "pharmac|nursing|laborator|physio|rehabilit|engineer|computer|public health|dent|surgery|internal medicine|college of medicine|division of"
+  },
+  "pubmed_query": "Najran[ad] AND (radiolog*[ad] OR radiograph*[ad] OR \"medical imaging\"[ad] OR \"applied medical\"[ad])",
+  "europepmc_query": "AFF:\"Najran\" AND (AFF:\"Radiological\" OR AFF:\"Radiology\" OR AFF:\"Medical Imaging\")",
+  "crossref_queries": ["Najran University Radiological Sciences Department", "Najran University Radiology Applied Medical Sciences"],
+  "topics": [
+    {"id": "ai", "ar": "الذكاء الاصطناعي", "en": "Artificial intelligence", "match": "deep learning|machine learning|neural net|artificial intell|transformer|\\bcnn|classification using|random forest|\\bai\\b|u-net|resnet|autoencoder|radiomic|chatgpt|large language|computational (model|approach)|segmentation|hybrid machine"},
+    {"id": "mri", "ar": "الرنين المغناطيسي", "en": "MRI", "match": "\\bmri\\b|magnetic resonance|\\bmr\\b|diffusion.weighted|\\bfmri|t1.weighted|tractograph|\\b3d medic"},
+    {"id": "ct", "ar": "التصوير المقطعي", "en": "CT", "match": "computed tomograph|\\bct\\b|\\bcbct|\\bhrct|\\bpet[/-]ct"},
+    {"id": "us", "ar": "الموجات فوق الصوتية", "en": "Ultrasound", "match": "ultraso|sonograph|doppler|echocardio|elastograph"},
+    {"id": "xray", "ar": "الأشعة السينية والعظام", "en": "X-ray and bone imaging", "match": "x-ray|radiograph|\\bdxa\\b|bone age|skeletal|fracture|vertebral|bone mineral|cephalomet"},
+    {"id": "breast", "ar": "تصوير الثدي", "en": "Breast imaging", "match": "breast|mammogra"},
+    {"id": "dose", "ar": "الجرعات والوقاية الإشعاعية", "en": "Dose and protection", "match": "dose|dosimet|radiation (protect|expos|safety|risk|hazard)|shield|diagnostic reference|radon|natural radioactiv|nuclear track|etchant|radioactivit|radionuclide|gamma|cancer risk|occupational expos"},
+    {"id": "nuc", "ar": "الطب النووي والعلاج الإشعاعي", "en": "Nuclear medicine and therapy", "match": "nuclear medicine|\\bpet\\b|spect\\b|scintigra|radiotherap|radiation therap|brachyther|proton|radiopharm|technetium|99mtc|positron|theranost|radio-guided|molecular (neuro)?imaging|ionizing radiation|radiobiolog"},
+    {"id": "neuro", "ar": "الدماغ والأعصاب", "en": "Brain and spine", "match": "brain|spinal|cervical cord|neuro|alzheimer|sclerosis|cerebral|stroke|intracranial|glioma"},
+    {"id": "ir", "ar": "الأشعة التداخلية", "en": "Interventional radiology", "match": "interventional|emboli[sz]ation|angiograph|catheter|biops"},
+    {"id": "mat", "ar": "المواد والفيزياء", "en": "Materials and physics", "match": "nanopartic|nano(sheet|composite|crystal|structur)|thin film|ferrite|first.principles|\\bdft|mxene|optical propert|dop(ed|ing)|glass|perovsk|electronic structure|polymer|hydrides"},
+    {"id": "edu", "ar": "التعليم والممارسة المهنية", "en": "Education and practice", "match": "student|knowledge|attitude|awareness|perception|education|curricul|workforce|satisfaction|questionnaire|survey|teaching|radiographers"}
+  ]
+}
