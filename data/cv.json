@@ -57,6 +57,22 @@
     ],
     "highlights": [
       {
+        "big": "1%",
+        "title": {
+          "ar": "ضمن أفضل 1% من الباحثين عالمياً",
+          "en": "World Top 1% Scholar"
+        },
+        "source": {
+          "ar": "Top1000 Scholar — ScholarlyIndex 2026",
+          "en": "Top1000 Scholar — ScholarlyIndex 2026"
+        },
+        "text": {
+          "ar": "المرتبة 120 عالمياً من 32,216 (أعلى 0.38%) والثاني في السعودية في علم الأعصاب، والمرتبة 27 عالمياً في كشف أورام الدماغ وتصنيفها",
+          "en": "#120 of 32,216 worldwide (top 0.38%) and #2 in Saudi Arabia in Neuroscience of Neurology; #27 worldwide in Brain Tumor Detection & Classification"
+        },
+        "url": "https://scholarlyindex.com/scholar/SI-b77fde7d4ea4d3c5"
+      },
+      {
         "big": "2%",
         "title": {
           "ar": "ضمن أفضل 2% من العلماء في العالم",
@@ -133,10 +149,10 @@
       }
     },
     {
-      "display": "2%",
+      "display": "1%",
       "label": {
-        "ar": "ضمن أفضل الباحثين عالمياً — ستانفورد وRankless",
-        "en": "Top researchers worldwide — Stanford & Rankless"
+        "ar": "ضمن أفضل الباحثين عالمياً — ScholarlyIndex وستانفورد وRankless",
+        "en": "Top researchers worldwide — ScholarlyIndex, Stanford & Rankless"
       }
     }
   ],
@@ -584,6 +600,20 @@
     }
   ],
   "awards": [
+    {
+      "title": {
+        "ar": "Top1000 Scholar — ضمن أفضل 1% من الباحثين عالمياً، ScholarlyIndex 2026",
+        "en": "Top1000 Scholar — World Top 1% Scholar, ScholarlyIndex 2026"
+      },
+      "detail": {
+        "ar": "شهادة تصنيف موثّقة (الإصدار الرسمي 2026، بيانات حتى 31 ديسمبر 2025): المرتبة 120 من 32,216 (أعلى 0.38%) والثاني في السعودية في علم الأعصاب 2021–2025؛ والمرتبة 27 من 6,395 (أعلى 0.5%) في كشف أورام الدماغ وتصنيفها؛ 582 استشهاداً و37 عملاً ومؤشر h يساوي 12",
+        "en": "Verified ranking certificate (2026 Official Edition, data to 31 Dec 2025): #120 of 32,216 (top 0.38%) and #2 in Saudi Arabia in Neuroscience of Neurology, 2021–2025; #27 of 6,395 (top 0.5%) in Brain Tumor Detection & Classification; 582 citations, 37 works, h-index 12"
+      },
+      "year": "2026",
+      "icon": "star",
+      "url": "https://scholarlyindex.com/scholar/SI-b77fde7d4ea4d3c5",
+      "source": "ScholarlyIndex (OpenAlex data), certificate SI2026-R-B77FDE7D-406D2C70"
+    },
     {
       "title": {
         "ar": "ضمن قائمة أفضل 2% من العلماء الأكثر تأثيراً في العالم — جامعة ستانفورد وإلسفير",
