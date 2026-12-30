@@ -72,6 +72,25 @@
   "id": "p29"
  },
  {
+  "title": "A comprehensive self-attention melanoma analysis using reliable transformers and explainable AI",
+  "venue": "PeerJ Computer Science",
+  "year": 2026,
+  "date": "2026-02-06",
+  "authors": "Mehdar, K. M., Yasin, S., Draz, U., Irfan, M., Ali, T., Yasin, I., Elshafie, S. E. M., Mashraqi, A. M., Halawani, H. T., Shediwah, A. M., & Asiri, A. A.",
+  "doi": "10.7717/peerj-cs.3479",
+  "type": "journal",
+  "volume": "12",
+  "articleNo": "e3479",
+  "new": false,
+  "url": "https://doi.org/10.7717/peerj-cs.3479",
+  "apa": "Mehdar, K. M., Yasin, S., Draz, U., Irfan, M., Ali, T., Yasin, I., Elshafie, S. E. M., Mashraqi, A. M., Halawani, H. T., Shediwah, A. M., & Asiri, A. A. (2026). A comprehensive self-attention melanoma analysis using reliable transformers and explainable AI. PeerJ Computer Science, 12, e3479. https://doi.org/10.7717/peerj-cs.3479",
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": false,
+  "id": "p28b"
+ },
+ {
   "title": "Contrast-enhanced MRI segmentation and classification with optimized vector machine classifier",
   "venue": "PeerJ Computer Science",
   "year": 2026,
@@ -231,6 +250,24 @@
   "id": "p20"
  },
  {
+  "title": "Selected MRI and organic fluorescence sensors for the recognition of Zn2+ ions in biological matrixes: A review",
+  "venue": "Dyes and Pigments",
+  "year": 2023,
+  "authors": "Asiri, A. A.",
+  "doi": "10.1016/j.dyepig.2023.111580",
+  "type": "journal",
+  "volume": "219",
+  "articleNo": "111580",
+  "new": false,
+  "url": "https://doi.org/10.1016/j.dyepig.2023.111580",
+  "apa": "Asiri, A. A. (2023). Selected MRI and organic fluorescence sensors for the recognition of Zn2+ ions in biological matrixes: A review. Dyes and Pigments, 219, 111580. https://doi.org/10.1016/j.dyepig.2023.111580",
+  "topics": [
+   "mri"
+  ],
+  "firstAuthor": true,
+  "id": "p19b"
+ },
+ {
   "title": "Next-Gen brain tumor classification: Pioneering with deep learning and fine-tuned conditional generative adversarial networks",
   "venue": "PeerJ Computer Science",
   "year": 2023,
@@ -303,6 +340,24 @@
   "id": "p16"
  },
  {
+  "title": "Enhanced adaptive brain-computer interface approach for intelligent assistance to disabled peoples",
+  "venue": "Computer Systems Science and Engineering",
+  "year": 2023,
+  "authors": "Usman, A., Ferzund, J., Shaf, A., Aamir, M., Alqhtani, S., Mehdar, K. M., Halawani, H. T., Alshamrani, H. A., Asiri, A. A., & Irfan, M.",
+  "doi": "10.32604/csse.2023.034682",
+  "type": "journal",
+  "volume": "46(2)",
+  "pages": "1355–1369",
+  "new": false,
+  "url": "https://doi.org/10.32604/csse.2023.034682",
+  "apa": "Usman, A., Ferzund, J., Shaf, A., Aamir, M., Alqhtani, S., Mehdar, K. M., Halawani, H. T., Alshamrani, H. A., Asiri, A. A., & Irfan, M. (2023). Enhanced adaptive brain-computer interface approach for intelligent assistance to disabled peoples. Computer Systems Science and Engineering, 46(2), 1355–1369. https://doi.org/10.32604/csse.2023.034682",
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": false,
+  "id": "p15b"
+ },
+ {
   "title": "Multi-level deep generative adversarial networks for brain tumor classification on magnetic resonance images",
   "venue": "Intelligent Automation & Soft Computing",
   "year": 2023,
@@ -339,6 +394,44 @@
   "id": "p14"
  },
  {
+  "title": "A U-Net-based CNN model for detection and segmentation of brain tumor",
+  "venue": "Computers, Materials & Continua",
+  "year": 2023,
+  "authors": "Ghulam, R., Fatima, S., Ali, T., Zafar, N. A., Asiri, A. A., Alshamrani, H. A., Alqhtani, S. M., & Mehdar, K. M.",
+  "doi": "10.32604/cmc.2023.031695",
+  "type": "journal",
+  "volume": "74(1)",
+  "pages": "1333–1349",
+  "new": false,
+  "url": "https://doi.org/10.32604/cmc.2023.031695",
+  "apa": "Ghulam, R., Fatima, S., Ali, T., Zafar, N. A., Asiri, A. A., Alshamrani, H. A., Alqhtani, S. M., & Mehdar, K. M. (2023). A U-Net-based CNN model for detection and segmentation of brain tumor. Computers, Materials & Continua, 74(1), 1333–1349. https://doi.org/10.32604/cmc.2023.031695",
+  "topics": [
+   "ai",
+   "brain-tumor",
+   "mri"
+  ],
+  "firstAuthor": false,
+  "id": "p13c"
+ },
+ {
+  "title": "A novel-based Swin transfer based diagnosis of COVID-19 patients",
+  "venue": "Intelligent Automation & Soft Computing",
+  "year": 2023,
+  "authors": "Almalki, Y. E., Zaffar, M., Irfan, M., Abbas, M. A., Khalid, M., Quraishi, K. S., Ali, T., Alshehri, F., Alduraibi, S. K., Asiri, A. A., Basha, M. A. A., Alduraibi, A., Saeed, M. K., & Rahman, S.",
+  "doi": "10.32604/iasc.2023.025580",
+  "type": "journal",
+  "volume": "35(1)",
+  "pages": "163–180",
+  "new": false,
+  "url": "https://doi.org/10.32604/iasc.2023.025580",
+  "apa": "Almalki, Y. E., Zaffar, M., Irfan, M., Abbas, M. A., Khalid, M., Quraishi, K. S., Ali, T., Alshehri, F., Alduraibi, S. K., Asiri, A. A., Basha, M. A. A., Alduraibi, A., Saeed, M. K., & Rahman, S. (2023). A novel-based Swin transfer based diagnosis of COVID-19 patients. Intelligent Automation & Soft Computing, 35(1), 163–180. https://doi.org/10.32604/iasc.2023.025580",
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": false,
+  "id": "p13b"
+ },
+ {
   "title": "Liver ailment prediction using random forest model",
   "venue": "Computers, Materials & Continua",
   "year": 2023,
@@ -371,6 +464,82 @@
   ],
   "firstAuthor": true,
   "id": "p12"
+ },
+ {
+  "title": "Increasing awareness of radiation hazard and radiation protection among medical staff",
+  "venue": "Acta Scientiarum. Health Sciences",
+  "year": 2022,
+  "date": "2022-10-21",
+  "authors": "Asiri, A. A. M.",
+  "doi": "10.4025/actascihealthsci.v45i1.59256",
+  "type": "journal",
+  "volume": "45",
+  "articleNo": "e59256",
+  "new": false,
+  "url": "https://doi.org/10.4025/actascihealthsci.v45i1.59256",
+  "apa": "Asiri, A. A. M. (2022). Increasing awareness of radiation hazard and radiation protection among medical staff. Acta Scientiarum. Health Sciences, 45, e59256. https://doi.org/10.4025/actascihealthsci.v45i1.59256",
+  "topics": [
+   "safety-dose"
+  ],
+  "firstAuthor": true,
+  "id": "p11e"
+ },
+ {
+  "title": "Organ dose and radiation exposure risk: A study comparing radiation dose using two software packages",
+  "venue": "Pertanika Journal of Science and Technology",
+  "year": 2022,
+  "date": "2022-09-15",
+  "authors": "Asiri, A. A. M.",
+  "doi": "10.47836/pjst.30.4.12",
+  "type": "journal",
+  "volume": "30(4)",
+  "pages": "2509–2520",
+  "new": false,
+  "url": "https://doi.org/10.47836/pjst.30.4.12",
+  "apa": "Asiri, A. A. M. (2022). Organ dose and radiation exposure risk: A study comparing radiation dose using two software packages. Pertanika Journal of Science and Technology, 30(4), 2509–2520. https://doi.org/10.47836/pjst.30.4.12",
+  "topics": [
+   "safety-dose"
+  ],
+  "firstAuthor": true,
+  "id": "p11d"
+ },
+ {
+  "title": "Heart disease risk prediction expending of classification algorithms",
+  "venue": "Computers, Materials & Continua",
+  "year": 2022,
+  "authors": "Mary, N., Khan, B., Asiri, A. A., Muhammad, F., Khan, S., Alqhtani, S., Mehdar, K. M., Halwani, H. T., Irfan, M., & Alshamrani, K. A.",
+  "doi": "10.32604/cmc.2022.032384",
+  "type": "journal",
+  "volume": "73(3)",
+  "pages": "6595–6616",
+  "new": false,
+  "url": "https://doi.org/10.32604/cmc.2022.032384",
+  "apa": "Mary, N., Khan, B., Asiri, A. A., Muhammad, F., Khan, S., Alqhtani, S., Mehdar, K. M., Halwani, H. T., Irfan, M., & Alshamrani, K. A. (2022). Heart disease risk prediction expending of classification algorithms. Computers, Materials & Continua, 73(3), 6595–6616. https://doi.org/10.32604/cmc.2022.032384",
+  "topics": [
+   "medical-ai"
+  ],
+  "firstAuthor": false,
+  "id": "p11c"
+ },
+ {
+  "title": "Awareness and knowledge of MRI safety among radiological students, interns, fresh graduates and trainees",
+  "venue": "Russian Open Medical Journal",
+  "year": 2022,
+  "date": "2022-06-25",
+  "authors": "Asiri, A. A. M.",
+  "doi": "10.15275/rusomj.2022.0211",
+  "type": "journal",
+  "volume": "11(2)",
+  "articleNo": "e0211",
+  "new": false,
+  "url": "https://doi.org/10.15275/rusomj.2022.0211",
+  "apa": "Asiri, A. A. M. (2022). Awareness and knowledge of MRI safety among radiological students, interns, fresh graduates and trainees. Russian Open Medical Journal, 11(2), e0211. https://doi.org/10.15275/rusomj.2022.0211",
+  "topics": [
+   "mri",
+   "safety-dose"
+  ],
+  "firstAuthor": true,
+  "id": "p11b"
  },
  {
   "title": "Block-wise neural network for brain tumor identification in magnetic resonance images",
@@ -459,6 +628,43 @@
   "id": "p07"
  },
  {
+  "title": "Intraoral and dental panoramic imaging: A diagnostic reference level study comparing radiation dose using two dosimeters in Saudi Arabia",
+  "venue": "Radioprotection",
+  "year": 2022,
+  "date": "2022-01-12",
+  "authors": "Saeed, M. K., Asiri, A. A. M., Alhamami, Q. S., & Alshamrani, K.",
+  "doi": "10.1051/radiopro/2021033",
+  "type": "journal",
+  "volume": "57(1)",
+  "pages": "55–59",
+  "new": false,
+  "url": "https://doi.org/10.1051/radiopro/2021033",
+  "apa": "Saeed, M. K., Asiri, A. A. M., Alhamami, Q. S., & Alshamrani, K. (2022). Intraoral and dental panoramic imaging: A diagnostic reference level study comparing radiation dose using two dosimeters in Saudi Arabia. Radioprotection, 57(1), 55–59. https://doi.org/10.1051/radiopro/2021033",
+  "topics": [
+   "safety-dose"
+  ],
+  "firstAuthor": false,
+  "id": "p06c"
+ },
+ {
+  "title": "Eye-lens dose coefficients: A simulation study comparing operational dose using MCNP and Geant4 Monte Carlo simulation codes",
+  "venue": "Russian Electronic Journal of Radiology",
+  "year": 2021,
+  "authors": "Saeed, M. K., & Asiri, A. A. M.",
+  "doi": "10.21569/2222-7415-2021-11-4-122-128",
+  "type": "journal",
+  "volume": "11(4)",
+  "pages": "122–128",
+  "new": false,
+  "url": "https://doi.org/10.21569/2222-7415-2021-11-4-122-128",
+  "apa": "Saeed, M. K., & Asiri, A. A. M. (2021). Eye-lens dose coefficients: A simulation study comparing operational dose using MCNP and Geant4 Monte Carlo simulation codes. Russian Electronic Journal of Radiology, 11(4), 122–128. https://doi.org/10.21569/2222-7415-2021-11-4-122-128",
+  "topics": [
+   "safety-dose"
+  ],
+  "firstAuthor": false,
+  "id": "p06b"
+ },
+ {
   "title": "Saudi Arabian health workers’ perception and attitudes toward magnetic resonance imaging safety",
   "venue": "Journal of Radiology Nursing",
   "year": 2021,
@@ -523,6 +729,24 @@
   ],
   "firstAuthor": false,
   "id": "p03"
+ },
+ {
+  "title": "Radiation dose measurements in intraoral and panoramic dental radiography in the Southern Region of Saudi Arabia",
+  "venue": "King Khalid University Journal of Health Sciences",
+  "year": 2020,
+  "authors": "Alqahtani, M. S., Almohiy, H. M., Hussein, K. I., Saeed, M. K., Hassan, E. H., Asiri, A. A. M., Saad, M., Mukhtar, E. M., Adam, M., Alshahrani, M., Alsleem, H. A., Ajmal, M., Alshahrani, I., & Abuhadi, N.",
+  "doi": "10.4103/1658-743x.291958",
+  "type": "journal",
+  "volume": "5(1)",
+  "pages": "39",
+  "new": false,
+  "url": "https://doi.org/10.4103/1658-743x.291958",
+  "apa": "Alqahtani, M. S., Almohiy, H. M., Hussein, K. I., Saeed, M. K., Hassan, E. H., Asiri, A. A. M., Saad, M., Mukhtar, E. M., Adam, M., Alshahrani, M., Alsleem, H. A., Ajmal, M., Alshahrani, I., & Abuhadi, N. (2020). Radiation dose measurements in intraoral and panoramic dental radiography in the Southern Region of Saudi Arabia. King Khalid University Journal of Health Sciences, 5(1), 39. https://doi.org/10.4103/1658-743x.291958",
+  "topics": [
+   "safety-dose"
+  ],
+  "firstAuthor": false,
+  "id": "p02b"
  },
  {
   "title": "Ex vivo MRI template of the human cervical cord at 80μm isotropic resolution",
