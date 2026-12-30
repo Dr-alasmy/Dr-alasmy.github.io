@@ -268,3 +268,23 @@ html[dir=rtl] .feature .txt{padding:28px 0 28px 28px}
   .coms,.inits{grid-template-columns:minmax(0,1fr)}
   .years span{font-size:11px}
 }
+/* conferences filter, role pills, folding, appreciation */
+.conf-filter{margin:0 0 16px}
+.conf-filter .chip{font:inherit;font-size:14.5px;cursor:pointer;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.conf-filter .chip b{font-weight:700;color:var(--acc2);margin-inline-start:4px}
+.conf-filter .chip.on{background:var(--gr);color:var(--on);border-color:var(--gr)}
+.conf-filter .chip.on b{color:#ff8a80}
+.crole{display:inline-block;font-size:12.5px;font-weight:700;line-height:1;padding:5px 10px;border-radius:999px;margin-bottom:8px;background:var(--alt);color:var(--mute);border:1px solid var(--line)}
+.crole.r-speaker{background:var(--acc);color:#fff;border-color:var(--acc)}
+.crole.r-presenter{background:transparent;color:var(--acc2);border-color:var(--acc)}
+.crole.r-exhibitor{background:var(--gr);color:var(--on);border-color:var(--gr)}
+.confs article.off{display:none}
+.folded > .extra{display:none}
+.fold-more{margin-top:14px;text-align:center}
+.btn.ghost2{border-color:var(--line);color:var(--ink);background:var(--card)}
+.btn.ghost2:hover{border-color:var(--acc);color:var(--acc2)}
+.thanks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.thanks li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:14px 16px;border-radius:var(--r);background:var(--alt);border:1px solid var(--line)}
+.thanks .tyr{font-weight:700;color:var(--acc2);font-size:15px;white-space:nowrap}
+.thanks b{display:block;font-size:15.5px;line-height:1.45}
+.thanks small{display:block;color:var(--mute);font-size:13.5px;margin-top:4px}

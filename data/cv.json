@@ -400,8 +400,8 @@
         "en": "Certified Trainer (TOT)"
       },
       "period": {
-        "ar": "",
-        "en": ""
+        "ar": "2019",
+        "en": "2019"
       }
     }
   ],
@@ -835,6 +835,23 @@
     },
     {
       "title": {
+        "ar": "برنامج القيادة الاستراتيجية والتميز المؤسسي",
+        "en": "Strategic Leadership & Institutional Excellence Programme"
+      },
+      "issuer": {
+        "ar": "عمادة الموارد البشرية بجامعة نجران بالتعاون مع مركز المبدعون للدراسات والاستشارات (جامعة الملك عبدالعزيز)",
+        "en": "Najran University HR Deanship with Al-Mubdioon Centre for Studies & Consultancy (King Abdulaziz University)"
+      },
+      "date": {
+        "ar": "13–17 نوفمبر 2022",
+        "en": "13–17 Nov 2022"
+      },
+      "year": "2022",
+      "start": "2022-11-13",
+      "hours": 25
+    },
+    {
+      "title": {
         "ar": "إدارة الاجتماعات (حلقة تطبيقية)",
         "en": "Meetings Management (applied workshop)"
       },
@@ -848,6 +865,56 @@
       },
       "year": "2021",
       "start": "2021-12-27"
+    },
+    {
+      "title": {
+        "ar": "دورة FSL لتحليل صور الدماغ",
+        "en": "FSL Course (brain-imaging analysis)"
+      },
+      "issuer": {
+        "ar": "مركز Wellcome للتصوير العصبي التكاملي (جامعة أكسفورد)",
+        "en": "Wellcome Centre for Integrative Neuroimaging (University of Oxford)"
+      },
+      "date": {
+        "ar": "17–21 يونيو 2019، سبليت، كرواتيا",
+        "en": "17–21 Jun 2019, Split, Croatia"
+      },
+      "year": "2019",
+      "start": "2019-06-17"
+    },
+    {
+      "title": {
+        "ar": "إعداد المدربين (TOT)",
+        "en": "Training of Trainers (TOT)"
+      },
+      "issuer": {
+        "ar": "معهد التوثيق الوطني — معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+        "en": "National Documentation Institute — accredited by the Technical and Vocational Training Corporation"
+      },
+      "date": {
+        "ar": "2–14 فبراير 2019 (12 يومًا)",
+        "en": "2–14 Feb 2019 (12 days)"
+      },
+      "year": "2019",
+      "start": "2019-02-02",
+      "hours": 60
+    },
+    {
+      "title": {
+        "ar": "معايير ضمان الجودة والاعتماد البرامجي المطوّرة (بكالوريوس ودراسات عليا)",
+        "en": "Revised Quality Assurance & Programme Accreditation Standards (Bachelor & Postgraduate)"
+      },
+      "issuer": {
+        "ar": "وحدة تنمية المهارات بعمادة التطوير والجودة، جامعة نجران",
+        "en": "Skills Development Unit, Deanship of Development & Quality, Najran University"
+      },
+      "date": {
+        "ar": "30–31 يناير 2019",
+        "en": "30–31 Jan 2019"
+      },
+      "year": "2019",
+      "start": "2019-01-30",
+      "hours": 10
     }
   ],
   "conferences": [
@@ -902,6 +969,27 @@
     },
     {
       "title": {
+        "ar": "معرض جنيف الدولي للاختراعات — الدورة الخمسون",
+        "en": "Inventions Geneva — 50th International Exhibition of Inventions"
+      },
+      "place": {
+        "ar": "جنيف، سويسرا",
+        "en": "Geneva, Switzerland"
+      },
+      "date": {
+        "ar": "9–13 أبريل 2025",
+        "en": "9–13 Apr 2025"
+      },
+      "year": "2025",
+      "start": "2025-04-09",
+      "role": "exhibitor",
+      "also": {
+        "ar": "ضمن جناح وزارة التعليم، مع شهادة شكر من وكيل الوزارة للتعاون الدولي",
+        "en": "In the Ministry of Education pavilion; thanked by the Deputy Minister for International Cooperation"
+      }
+    },
+    {
+      "title": {
         "ar": "الملتقى السعودي الأول للدراسات العليا",
         "en": "1st Saudi Forum for Postgraduate Studies"
       },
@@ -915,6 +1003,22 @@
       },
       "year": "2024",
       "start": "2024-10-01"
+    },
+    {
+      "title": {
+        "ar": "المؤتمر العالمي للهندسة والعلوم والتقنية (WESTCON 2024)",
+        "en": "World Engineering, Science & Technology Congress (WESTCON 2024)"
+      },
+      "place": {
+        "ar": "مركز صباح الدولي للمؤتمرات، ماليزيا",
+        "en": "Sabah International Convention Centre, Malaysia"
+      },
+      "date": {
+        "ar": "10–11 سبتمبر 2024",
+        "en": "10–11 Sep 2024"
+      },
+      "year": "2024",
+      "start": "2024-09-10"
     },
     {
       "title": {
@@ -935,7 +1039,24 @@
         "ar": "مشاركة بعنوان: تقييم ثبات قياسات التباين الجزئي (FA) لمناطق الحبل الشوكي المختلفة لدى الشخص نفسه",
         "en": "Contribution: “The assessment of the within-participant reliability of fractional anisotropy measurements of different spinal cord regions”"
       },
-      "url": "https://www.ismrm.org/24m/"
+      "url": "https://www.ismrm.org/24m/",
+      "role": "presenter"
+    },
+    {
+      "title": {
+        "ar": "الاجتماع السعودي البريطاني (طاولة مستديرة): التعليم والبحث والابتكار",
+        "en": "KSA–UK Roundtable Meeting: Education, Research & Innovation"
+      },
+      "place": {
+        "ar": "وزارة التعليم",
+        "en": "Ministry of Education"
+      },
+      "date": {
+        "ar": "4 ديسمبر 2023",
+        "en": "4 Dec 2023"
+      },
+      "year": "2023",
+      "start": "2023-12-04"
     },
     {
       "title": {
@@ -959,6 +1080,44 @@
     },
     {
       "title": {
+        "ar": "اليوم العالمي للأشعة (IDoR 2023)",
+        "en": "International Day of Radiology (IDoR 2023)"
+      },
+      "place": {
+        "ar": "",
+        "en": ""
+      },
+      "date": {
+        "ar": "8 نوفمبر 2023",
+        "en": "8 Nov 2023"
+      },
+      "year": "2023",
+      "start": "2023-11-08",
+      "role": "participant"
+    },
+    {
+      "title": {
+        "ar": "يوم Erasmus+ التعريفي في المملكة العربية السعودية",
+        "en": "Erasmus+ Information Day in Saudi Arabia"
+      },
+      "place": {
+        "ar": "وزارة التعليم بالتعاون مع الاتحاد الأوروبي (TAIEX)",
+        "en": "Ministry of Education with the European Union (TAIEX)"
+      },
+      "date": {
+        "ar": "30 أكتوبر 2023",
+        "en": "30 Oct 2023"
+      },
+      "year": "2023",
+      "start": "2023-10-30",
+      "role": "participant",
+      "also": {
+        "ar": "بصفته مدير الابتعاث والعلاقات الدولية بجامعة نجران",
+        "en": "As Director of Scholarships & International Relations, Najran University"
+      }
+    },
+    {
+      "title": {
         "ar": "الاجتماع العلمي السنوي للجمعية الأسترالية والنيوزيلندية لأشعة الأطفال (ANZSPR)",
         "en": "ANZSPR Annual Scientific Meeting — Australian & New Zealand Society for Paediatric Radiology"
       },
@@ -973,6 +1132,23 @@
       "year": "2023",
       "start": "2023-07-27",
       "hours": 12.5
+    },
+    {
+      "title": {
+        "ar": "ورشة ICEF للتعليم الدولي (IWSSEP 2023)",
+        "en": "ICEF Workshop (IWSSEP 2023)"
+      },
+      "place": {
+        "ar": "دبي، الإمارات",
+        "en": "Dubai, UAE"
+      },
+      "date": {
+        "ar": "16–17 فبراير 2023",
+        "en": "16–17 Feb 2023"
+      },
+      "year": "2023",
+      "start": "2023-02-16",
+      "role": "rep"
     },
     {
       "title": {
@@ -992,7 +1168,96 @@
       "contribution": {
         "ar": "مشاركة بعنوان: تصنيف أورام الدماغ باستخدام تعلم الآلة لصور الرنين المغناطيسي",
         "en": "Contribution: “Brain Tumor Classification using Machine Learning for Magnetic Resonance Imaging (MRI)”"
+      },
+      "role": "presenter"
+    },
+    {
+      "title": {
+        "ar": "منتدى مسك العالمي 2019 «Work Reworked»",
+        "en": "MiSK Global Forum 2019 — “Work Reworked”"
+      },
+      "place": {
+        "ar": "الرياض",
+        "en": "Riyadh, KSA"
+      },
+      "date": {
+        "ar": "12–14 نوفمبر 2019",
+        "en": "12–14 Nov 2019"
+      },
+      "year": "2019",
+      "start": "2019-11-12",
+      "role": "participant"
+    },
+    {
+      "title": {
+        "ar": "الدورة المتقدمة في الرنين المغناطيسي (Advance MRI Course)",
+        "en": "Advance MRI Course"
+      },
+      "place": {
+        "ar": "مدينة الملك سعود الطبية — الرياض",
+        "en": "King Saud Medical City — Riyadh"
+      },
+      "date": {
+        "ar": "11 سبتمبر 2019",
+        "en": "11 Sep 2019"
+      },
+      "year": "2019",
+      "start": "2019-09-11",
+      "role": "speaker",
+      "also": {
+        "ar": "شهادة تقدير من الرئيس التنفيذي للمدينة",
+        "en": "Certificate of appreciation from the CEO"
       }
+    },
+    {
+      "title": {
+        "ar": "الاجتماع السنوي لمنظمة رسم خرائط الدماغ البشري (OHBM 2019)",
+        "en": "OHBM 2019 — Organization for Human Brain Mapping Annual Meeting"
+      },
+      "place": {
+        "ar": "روما، إيطاليا",
+        "en": "Rome, Italy"
+      },
+      "date": {
+        "ar": "2019",
+        "en": "2019"
+      },
+      "year": "2019",
+      "start": "2019-06-01"
+    },
+    {
+      "title": {
+        "ar": "الملتقى العلمي الأول للكليات الصحية بجامعة نجران",
+        "en": "1st Scientific Forum of the Health Colleges, Najran University"
+      },
+      "place": {
+        "ar": "جامعة نجران",
+        "en": "Najran University"
+      },
+      "date": {
+        "ar": "2019 (1440هـ)",
+        "en": "2019 (1440H)"
+      },
+      "year": "2019",
+      "start": "2019-01-01",
+      "role": "speaker"
+    },
+    {
+      "title": {
+        "ar": "فعالية «مشارب — أفكار وتجارب خلاقة»",
+        "en": "Masharb — “Creative Ideas & Experiences”"
+      },
+      "place": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "date": {
+        "ar": "9 سبتمبر 2018",
+        "en": "9 Sep 2018"
+      },
+      "year": "2018",
+      "start": "2018-09-09",
+      "role": "speaker"
     },
     {
       "title": {
@@ -1014,6 +1279,22 @@
         "ar": "مع الاجتماع السنوي السابع والعشرين لـ SMRT",
         "en": "with the SMRT 27th Annual Meeting"
       }
+    },
+    {
+      "title": {
+        "ar": "اليوم العالمي للأشعة 2018",
+        "en": "International Radiology Day 2018"
+      },
+      "place": {
+        "ar": "إدارة الأشعة بصحة عسير",
+        "en": "Radiology Administration, Asir Health Affairs"
+      },
+      "date": {
+        "ar": "2018",
+        "en": "2018"
+      },
+      "year": "2018",
+      "start": "2018-01-01"
     },
     {
       "title": {
@@ -1056,6 +1337,74 @@
         "ar": "مع الاجتماع السنوي الخامس والعشرين لـ SMRT — وفيه نال جائزة Summa Cum Laude",
         "en": "with the SMRT 25th Annual Meeting — where he received the Summa Cum Laude Merit Award"
       }
+    },
+    {
+      "title": {
+        "ar": "الدورة المتقدمة وورشة العمل في الرنين المغناطيسي: الفيزياء والتطبيقات",
+        "en": "MRI Advance Course & Workshop: Physics and Applications"
+      },
+      "place": {
+        "ar": "جامعة الملك سعود",
+        "en": "King Saud University"
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "year": "",
+      "start": "",
+      "role": "speaker"
+    },
+    {
+      "title": {
+        "ar": "الدورة المراجعة الأساسية وورش العمل في الرنين المغناطيسي: الفيزياء والتقنيات",
+        "en": "MRI Basic Review Course & Workshops: Conceptual Physics and Techniques"
+      },
+      "place": {
+        "ar": "جامعة الملك سعود",
+        "en": "King Saud University"
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "year": "",
+      "start": "",
+      "role": "speaker"
+    },
+    {
+      "title": {
+        "ar": "ملتقى القيادات الأكاديمية — الدورة الأولى",
+        "en": "Academic Leadership Forum — 1st edition"
+      },
+      "place": {
+        "ar": "وزارة التعليم",
+        "en": "Ministry of Education"
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "year": "",
+      "start": "",
+      "role": "participant"
+    },
+    {
+      "title": {
+        "ar": "الماراثون العلمي بجامعة نجران (SMNU)",
+        "en": "Scientific Marathon at Najran University (SMNU)"
+      },
+      "place": {
+        "ar": "عمادة شؤون الطلاب، جامعة نجران",
+        "en": "Deanship of Student Affairs, Najran University"
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "year": "",
+      "start": "",
+      "role": "consultant"
     }
   ],
   "skills": [
@@ -1392,6 +1741,100 @@
         "ar": "شهادة شكر من عمادة شؤون الطلاب بجامعة نجران — 9 سبتمبر 2024",
         "en": "Certificate of thanks from the Deanship of Student Affairs, Najran University — 9 Sep 2024"
       }
+    }
+  ],
+  "roleLabels": {
+    "speaker": {
+      "ar": "متحدث",
+      "en": "Speaker"
+    },
+    "exhibitor": {
+      "ar": "عارض",
+      "en": "Exhibitor"
+    },
+    "participant": {
+      "ar": "مشارك",
+      "en": "Participant"
+    },
+    "rep": {
+      "ar": "ممثل جامعة نجران",
+      "en": "Najran University representative"
+    },
+    "consultant": {
+      "ar": "مستشار داعم",
+      "en": "Supporting consultant"
+    },
+    "presenter": {
+      "ar": "مقدّم بحث",
+      "en": "Presenter"
+    }
+  },
+  "appreciation": [
+    {
+      "title": {
+        "ar": "تقدير لتقديم برنامج «الإرشاد الذاتي»",
+        "en": "For delivering the “Self-Guidance” programme"
+      },
+      "from": {
+        "ar": "إدارة التوجيه والإرشاد الطلابي، جامعة نجران",
+        "en": "Student Guidance & Counselling Administration, Najran University"
+      },
+      "year": "2025"
+    },
+    {
+      "title": {
+        "ar": "تقدير للمشاركة في برنامج تهيئة أعضاء هيئة التدريس الجدد والعائدين من الابتعاث",
+        "en": "For contributing to the orientation programme for new faculty and returning scholars"
+      },
+      "from": {
+        "ar": "عمادة الموارد البشرية، جامعة نجران",
+        "en": "Deanship of Human Resources, Najran University"
+      },
+      "year": "1445–1446هـ"
+    },
+    {
+      "title": {
+        "ar": "تقدير لعمله ضمن فريق لجنة قياس الارتباط الوظيفي",
+        "en": "For serving on the Employee Engagement Measurement team"
+      },
+      "from": {
+        "ar": "لجنة الارتباط الوظيفي، جامعة نجران",
+        "en": "Employee Engagement Committee, Najran University"
+      },
+      "year": "2023"
+    },
+    {
+      "title": {
+        "ar": "تقدير لجهوده في خدمة المبتعثين ومعلمي برنامج «خبرات»",
+        "en": "For supporting scholarship students and teachers of the Khebrat programme"
+      },
+      "from": {
+        "ar": "نادي الطلبة السعوديين في بريزبن، وبرنامج خبرات (برنامج التطوير المهني النوعي)",
+        "en": "Saudi Students Association in Brisbane and the Khebrat professional-development programme"
+      },
+      "year": "2018"
+    },
+    {
+      "title": {
+        "ar": "تقدير لجهوده مستشارًا لنادي الطلبة السعوديين في بريزبن",
+        "en": "As adviser to the Saudi Students Club in Brisbane"
+      },
+      "from": {
+        "ar": "الملحقية الثقافية السعودية في أستراليا",
+        "en": "Saudi Arabian Cultural Mission, Australia"
+      },
+      "year": "2017"
+    },
+    {
+      "title": {
+        "ar": "درع تقدير لرئاسته نادي الطلبة السعوديين في بريزبن",
+        "en": "Plaque of appreciation for presiding over the Saudi Students Club in Brisbane"
+      },
+      "from": {
+        "ar": "سفارة خادم الحرمين الشريفين والملحقية الثقافية في أستراليا",
+        "en": "Royal Embassy of Saudi Arabia & Saudi Cultural Mission, Australia"
+      },
+      "year": "2015"
     }
   ]
 }

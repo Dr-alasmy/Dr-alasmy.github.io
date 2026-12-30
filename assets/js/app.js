@@ -4,7 +4,7 @@ const T = {
     brand:'د. عبدالله العاصمي عسيري', ctaPubs:'استعرض الأبحاث', ctaContact:'تواصل معي',
     nav:{about:'نبذة',experience:'الخبرات',education:'المؤهلات',research:'الأبحاث',leadership:'القيادة واللجان',media:'الإعلام والمشاركات',contact:'التواصل'},
     sAbout:'نبذة تعريفية', sInterests:'الاهتمامات البحثية', sSkills:'المهارات', sTeaching:'المقررات التي يدرّسها',
-    sExp:'المسيرة المهنية', sOther:'أدوار وخبرات أخرى', sEdu:'المؤهلات العلمية', sAwards:'الجوائز والتكريم', sCourses:'الدورات والشهادات المهنية', hrs:'ساعة تدريبية', cme:'ساعة تعليم طبي مستمر (CME)', sConf:'المؤتمرات والملتقيات العلمية', confHrs:'ساعة تعليمية',
+    sExp:'المسيرة المهنية', sOther:'أدوار وخبرات أخرى', sEdu:'المؤهلات العلمية', sAwards:'الجوائز والتكريم', sCourses:'الدورات والشهادات المهنية', hrs:'ساعة تدريبية', cme:'ساعة تعليم طبي مستمر (CME)', fAll:'الكل', showMoreN:n=>`عرض الكل (${n})`, sThanks:'شهادات الشكر والتقدير', sConf:'المؤتمرات والملتقيات العلمية', confHrs:'ساعة تعليمية',
     sResearch:'الأبحاث والمنشورات العلمية', researchLead:'أبحاث في الرنين المغناطيسي والتصوير العصبي وتطبيقات الذكاء الاصطناعي لتشخيص أورام الدماغ. ابحث بالعنوان أو المجلة أو المؤلف، أو اضغط على سنة لتصفيتها.',
     scholar:'الملف في Google Scholar', search:'ابحث في المنشورات…', all:'الكل',
     sortNew:'الأحدث أولاً', sortOld:'الأقدم أولاً', sortTitle:'حسب العنوان',
@@ -27,7 +27,7 @@ const T = {
     brand:'Dr. Abdullah Alasmy Asiri', ctaPubs:'Explore research', ctaContact:'Get in touch',
     nav:{about:'About',experience:'Experience',education:'Education',research:'Research',leadership:'Leadership',media:'Media',contact:'Contact'},
     sAbout:'About', sInterests:'Research interests', sSkills:'Skills', sTeaching:'Courses taught',
-    sExp:'Career', sOther:'Other roles', sEdu:'Education', sAwards:'Awards & honours', sCourses:'Professional courses & certificates', hrs:'training hours', cme:'CME hours', sConf:'Conferences & scientific meetings', confHrs:'education hours',
+    sExp:'Career', sOther:'Other roles', sEdu:'Education', sAwards:'Awards & honours', sCourses:'Professional courses & certificates', hrs:'training hours', cme:'CME hours', fAll:'All', showMoreN:n=>`Show all (${n})`, sThanks:'Letters of appreciation', sConf:'Conferences & scientific meetings', confHrs:'education hours',
     sResearch:'Research & publications', researchLead:'Research on MRI, neuroimaging and artificial intelligence for brain tumour diagnosis. Search by title, journal or author, or tap a year to filter.',
     scholar:'Google Scholar profile', search:'Search publications…', all:'All',
     sortNew:'Newest first', sortOld:'Oldest first', sortTitle:'By title',
@@ -133,8 +133,14 @@ function renderExp() {
 }
 
 function renderEdu() {
-  $('#courses').innerHTML = (CV.courses || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.issuer))}</p><p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(x.cme ? T[L].cme : T[L].hrs)}` : ''}${x.mode ? ` · ${esc(tr(x.mode))}` : ''}</p></div></article>`).join('');
-  $('#confs').innerHTML = (CV.conferences || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year)}</div><div><h4>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(tr(x.title))}</a>` : esc(tr(x.title))}</h4><p>${esc(tr(x.place))}</p>${x.also ? `<p>${esc(tr(x.also))}</p>` : ''}${x.contribution ? `<p class="ccon">${esc(tr(x.contribution))}</p>` : ''}<p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(T[L].confHrs)}` : ''}</p></div></article>`).join('');
+  const roleL = CV.roleLabels || {};
+  $('#courses').innerHTML = (CV.courses || []).map(x => `<article class="rv"><div class="cyr">${esc(x.year || '—')}</div><div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.issuer))}</p><p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(x.cme ? T[L].cme : T[L].hrs)}` : ''}${x.mode ? ` · ${esc(tr(x.mode))}` : ''}</p></div></article>`).join('');
+  $('#confs').innerHTML = (CV.conferences || []).map(x => `<article class="rv" data-role="${esc(x.role || '')}"><div class="cyr">${esc(x.year || '—')}</div><div>${x.role && roleL[x.role] ? `<span class="crole r-${esc(x.role)}">${esc(tr(roleL[x.role]))}</span>` : ''}<h4>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(tr(x.title))}</a>` : esc(tr(x.title))}</h4>${tr(x.place) ? `<p>${esc(tr(x.place))}</p>` : ''}${x.also ? `<p>${esc(tr(x.also))}</p>` : ''}${x.contribution ? `<p class="ccon">${esc(tr(x.contribution))}</p>` : ''}${x.date ? `<p class="cmeta">${esc(tr(x.date))}${x.hours ? ` · ${esc(x.hours)} ${esc(T[L].confHrs)}` : ''}</p>` : ''}</div></article>`).join('');
+  const confRoles = ['speaker', 'presenter', 'exhibitor', 'participant'].filter(r => (CV.conferences || []).some(c => c.role === r));
+  $('#conf-filter').innerHTML = [['', T[L].fAll, (CV.conferences || []).length], ...confRoles.map(r => [r, tr(roleL[r]), CV.conferences.filter(c => c.role === r).length])].map(([r, l, n], k) => `<button type="button" class="chip${k ? '' : ' on'}" data-r="${esc(r)}">${esc(l)} <b>${n}</b></button>`).join('');
+  $('#conf-filter').onclick = e => { const b = e.target.closest('button'); if (!b) return; $('#conf-filter').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); const r = b.dataset.r; [...$('#confs').children].forEach(a => a.classList.toggle('off', !!r && a.dataset.role !== r)); fold('confs', 8); };
+  $('#thanks').innerHTML = (CV.appreciation || []).map(x => `<li class="rv"><span class="tyr">${esc(x.year)}</span><div><b>${esc(tr(x.title))}</b><small>${esc(tr(x.from))}</small></div></li>`).join('');
+  fold('courses', 6); fold('confs', 8);
   $('#edu').innerHTML = CV.education.map(x => `<article class="rv"><div class="yr">${esc(x.year)}</div><h4>${esc(tr(x.degree))}</h4><p>${esc(tr(x.institution))}</p>${x.detail ? `<p>${esc(tr(x.detail))}</p>` : ''}</article>`).join('');
   $('#awards').innerHTML = CV.awards.map(x => `<article class="rv">${ICON[x.icon]}<div><h4>${esc(tr(x.title))}</h4><p>${esc(tr(x.detail))} · ${esc(x.year)}</p>${x.url ? `<p><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(T[L].verify)} ↗</a></p>` : ''}</div></article>`).join('');
 }
@@ -261,7 +267,16 @@ $('#pubs').onclick = async e => {
   try { await navigator.clipboard.writeText(p.apa); toast(T[L].copied); } catch (err) { toast(p.apa.slice(0, 90) + '…'); }
 };
 
-Promise.all([fetch('data/cv.json?v=14').then(r => r.json()), fetch('data/publications.json?v=14').then(r => r.json())]).then(([c, p]) => {
+function fold(id, n) {
+  const box = $('#' + id), btn = $('#' + id + '-more'); if (!box || !btn) return;
+  if (box.dataset.open) { box.classList.remove('folded'); btn.innerHTML = ''; return; }
+  const vis = [...box.children].filter(a => !a.classList.contains('off'));
+  vis.forEach((a, i) => a.classList.toggle('extra', i >= n));
+  box.classList.toggle('folded', vis.length > n);
+  btn.innerHTML = vis.length > n ? `<button type="button" class="btn ghost2">${esc(T[L].showMoreN(vis.length))}</button>` : '';
+  const b = btn.querySelector('button'); if (b) b.onclick = () => { box.dataset.open = '1'; box.classList.remove('folded'); btn.innerHTML = ''; box.querySelectorAll('.rv').forEach(a => a.classList.add('in')); };
+}
+Promise.all([fetch('data/cv.json?v=15').then(r => r.json()), fetch('data/publications.json?v=15').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });
