@@ -931,6 +931,26 @@
     },
     {
       "title": {
+        "ar": "الاجتماع العلمي السنوي التاسع بعد المئة للجمعية الإشعاعية لأمريكا الشمالية (RSNA 2023)",
+        "en": "RSNA 2023 — 109th Scientific Assembly and Annual Meeting, Radiological Society of North America"
+      },
+      "place": {
+        "ar": "شيكاغو، الولايات المتحدة",
+        "en": "Chicago, USA"
+      },
+      "date": {
+        "ar": "26–30 نوفمبر 2023",
+        "en": "26–30 Nov 2023"
+      },
+      "year": "2023",
+      "start": "2023-11-26",
+      "also": {
+        "ar": "شعار الدورة: «القيادة في زمن التغيير» (Leading Through Change)",
+        "en": "Theme: “Leading Through Change”"
+      }
+    },
+    {
+      "title": {
         "ar": "الاجتماع العلمي السنوي للجمعية الأسترالية والنيوزيلندية لأشعة الأطفال (ANZSPR)",
         "en": "ANZSPR Annual Scientific Meeting — Australian & New Zealand Society for Paediatric Radiology"
       },
