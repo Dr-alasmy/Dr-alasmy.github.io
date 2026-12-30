@@ -276,7 +276,7 @@ function fold(id, n) {
   btn.innerHTML = vis.length > n ? `<button type="button" class="btn ghost2">${esc(T[L].showMoreN(vis.length))}</button>` : '';
   const b = btn.querySelector('button'); if (b) b.onclick = () => { box.dataset.open = '1'; box.classList.remove('folded'); btn.innerHTML = ''; box.querySelectorAll('.rv').forEach(a => a.classList.add('in')); };
 }
-Promise.all([fetch('data/cv.json?v=17').then(r => r.json()), fetch('data/publications.json?v=17').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=18').then(r => r.json()), fetch('data/publications.json?v=18').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });
