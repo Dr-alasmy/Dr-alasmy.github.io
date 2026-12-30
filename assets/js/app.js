@@ -128,7 +128,7 @@ function renderExp() {
   seg($('#exp-filter'), Object.entries(D.expTypes).map(([k, v]) => [k, v, k === 'all' ? E.length : E.filter(x => x.type === k).length]), st.exp, 'exp', renderExp);
   $('#timeline').innerHTML = E.filter(x => st.exp === 'all' || x.type === st.exp).map(x => `
     <li class="${x.current ? 'cur' : ''}"><div class="when">${esc(tr(x.period))}</div>
-    <div><h4>${esc(tr(x.role))}<span class="tag">${esc(D.expTypes[x.type])}</span></h4><p>${esc(tr(x.org))}</p></div></li>`).join('');
+    <div><h4>${esc(tr(x.role))}<span class="tag">${esc(D.expTypes[x.type])}</span></h4><p>${esc(tr(x.org))}</p>${x.detail ? `<p class="tl-note">${esc(tr(x.detail))}</p>` : ''}</div></li>`).join('');
   $('#other').innerHTML = CV.otherRoles.map(x => `<li>${esc(tr(x.role))}${tr(x.period) ? `<small>${esc(tr(x.period))}</small>` : ''}</li>`).join('');
 }
 
@@ -276,7 +276,7 @@ function fold(id, n) {
   btn.innerHTML = vis.length > n ? `<button type="button" class="btn ghost2">${esc(T[L].showMoreN(vis.length))}</button>` : '';
   const b = btn.querySelector('button'); if (b) b.onclick = () => { box.dataset.open = '1'; box.classList.remove('folded'); btn.innerHTML = ''; box.querySelectorAll('.rv').forEach(a => a.classList.add('in')); };
 }
-Promise.all([fetch('data/cv.json?v=15').then(r => r.json()), fetch('data/publications.json?v=15').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=16').then(r => r.json()), fetch('data/publications.json?v=16').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });

@@ -222,10 +222,14 @@
         "en": "Vice-Presidency for Graduate Studies & Scientific Research, Najran University"
       },
       "period": {
-        "ar": "2021 – 2025",
-        "en": "2021 – 2025"
+        "ar": "2019 – 2025",
+        "en": "2019 – 2025"
       },
-      "type": "leadership"
+      "type": "leadership",
+      "detail": {
+        "ar": "بدأ بمسمى «مساعد وكيل الجامعة للدراسات العليا والبحث العلمي للابتعاث»، ثم «مشرف إدارة الابتعاث والتدريب»، ثم «مشرف إدارة الابتعاث والتعاون الدولي»",
+        "en": "Began as Assistant to the Vice-President for Graduate Studies & Research for Scholarships, then Supervisor of Scholarships & Training, then Supervisor of Scholarships & International Cooperation"
+      }
     },
     {
       "role": {
@@ -269,21 +273,6 @@
       "period": {
         "ar": "2019 – 2023",
         "en": "2019 – 2023"
-      },
-      "type": "leadership"
-    },
-    {
-      "role": {
-        "ar": "مشرف إدارة الابتعاث والتدريب",
-        "en": "Supervisor, Scholarships & Training Administration"
-      },
-      "org": {
-        "ar": "وكالة الجامعة للدراسات العليا والبحث العلمي، جامعة نجران",
-        "en": "Vice-Presidency for Graduate Studies & Scientific Research, Najran University"
-      },
-      "period": {
-        "ar": "2019 – 2021",
-        "en": "2019 – 2021"
       },
       "type": "leadership"
     },
@@ -1135,6 +1124,23 @@
     },
     {
       "title": {
+        "ar": "الماراثون العلمي الأول بجامعة نجران (SMNU 2023)",
+        "en": "1st Scientific Marathon at Najran University (SMNU 2023)"
+      },
+      "place": {
+        "ar": "مكتبة الأمير مشعل — عمادة شؤون الطلاب، جامعة نجران",
+        "en": "Prince Mishal Library — Deanship of Student Affairs, Najran University"
+      },
+      "date": {
+        "ar": "13–15 مارس 2023",
+        "en": "13–15 Mar 2023"
+      },
+      "year": "2023",
+      "start": "2023-03-13",
+      "role": "consultant"
+    },
+    {
+      "title": {
         "ar": "ورشة ICEF للتعليم الدولي (IWSSEP 2023)",
         "en": "ICEF Workshop (IWSSEP 2023)"
       },
@@ -1170,6 +1176,23 @@
         "en": "Contribution: “Brain Tumor Classification using Machine Learning for Magnetic Resonance Imaging (MRI)”"
       },
       "role": "presenter"
+    },
+    {
+      "title": {
+        "ar": "ملتقى القيادات الأكاديمية — الدورة الأولى: تطوير القيادات الأكاديمية الفعالة",
+        "en": "Academic Leadership Forum, 1st edition — Developing Effective Academic Leaders"
+      },
+      "place": {
+        "ar": "وزارة التعليم — برعاية وزير التعليم",
+        "en": "Ministry of Education — under the patronage of the Minister of Education"
+      },
+      "date": {
+        "ar": "6–7 نوفمبر 2022",
+        "en": "6–7 Nov 2022"
+      },
+      "year": "2022",
+      "start": "2022-11-06",
+      "role": "participant"
     },
     {
       "title": {
@@ -1224,6 +1247,23 @@
       },
       "year": "2019",
       "start": "2019-06-01"
+    },
+    {
+      "title": {
+        "ar": "الدورة المتقدمة وورش العمل في الرنين المغناطيسي: الفيزياء والتقنيات والتطبيقات",
+        "en": "MRI Course & Workshops: Physics, Techniques and Applications"
+      },
+      "place": {
+        "ar": "جامعة الملك سعود",
+        "en": "King Saud University"
+      },
+      "date": {
+        "ar": "يناير 2019",
+        "en": "Jan 2019"
+      },
+      "year": "2019",
+      "start": "2019-01-15",
+      "role": "speaker"
     },
     {
       "title": {
@@ -1337,74 +1377,6 @@
         "ar": "مع الاجتماع السنوي الخامس والعشرين لـ SMRT — وفيه نال جائزة Summa Cum Laude",
         "en": "with the SMRT 25th Annual Meeting — where he received the Summa Cum Laude Merit Award"
       }
-    },
-    {
-      "title": {
-        "ar": "الدورة المتقدمة وورشة العمل في الرنين المغناطيسي: الفيزياء والتطبيقات",
-        "en": "MRI Advance Course & Workshop: Physics and Applications"
-      },
-      "place": {
-        "ar": "جامعة الملك سعود",
-        "en": "King Saud University"
-      },
-      "date": {
-        "ar": "",
-        "en": ""
-      },
-      "year": "",
-      "start": "",
-      "role": "speaker"
-    },
-    {
-      "title": {
-        "ar": "الدورة المراجعة الأساسية وورش العمل في الرنين المغناطيسي: الفيزياء والتقنيات",
-        "en": "MRI Basic Review Course & Workshops: Conceptual Physics and Techniques"
-      },
-      "place": {
-        "ar": "جامعة الملك سعود",
-        "en": "King Saud University"
-      },
-      "date": {
-        "ar": "",
-        "en": ""
-      },
-      "year": "",
-      "start": "",
-      "role": "speaker"
-    },
-    {
-      "title": {
-        "ar": "ملتقى القيادات الأكاديمية — الدورة الأولى",
-        "en": "Academic Leadership Forum — 1st edition"
-      },
-      "place": {
-        "ar": "وزارة التعليم",
-        "en": "Ministry of Education"
-      },
-      "date": {
-        "ar": "",
-        "en": ""
-      },
-      "year": "",
-      "start": "",
-      "role": "participant"
-    },
-    {
-      "title": {
-        "ar": "الماراثون العلمي بجامعة نجران (SMNU)",
-        "en": "Scientific Marathon at Najran University (SMNU)"
-      },
-      "place": {
-        "ar": "عمادة شؤون الطلاب، جامعة نجران",
-        "en": "Deanship of Student Affairs, Najran University"
-      },
-      "date": {
-        "ar": "",
-        "en": ""
-      },
-      "year": "",
-      "start": "",
-      "role": "consultant"
     }
   ],
   "skills": [

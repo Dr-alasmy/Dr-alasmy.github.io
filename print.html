@@ -63,7 +63,7 @@ function draw() {
   <img src="${esc(pr.photo)}" alt=""></header>
   <p>${esc(t(pr.summary))}</p>
   <h2>${h.edu}</h2>${CV.education.map(e => `<div class="row"><span class="w">${esc(e.year)}</span><p><b>${esc(t(e.degree))}</b><br><small>${esc(t(e.institution))}</small></p></div>`).join('')}
-  <h2>${h.exp}</h2>${CV.experience.map(e => `<div class="row"><span class="w">${esc(t(e.period))}</span><p><b>${esc(t(e.role))}</b><br><small>${esc(t(e.org))}</small></p></div>`).join('')}
+  <h2>${h.exp}</h2>${CV.experience.map(e => `<div class="row"><span class="w">${esc(t(e.period))}</span><p><b>${esc(t(e.role))}</b><br><small>${esc(t(e.org))}${e.detail ? '<br>' + esc(t(e.detail)) : ''}</small></p></div>`).join('')}
   <h2>${h.other}</h2>${CV.otherRoles.map(e => `<div class="row"><span class="w">${esc(t(e.period))}</span><p>${esc(t(e.role))}</p></div>`).join('')}
   <h2>${h.aw}</h2>${CV.awards.map(a => `<div class="row"><span class="w">${esc(a.year)}</span><p><b>${esc(t(a.title))}</b><br><small>${esc(t(a.detail))}</small></p></div>`).join('')}
   ${(CV.courses||[]).length ? `<h2>${h.crs}</h2>${CV.courses.map(c => `<div class="row"><span class="w">${esc(c.year)}</span><p><b>${esc(t(c.title))}</b><br><small>${esc(t(c.issuer))} — ${esc(t(c.date))}${c.hours ? ', ' + esc(c.hours) + ' ' + h.hrs : ''}${c.mode ? ', ' + esc(t(c.mode)) : ''}</small></p></div>`).join('')}` : ''}
@@ -79,7 +79,7 @@ function draw() {
 }
 document.querySelector('#lg').onclick = () => { L = L === 'ar' ? 'en' : 'ar'; draw(); };
 document.querySelector('#pr').onclick = () => { try { window.print(); } catch (e) {} };
-Promise.all([fetch('data/cv.json?v=15').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => { CV = c; P = p; draw(); });
+Promise.all([fetch('data/cv.json?v=16').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => { CV = c; P = p; draw(); });
 }
 </script>
 </body>
