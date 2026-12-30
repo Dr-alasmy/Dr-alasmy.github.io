@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-30",
     "note": "Single source of truth for the CV. Every text field is bilingual {ar, en}. Edit here; the website and the printable CV both read this file."
   },
   "profile": {
@@ -125,7 +125,7 @@
   },
   "stats": [
     {
-      "value": 32,
+      "value": 44,
       "label": {
         "ar": "منشوراً علمياً",
         "en": "Publications"
