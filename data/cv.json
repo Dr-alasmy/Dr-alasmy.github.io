@@ -432,8 +432,8 @@
     },
     {
       "name": {
-        "ar": "اللجنة الفرعية لإعداد دليل الضوابط (اللجنة الدائمة للخطط والنظام الدراسي)",
-        "en": "Sub-committee for the Regulations Guide (Standing Committee for Study Plans)"
+        "ar": "اللجنة الفرعية لإعداد دليل ضوابط وإجراءات استحداث برامج الدراسات البينية (اللجنة الدائمة للخطط والنظام الدراسي)",
+        "en": "Sub-committee for the Guide to Establishing Interdisciplinary Programmes (Standing Committee for Study Plans & Regulations)"
       },
       "role": "chair",
       "level": "university"
@@ -506,6 +506,14 @@
       "name": {
         "ar": "لجنة كنترول الامتحانات بالكلية (1443–1444هـ)",
         "en": "College Examinations Control Committee (2022–2023)"
+      },
+      "role": "chair",
+      "level": "college"
+    },
+    {
+      "name": {
+        "ar": "لجنة التسجيل الأكاديمي بكلية العلوم الطبية التطبيقية",
+        "en": "Academic Registration Committee, College of Applied Medical Sciences"
       },
       "role": "chair",
       "level": "college"

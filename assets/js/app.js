@@ -261,7 +261,7 @@ $('#pubs').onclick = async e => {
   try { await navigator.clipboard.writeText(p.apa); toast(T[L].copied); } catch (err) { toast(p.apa.slice(0, 90) + '…'); }
 };
 
-Promise.all([fetch('data/cv.json?v=13').then(r => r.json()), fetch('data/publications.json?v=13').then(r => r.json())]).then(([c, p]) => {
+Promise.all([fetch('data/cv.json?v=14').then(r => r.json()), fetch('data/publications.json?v=14').then(r => r.json())]).then(([c, p]) => {
   CV = c; PUBS = p; mriSvg(); apply();
   document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }).catch(err => { document.body.insertAdjacentHTML('afterbegin', `<p style="padding:16px;background:#d23b33;color:#fff">Could not load CV data: ${esc(err.message)}</p>`); });

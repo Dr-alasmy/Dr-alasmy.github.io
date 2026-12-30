@@ -78,7 +78,7 @@ function draw() {
 }
 document.querySelector('#lg').onclick = () => { L = L === 'ar' ? 'en' : 'ar'; draw(); };
 document.querySelector('#pr').onclick = () => { try { window.print(); } catch (e) {} };
-Promise.all([fetch('data/cv.json?v=13').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => { CV = c; P = p; draw(); });
+Promise.all([fetch('data/cv.json?v=14').then(r => r.json()), fetch('data/publications.json').then(r => r.json())]).then(([c, p]) => { CV = c; P = p; draw(); });
 }
 </script>
 </body>
