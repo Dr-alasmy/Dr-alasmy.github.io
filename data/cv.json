@@ -1213,12 +1213,12 @@
     },
     {
       "title": {
-        "ar": "الدورة المتقدمة وورشة العمل في الرنين المغناطيسي: الفيزياء والتطبيقات",
-        "en": "Advance MRI Course & Workshop: Physics and Applications"
+        "ar": "الدورة المتقدمة في الرنين المغناطيسي (Advance MRI Course)",
+        "en": "Advance MRI Course"
       },
       "place": {
-        "ar": "مدينة الملك سعود الطبية — الرياض",
-        "en": "King Saud Medical City — Riyadh"
+        "ar": "المسرح الرئيسي، مدينة الملك سعود الطبية — الرياض",
+        "en": "Main Auditorium, King Saud Medical City — Riyadh"
       },
       "date": {
         "ar": "11–12 سبتمبر 2019",
@@ -1230,6 +1230,27 @@
       "also": {
         "ar": "شهادة تقدير من الرئيس التنفيذي للمدينة",
         "en": "Certificate of appreciation from the CEO"
+      }
+    },
+    {
+      "title": {
+        "ar": "الدورة المتقدمة وورشة العمل في الرنين المغناطيسي: الفيزياء والتطبيقات",
+        "en": "MRI Advance Course & Workshop: Physics and Applications"
+      },
+      "place": {
+        "ar": "جامعة الملك سعود — الرياض",
+        "en": "King Saud University — Riyadh"
+      },
+      "date": {
+        "ar": "24–27 أغسطس 2019",
+        "en": "24–27 Aug 2019"
+      },
+      "year": "2019",
+      "start": "2019-08-24",
+      "role": "speaker",
+      "also": {
+        "ar": "محاضرة «التطبيقات المتقدمة: تصوير الانتشار DWI/DTI»",
+        "en": "Lecture: “Advance applications: DWI/DTI”"
       }
     },
     {
